@@ -1,0 +1,76 @@
+{
+  "_사용법": "새 대화에서 '바탕화면 factory_shorts\\작업상태.json 읽고 이어서 해줘' 라고 하면 이 파일만 보고 이어서 작업함. 단계가 끝날 때마다 current 를 갱신.",
+  "channel": "무익한연구소 (병맛 공장 제조과정 점토 쇼츠, 9:16 한국어, 약 55~60초)",
+  "repo": "github tmd3952wls/food_shorts main — 상시 푸쉬 허락. 로그인 프로필(.fish_profile, naver_prof)·.env·남의 영상은 커밋 금지",
+  "rules": [
+    "첫 장면(1~3초)은 신기·자극·화려하게. 컷·영상 단계마다 다시 보고 약하면 묻지 말고 다시 만듦",
+    "실제 공정을 병맛으로 비틂. 끌고 가는 장치 1개 + 결말 콜백. '문제는' 최대 3번",
+    "화면 글자는 자막과 봉지 로고만. 자막은 2~3단어씩, 위치 고정",
+    "시안·영상은 내가 먼저 검토하고 고친 뒤 보고",
+    "새우깡 편부터는 10초 미리보기 없이 바로 전체 영상"
+  ],
+  "pipeline": {
+    "1_대본": "<제품>/대본_v1_<제품>만드는법.md (실제 공정표 + 훅 후보 A·B·C + 줄별 해설·화면 표)",
+    "2_컷이미지": "Flow flow_generate 이미지(0크레딧, 항상 768x1376 세로). 이미지엔 aspect_ratio 를 아예 넣지 말 것(16:9·9:16 모두 오류로 실패). 프롬프트 필수: 'Vertical portrait 9:16 composition', 'Absolutely no text ... except the \"<로고>\" logo', 'All workers have the same plain peach-beige clay skin'. 모아서 <제품>/storyboard_v1/scene-NN.jpeg + cuts.tsv, 시트: python bmat/tools/sheet.py <dir> <dir>/<이름>_스토리보드.jpg \"<제목>\"",
+    "3_해설": "cd bmat/voice && python fish_full.py <lines.txt> <out prefix> (반드시 bmat/voice 안에서 실행) → 글자 일치 높은 테이크 → python bmat/tools/fish_narr.py <take.mp3> <audio_dir> --tempo 1.1",
+    "4_자막": "python bmat/tools/make_subs.py <audio_dir> (lines.txt, phrases.txt '/'로 3단어 이하, emphasis.json → subs.ass, Y=1340, Jua)",
+    "5_영상": "Flow 영상 Omni 1.2 Flash 720p, 3크레딧/초, first_frame=컷 이미지. 프롬프트: 'Clumsy amateur claymation stop-motion animation, choppy 12 frames per second stop-motion movement with slight frame-to-frame jitter, lumpy plasticine and cardboard set exactly as in the first frame. Action: … Camera: … Sound: … No music. No speech, no voices.' flow_wait 엔 반드시 job_ids. 720초 타임아웃 실패도 flow_assets 로 찾아 flow_download",
+    "6_조립": "python bmat/tools/build_preview.py spec.json out.mp4 (narration, timing, subs, bgm, bgm_vol 0.17, sfx_vol 0.6, bgm_start 1.6, cuts[{file,end}]; 컷 end = 다음 컷 첫 줄 시작-0.03, 마지막 = 해설 끝+0.8). 예시: saewoo/full/spec.json",
+    "7_검사": "프레임 수, blackdetect/freezedetect/silencedetect, ebur128 약 -14 LUFS, 자막 프레임 시트",
+    "8_메일": "python tools/send_mail_factory.py <mp4> <metadata.txt> \"<제목>\" (네이버 내게쓰기, 24MB 넘으면 자동 압축)",
+    "9_푸쉬": "git add/commit/push (컷 이미지·대본·오디오·완성본, 임시 _chk·take 폴더 제외)"
+  },
+  "참고_예시_먼저_읽기": {
+    "대본_형식": "saewoo/대본_v1_새우깡만드는법.md (같은 표 형식·말투로 작성)",
+    "조립_spec": "saewoo/full/spec.json",
+    "해설_자막_입력": "saewoo/full/audio/ (lines.txt, phrases.txt, emphasis.json)",
+    "유튜브_메타데이터": "saewoo/full/youtube_metadata_ko.txt (제목·설명·태그·대본 형식)",
+    "컷_수집": "saewoo/tools/collect_storyboard.py",
+    "완성본_기준": "saewoo/full/새우깡만드는법_본편_v2.mp4 (60초, 1801프레임, -14.2 LUFS)",
+    "bgm": "assets/music/RunAmok.mp3"
+  },
+  "episodes": {
+    "투게더": "완료 (bmat/)",
+    "새우깡": "완료 saewoo/full/새우깡만드는법_본편_v2.mp4, 메일·푸쉬 완료. 유튜브 업로드만 남음",
+    "채널아트": "완료 channel_art/ (profile_800, banner_2560x1440, make_banner.py)",
+    "신라면": "진행 중 → current 참고"
+  },
+  "credits_left_approx": 15180,
+  "current": {
+    "episode": "신라면 (shinramyun/)",
+    "script": "shinramyun/대본_v1_신라면만드는법.md — 36줄, 사용자 승인",
+    "device": "공장장(굵은 검정 점토 콧수염, 흰 위생복, 진갈색 뽀글 파마)의 파마머리가 면 견본 → 김에 풀림 → 롤러 파마 → 튀김기 열기에 거대 뽀글이 → 머리에 봉지. 결말: 면발 = 그날 공장장 머리 모양. 머리카락이 음식에 들어가는 장면 없음, 공장장은 기름에 안 들어감",
+    "stage": "5_영상 생성 중 — Flow 폴더 SR_full scene-01..21.mp4 (21개, 77초, 약 231크레딧). 해설·자막 완료(shinramyun/full/audio, 테이크1 사용, 60.8초, 17~20줄 단어 시각은 medium 모델로 보정). spec.json·cut_times.json 준비됨(훅 컷1은 1.9초까지). 다음: 영상 받으면 시트 검토 → build_preview → 검사 → 메일 → 푸쉬",
+    "flow_scene_to_lines": {
+      "01": "훅A 봉지 화산 빨간 스프 폭발·면 용암 (2장) → 1줄",
+      "02": "훅B 면발 롤러코스터 (2장) → 1줄 대안",
+      "03": "2",
+      "04": "3",
+      "05": "4-5",
+      "06": "6-7",
+      "07": "8-9",
+      "08": "10-11",
+      "09": "12-13",
+      "10": "14",
+      "11": "15-16",
+      "12": "17-18",
+      "13": "19-20",
+      "14": "21",
+      "15": "22-23",
+      "16": "24-25",
+      "17": "26-27",
+      "18": "28",
+      "19": "29-30",
+      "20": "31",
+      "21": "32-34",
+      "22": "35-36"
+    },
+    "review_1": "22장 검토 완료. 훅은 SR_storyboard/scene-01-v2 (화산 폭발) 채택. 공장장 옷이 컷마다 달라(조끼·정장·청바지) 흰 위생복으로 통일 재생성 중 → Flow 폴더 SR_fix. 대응(SR_fix 파일번호→최종 컷): 12→04, 13→09, 14→11, 15→13, 16→14, 17→16, 18(v1·v2)→17, 19(v1·v2)→18, 20→19, 21(v1·v2)→21 봉지글자 깨짐, 22→22. (01~11은 aspect_ratio 오류로 실패한 번호) 나머지 컷(03,05,06,07,08,10,12,15,20)은 SR_storyboard 원본 사용. 공장장 기준 모습 = SR_storyboard/scene-08.jpeg",
+    "next": [
+      "SR_fix 받으면 시트로 재검토(작게 줄인 시트로 보기 — 컨텍스트 절약)",
+      "22장 다 받으면 검토: 훅 A/B 중 더 화려한 쪽, 글자 박힘, 피부색, 공장장 콧수염·파마 일관성, 머리카락-음식 규칙",
+      "나쁜 컷 재생성 → shinramyun/storyboard_v1/ 수집(saewoo/tools/collect_storyboard.py 참고) → 시트 → 사용자 보고",
+      "이후 해설 → 자막 → 영상 → 조립 → 검사 → 메일 → 푸쉬"
+    ]
+  }
+}
