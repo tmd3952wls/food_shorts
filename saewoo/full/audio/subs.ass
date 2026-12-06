@@ -1,0 +1,182 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Word,Jua,120,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3.5,0,5,80,80,0,1
+Style: Shadow,Jua,120,&H1A000000,&H1A000000,&H1A000000,&H00000000,0,0,0,0,100,100,0,0,1,3.5,0,5,80,80,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.22,0:00:00.59,Shadow,,0,0,0,,{\pos(548,1348)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}새우깡
+Dialogue: 1,0:00:00.22,0:00:00.59,Word,,0,0,0,,{\pos(540,1340)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H0000E1FF&}새우깡
+Dialogue: 0,0:00:00.59,0:00:01.24,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}한 봉지엔
+Dialogue: 1,0:00:00.59,0:00:01.24,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}한 봉지엔
+Dialogue: 0,0:00:01.24,0:00:02.07,Shadow,,0,0,0,,{\pos(548,1348)\blur4\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\fs99}생새우 다섯 마리가
+Dialogue: 1,0:00:01.24,0:00:02.07,Word,,0,0,0,,{\pos(540,1340)\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\fs99\c&H0000E1FF&}생새우 다섯 마리가
+Dialogue: 0,0:00:02.07,0:00:02.55,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}통째로
+Dialogue: 1,0:00:02.07,0:00:02.55,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}통째로
+Dialogue: 0,0:00:02.55,0:00:03.23,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}갈려 들어감
+Dialogue: 1,0:00:02.55,0:00:03.23,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}갈려 들어감
+Dialogue: 0,0:00:03.23,0:00:03.83,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}그래서 공장엔
+Dialogue: 1,0:00:03.23,0:00:03.83,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}그래서 공장엔
+Dialogue: 0,0:00:03.83,0:00:04.50,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}매일 아침
+Dialogue: 1,0:00:03.83,0:00:04.50,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}매일 아침
+Dialogue: 0,0:00:04.50,0:00:05.17,Shadow,,0,0,0,,{\pos(548,1348)\blur4\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\fs118}새우가 트럭째로
+Dialogue: 1,0:00:04.50,0:00:05.17,Word,,0,0,0,,{\pos(540,1340)\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\fs118\c&H002E2EFF&}새우가 트럭째로
+Dialogue: 0,0:00:05.17,0:00:06.21,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs104}쏟아져 들어오는데
+Dialogue: 1,0:00:05.17,0:00:06.21,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs104}쏟아져 들어오는데
+Dialogue: 0,0:00:06.21,0:00:06.83,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}이걸 통째로
+Dialogue: 1,0:00:06.21,0:00:06.83,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}이걸 통째로
+Dialogue: 0,0:00:06.83,0:00:07.29,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}갈아서
+Dialogue: 1,0:00:06.83,0:00:07.29,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}갈아서
+Dialogue: 0,0:00:07.29,0:00:07.75,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}밀가루랑
+Dialogue: 1,0:00:07.29,0:00:07.75,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}밀가루랑
+Dialogue: 0,0:00:07.75,0:00:08.77,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs118}반죽하면 되는데
+Dialogue: 1,0:00:07.75,0:00:08.77,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs118}반죽하면 되는데
+Dialogue: 0,0:00:08.77,0:00:09.11,Shadow,,0,0,0,,{\pos(548,1348)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}문제는
+Dialogue: 1,0:00:08.77,0:00:09.11,Word,,0,0,0,,{\pos(540,1340)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H002E2EFF&}문제는
+Dialogue: 0,0:00:09.11,0:00:09.92,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}공장 지붕에
+Dialogue: 1,0:00:09.11,0:00:09.92,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}공장 지붕에
+Dialogue: 0,0:00:09.92,0:00:10.45,Shadow,,0,0,0,,{\pos(548,1348)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}갈매기들이
+Dialogue: 1,0:00:09.92,0:00:10.45,Word,,0,0,0,,{\pos(540,1340)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H0000E1FF&}갈매기들이
+Dialogue: 0,0:00:10.45,0:00:11.15,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}산다는 거임
+Dialogue: 1,0:00:10.45,0:00:11.15,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}산다는 거임
+Dialogue: 0,0:00:11.15,0:00:11.67,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}새우 냄새만
+Dialogue: 1,0:00:11.15,0:00:11.67,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}새우 냄새만
+Dialogue: 0,0:00:11.67,0:00:12.09,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}나면
+Dialogue: 1,0:00:11.67,0:00:12.09,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}나면
+Dialogue: 0,0:00:12.09,0:00:12.67,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}반죽을 다
+Dialogue: 1,0:00:12.09,0:00:12.67,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}반죽을 다
+Dialogue: 0,0:00:12.67,0:00:13.39,Shadow,,0,0,0,,{\pos(548,1348)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}쪼아 먹어 버림
+Dialogue: 1,0:00:12.67,0:00:13.39,Word,,0,0,0,,{\pos(540,1340)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H002E2EFF&}쪼아 먹어 버림
+Dialogue: 0,0:00:13.39,0:00:14.11,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs112}이럴 땐 갈매기를
+Dialogue: 1,0:00:13.39,0:00:14.11,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs112}이럴 땐 갈매기를
+Dialogue: 0,0:00:14.11,0:00:15.04,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs118}직원으로 뽑아서
+Dialogue: 1,0:00:14.11,0:00:15.04,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs118}직원으로 뽑아서
+Dialogue: 0,0:00:15.04,0:00:15.67,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}새우 감별을
+Dialogue: 1,0:00:15.04,0:00:15.67,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}새우 감별을
+Dialogue: 0,0:00:15.67,0:00:16.47,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}맡기면 되는데
+Dialogue: 1,0:00:15.67,0:00:16.47,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}맡기면 되는데
+Dialogue: 0,0:00:16.47,0:00:17.29,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}감별할 때마다
+Dialogue: 1,0:00:16.47,0:00:17.29,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}감별할 때마다
+Dialogue: 0,0:00:17.29,0:00:17.80,Shadow,,0,0,0,,{\pos(548,1348)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}꼭 반씩
+Dialogue: 1,0:00:17.29,0:00:17.80,Word,,0,0,0,,{\pos(540,1340)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H002E2EFF&}꼭 반씩
+Dialogue: 0,0:00:17.80,0:00:18.42,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}맛을 봄
+Dialogue: 1,0:00:17.80,0:00:18.42,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}맛을 봄
+Dialogue: 0,0:00:18.42,0:00:19.08,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}그래서 반죽을
+Dialogue: 1,0:00:18.42,0:00:19.08,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}그래서 반죽을
+Dialogue: 0,0:00:19.08,0:00:19.88,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}하룻밤 재워서
+Dialogue: 1,0:00:19.08,0:00:19.88,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}하룻밤 재워서
+Dialogue: 0,0:00:19.88,0:00:20.42,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}새우 냄새를
+Dialogue: 1,0:00:19.88,0:00:20.42,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}새우 냄새를
+Dialogue: 0,0:00:20.42,0:00:21.34,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}숨기면 되는데
+Dialogue: 1,0:00:20.42,0:00:21.34,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}숨기면 되는데
+Dialogue: 0,0:00:21.34,0:00:21.93,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}갈매기 직원이
+Dialogue: 1,0:00:21.34,0:00:21.93,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}갈매기 직원이
+Dialogue: 0,0:00:21.93,0:00:22.75,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}퇴근을 안 하고
+Dialogue: 1,0:00:21.93,0:00:22.75,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}퇴근을 안 하고
+Dialogue: 0,0:00:22.75,0:00:23.29,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}반죽 위에서
+Dialogue: 1,0:00:22.75,0:00:23.29,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}반죽 위에서
+Dialogue: 0,0:00:23.29,0:00:23.85,Shadow,,0,0,0,,{\pos(548,1348)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}알 품듯
+Dialogue: 1,0:00:23.29,0:00:23.85,Word,,0,0,0,,{\pos(540,1340)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H0000E1FF&}알 품듯
+Dialogue: 0,0:00:23.85,0:00:24.43,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}앉아 있음
+Dialogue: 1,0:00:23.85,0:00:24.43,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}앉아 있음
+Dialogue: 0,0:00:24.43,0:00:24.85,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}다음 날엔
+Dialogue: 1,0:00:24.43,0:00:24.85,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}다음 날엔
+Dialogue: 0,0:00:24.85,0:00:25.97,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs99}반죽을 얇게 밀어서
+Dialogue: 1,0:00:24.85,0:00:25.97,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs99}반죽을 얇게 밀어서
+Dialogue: 0,0:00:25.97,0:00:26.71,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs118}새우깡 모양으로
+Dialogue: 1,0:00:25.97,0:00:26.71,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs118}새우깡 모양으로
+Dialogue: 0,0:00:26.71,0:00:27.59,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}자르면 되는데
+Dialogue: 1,0:00:26.71,0:00:27.59,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}자르면 되는데
+Dialogue: 0,0:00:27.59,0:00:27.95,Shadow,,0,0,0,,{\pos(548,1348)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}문제는
+Dialogue: 1,0:00:27.59,0:00:27.95,Word,,0,0,0,,{\pos(540,1340)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H002E2EFF&}문제는
+Dialogue: 0,0:00:27.95,0:00:28.80,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}갈매기가 그걸
+Dialogue: 1,0:00:27.95,0:00:28.80,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}갈매기가 그걸
+Dialogue: 0,0:00:28.80,0:00:29.59,Shadow,,0,0,0,,{\pos(548,1348)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}진짜 새우인 줄
+Dialogue: 1,0:00:28.80,0:00:29.59,Word,,0,0,0,,{\pos(540,1340)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H002E2EFF&}진짜 새우인 줄
+Dialogue: 0,0:00:29.59,0:00:30.36,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}안다는 거임
+Dialogue: 1,0:00:29.59,0:00:30.36,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}안다는 거임
+Dialogue: 0,0:00:30.36,0:00:30.66,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}이럴 땐
+Dialogue: 1,0:00:30.36,0:00:30.66,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}이럴 땐
+Dialogue: 0,0:00:30.66,0:00:31.57,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}바싹 말려서
+Dialogue: 1,0:00:30.66,0:00:31.57,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}바싹 말려서
+Dialogue: 0,0:00:31.57,0:00:32.44,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs118}돌처럼 딱딱하게
+Dialogue: 1,0:00:31.57,0:00:32.44,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs118}돌처럼 딱딱하게
+Dialogue: 0,0:00:32.44,0:00:33.31,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}만들면 되는데
+Dialogue: 1,0:00:32.44,0:00:33.31,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}만들면 되는데
+Dialogue: 0,0:00:33.31,0:00:33.64,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}쪼다가
+Dialogue: 1,0:00:33.31,0:00:33.64,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}쪼다가
+Dialogue: 0,0:00:33.64,0:00:34.40,Shadow,,0,0,0,,{\pos(548,1348)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}갈매기 부리만
+Dialogue: 1,0:00:33.64,0:00:34.40,Word,,0,0,0,,{\pos(540,1340)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H002E2EFF&}갈매기 부리만
+Dialogue: 0,0:00:34.40,0:00:35.00,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}휘어 버림
+Dialogue: 1,0:00:34.40,0:00:35.00,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}휘어 버림
+Dialogue: 0,0:00:35.00,0:00:35.64,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}결국 뜨겁게
+Dialogue: 1,0:00:35.00,0:00:35.64,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}결국 뜨겁게
+Dialogue: 0,0:00:35.64,0:00:36.26,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}달군 소금에
+Dialogue: 1,0:00:35.64,0:00:36.26,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}달군 소금에
+Dialogue: 0,0:00:36.26,0:00:36.86,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}구웠더니
+Dialogue: 1,0:00:36.26,0:00:36.86,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}구웠더니
+Dialogue: 0,0:00:36.86,0:00:37.58,Shadow,,0,0,0,,{\pos(548,1348)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}과자가 뻥 하고
+Dialogue: 1,0:00:36.86,0:00:37.58,Word,,0,0,0,,{\pos(540,1340)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H002E2EFF&}과자가 뻥 하고
+Dialogue: 0,0:00:37.58,0:00:38.22,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}부풀면서
+Dialogue: 1,0:00:37.58,0:00:38.22,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}부풀면서
+Dialogue: 0,0:00:38.22,0:00:38.90,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}고소한 냄새가
+Dialogue: 1,0:00:38.22,0:00:38.90,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}고소한 냄새가
+Dialogue: 0,0:00:38.90,0:00:39.80,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}바다까지 퍼짐
+Dialogue: 1,0:00:38.90,0:00:39.80,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}바다까지 퍼짐
+Dialogue: 0,0:00:39.80,0:00:40.12,Shadow,,0,0,0,,{\pos(548,1348)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}문제는
+Dialogue: 1,0:00:39.80,0:00:40.12,Word,,0,0,0,,{\pos(540,1340)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H002E2EFF&}문제는
+Dialogue: 0,0:00:40.12,0:00:41.08,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}그 냄새를 맡고
+Dialogue: 1,0:00:40.12,0:00:41.08,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}그 냄새를 맡고
+Dialogue: 0,0:00:41.08,0:00:41.98,Shadow,,0,0,0,,{\pos(548,1348)\blur4\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\fs99}전국 바다 갈매기가
+Dialogue: 1,0:00:41.08,0:00:41.98,Word,,0,0,0,,{\pos(540,1340)\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\fs99\c&H002E2EFF&}전국 바다 갈매기가
+Dialogue: 0,0:00:41.98,0:00:43.20,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs99}다 몰려왔다는 거임
+Dialogue: 1,0:00:41.98,0:00:43.20,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs99}다 몰려왔다는 거임
+Dialogue: 0,0:00:43.20,0:00:43.98,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}이럴 땐 짭짤한
+Dialogue: 1,0:00:43.20,0:00:43.98,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}이럴 땐 짭짤한
+Dialogue: 0,0:00:43.98,0:00:44.66,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}양념을 뿌려서
+Dialogue: 1,0:00:43.98,0:00:44.66,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}양념을 뿌려서
+Dialogue: 0,0:00:44.66,0:00:45.52,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}갈매기 입맛을
+Dialogue: 1,0:00:44.66,0:00:45.52,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}갈매기 입맛을
+Dialogue: 0,0:00:45.52,0:00:46.42,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs104}떨어뜨리면 되는데
+Dialogue: 1,0:00:45.52,0:00:46.42,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs104}떨어뜨리면 되는데
+Dialogue: 0,0:00:46.54,0:00:47.18,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}오히려 그 맛에
+Dialogue: 1,0:00:46.54,0:00:47.18,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}오히려 그 맛에
+Dialogue: 0,0:00:47.18,0:00:47.94,Shadow,,0,0,0,,{\pos(548,1348)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}중독돼 버림
+Dialogue: 1,0:00:47.18,0:00:47.94,Word,,0,0,0,,{\pos(540,1340)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H002E2EFF&}중독돼 버림
+Dialogue: 0,0:00:47.94,0:00:48.58,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}그래서 봉지에
+Dialogue: 1,0:00:47.94,0:00:48.58,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}그래서 봉지에
+Dialogue: 0,0:00:48.58,0:00:49.54,Shadow,,0,0,0,,{\pos(548,1348)\blur4\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\fs118}질소를 빵빵하게
+Dialogue: 1,0:00:48.58,0:00:49.54,Word,,0,0,0,,{\pos(540,1340)\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\fs118\c&H0000E1FF&}질소를 빵빵하게
+Dialogue: 0,0:00:49.54,0:00:50.00,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}채워서
+Dialogue: 1,0:00:49.54,0:00:50.00,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}채워서
+Dialogue: 0,0:00:50.00,0:00:50.74,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}부리가 못 뚫게
+Dialogue: 1,0:00:50.00,0:00:50.74,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}부리가 못 뚫게
+Dialogue: 0,0:00:50.74,0:00:51.58,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}꽁꽁 막음
+Dialogue: 1,0:00:50.74,0:00:51.58,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}꽁꽁 막음
+Dialogue: 0,0:00:51.58,0:00:52.17,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}그래서 원래
+Dialogue: 1,0:00:51.58,0:00:52.17,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}그래서 원래
+Dialogue: 0,0:00:52.17,0:00:52.50,Shadow,,0,0,0,,{\pos(548,1348)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}열 마리
+Dialogue: 1,0:00:52.17,0:00:52.50,Word,,0,0,0,,{\pos(540,1340)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H0000E1FF&}열 마리
+Dialogue: 0,0:00:52.50,0:00:53.44,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs112}갈아 넣던 새우가
+Dialogue: 1,0:00:52.50,0:00:53.44,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs112}갈아 넣던 새우가
+Dialogue: 0,0:00:53.44,0:00:54.26,Shadow,,0,0,0,,{\pos(548,1348)\blur4\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\fs99}지금은 다섯 마리만
+Dialogue: 1,0:00:53.44,0:00:54.26,Word,,0,0,0,,{\pos(540,1340)\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\fs99\c&H0000E1FF&}지금은 다섯 마리만
+Dialogue: 0,0:00:54.26,0:00:54.96,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}들어가는 거고
+Dialogue: 1,0:00:54.26,0:00:54.96,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}들어가는 거고
+Dialogue: 0,0:00:54.96,0:00:55.72,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs118}바닷가 갈매기가
+Dialogue: 1,0:00:54.96,0:00:55.72,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs118}바닷가 갈매기가
+Dialogue: 0,0:00:55.72,0:00:56.90,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs89}새우깡을 쫓아오는 건
+Dialogue: 1,0:00:55.72,0:00:56.90,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs89}새우깡을 쫓아오는 건
+Dialogue: 0,0:00:56.90,0:00:57.54,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}과자 속에 숨은
+Dialogue: 1,0:00:56.90,0:00:57.54,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}과자 속에 숨은
+Dialogue: 0,0:00:57.54,0:00:58.42,Shadow,,0,0,0,,{\pos(548,1348)\blur4\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\fs99}나머지 다섯 마리를
+Dialogue: 1,0:00:57.54,0:00:58.42,Word,,0,0,0,,{\pos(540,1340)\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\fs99\c&H0000E1FF&}나머지 다섯 마리를
+Dialogue: 0,0:00:58.42,0:01:09.15,Shadow,,0,0,0,,{\pos(546,1346)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}찾는 거라고 함
+Dialogue: 1,0:00:58.42,0:01:09.15,Word,,0,0,0,,{\pos(540,1340)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}찾는 거라고 함

@@ -32,3 +32,9 @@ bmat/refs_dl/
 bmat/*/audio/line_*.mp3
 tools/mailshots/
 bmat/full/*_mail.mp4
+
+# 새우깡 편 중간물
+saewoo/full/새우깡만드는법_본편_v1.mp4
+saewoo/full/*_mail.mp4
+saewoo/**/_chk/
+saewoo/voice/take/

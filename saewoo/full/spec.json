@@ -1,0 +1,91 @@
+{
+ "narration": "audio/narration.wav",
+ "timing": "audio/timing.json",
+ "subs": "audio/subs.ass",
+ "bgm": "C:/Users/tmd39/Desktop/factory_shorts/assets/music/RunAmok.mp3",
+ "bgm_vol": 0.17,
+ "sfx_vol": 0.6,
+ "bgm_start": 1.6,
+ "cuts": [
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/SW_hook2/clip-01.mp4",
+   "end": 3.21
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/SW_full/scene-02.mp4",
+   "end": 6.21
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/SW_full/scene-03.mp4",
+   "end": 8.75
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/SW_full/scene-04.mp4",
+   "end": 11.14
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/SW_full/scene-05.mp4",
+   "end": 13.36
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/SW_full/scene-06.mp4",
+   "end": 15.04
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/SW_full/scene-07.mp4",
+   "end": 18.4
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/SW_full/scene-08.mp4",
+   "end": 21.34
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/SW_full/scene-09.mp4",
+   "end": 24.43
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/SW_full/scene-10.mp4",
+   "end": 27.58
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/SW_full/scene-11.mp4",
+   "end": 30.32
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/SW_full/scene-12.mp4",
+   "end": 34.99
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/SW_full/scene-13.mp4",
+   "end": 38.22
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/SW_full/scene-14.mp4",
+   "end": 41.04
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/SW_full/scene-15.mp4",
+   "end": 43.2
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/SW_full/scene-16.mp4",
+   "end": 47.94
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/SW_full/scene-17.mp4",
+   "end": 51.56
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/SW_full/scene-18.mp4",
+   "end": 53.44
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/SW_full/scene-19.mp4",
+   "end": 54.96
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/SW_full/scene-20.mp4",
+   "end": 60.03
+  }
+ ]
+}
