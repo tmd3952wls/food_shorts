@@ -1,0 +1,8 @@
+{
+  "title": "투게더 공장 대공개",
+  "cuts": [
+    {"file": "C:/Users/tmd39/flow-mcp-out/TG_short10/scene-01.mp4", "num": "STEP 01", "step": "충전", "desc": "투게더 용기에 아이스크림을 가득!"},
+    {"file": "C:/Users/tmd39/flow-mcp-out/TG_short10/scene-04.mp4", "num": "STEP 02", "step": "뚜껑 씌우기", "desc": "꼬마 일꾼들이 영차영차 뚜껑 덮기"},
+    {"file": "C:/Users/tmd39/flow-mcp-out/TG_short10/scene-03.mp4", "num": "STEP 03", "step": "급속 동결", "desc": "영하 37도에서 꽁꽁 얼리기"}
+  ]
+}

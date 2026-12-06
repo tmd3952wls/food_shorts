@@ -1,0 +1,22 @@
+{
+ "narration": "audio/narration.wav",
+ "timing": "audio/timing.json",
+ "bgm": "C:/Users/tmd39/Desktop/factory_shorts/assets/music/RunAmok.mp3",
+ "bgm_vol": 0.17,
+ "sfx_vol": 0.6,
+ "cuts": [
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/TG_v3_preview/scene-01.mp4",
+   "end": 4.66
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/TG_v3_preview/scene-02.mp4",
+   "end": 8.07
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/TG_v3_preview/scene-03.mp4",
+   "end": 11.25
+  }
+ ],
+ "subs": "audio/subs.ass"
+}

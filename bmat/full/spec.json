@@ -1,0 +1,86 @@
+{
+ "narration": "audio/narration.wav",
+ "timing": "audio/timing.json",
+ "subs": "audio/subs.ass",
+ "bgm": "C:/Users/tmd39/Desktop/factory_shorts/assets/music/RunAmok.mp3",
+ "bgm_vol": 0.17,
+ "sfx_vol": 0.6,
+ "cuts": [
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/TG_v3_preview/scene-01.mp4",
+   "end": 4.0
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/TG_v3_preview/scene-02.mp4",
+   "end": 6.7
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/TG_v3_preview/scene-03.mp4",
+   "end": 9.18
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/TG_v3_full/scene-01.mp4",
+   "end": 12.32
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/TG_v3_full/scene-02.mp4",
+   "end": 15.09
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/TG_v3_full/scene-03.mp4",
+   "end": 17.6
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/TG_v3_full/scene-04.mp4",
+   "end": 22.34
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/TG_v3_full/scene-05.mp4",
+   "end": 26.1
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/TG_v3_full/scene-06.mp4",
+   "end": 28.33
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/TG_v3_full/scene-07.mp4",
+   "end": 30.94
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/TG_v3_full/scene-08.mp4",
+   "end": 33.19
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/TG_v3_full/scene-09.mp4",
+   "end": 34.98
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/TG_v3_full/scene-10.mp4",
+   "end": 38.34
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/TG_v3_full/scene-11.mp4",
+   "end": 40.24
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/TG_v3_full/scene-12.mp4",
+   "end": 43.33
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/TG_v3_full/scene-13.mp4",
+   "end": 46.43
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/TG_v3_full/scene-14.mp4",
+   "end": 49.54
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/TG_v3_full/scene-15.mp4",
+   "end": 52.49
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/TG_v3_full/scene-16.mp4",
+   "end": 55.16
+  }
+ ]
+}

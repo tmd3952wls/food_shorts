@@ -1,0 +1,190 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Word,Jua,120,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3.5,0,5,80,80,0,1
+Style: Shadow,Jua,120,&H1A000000,&H1A000000,&H1A000000,&H00000000,0,0,0,0,100,100,0,0,1,3.5,0,5,80,80,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.22,0:00:01.27,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\fs104}투게더를 만들려면
+Dialogue: 1,0:00:00.22,0:00:01.27,Word,,0,0,0,,{\pos(540,1400)\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\fs104\c&H0000E1FF&}투게더를 만들려면
+Dialogue: 0,0:00:01.27,0:00:02.19,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs118}우유에 설탕이랑
+Dialogue: 1,0:00:01.27,0:00:02.19,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs118}우유에 설탕이랑
+Dialogue: 0,0:00:02.19,0:00:03.18,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}바닐라를 넣고
+Dialogue: 1,0:00:02.19,0:00:03.18,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}바닐라를 넣고
+Dialogue: 0,0:00:03.18,0:00:03.70,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}커다란 통에
+Dialogue: 1,0:00:03.18,0:00:03.70,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}커다란 통에
+Dialogue: 0,0:00:03.70,0:00:04.66,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}섞으면 되는데
+Dialogue: 1,0:00:03.70,0:00:04.66,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}섞으면 되는데
+Dialogue: 0,0:00:04.66,0:00:05.12,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}문제는
+Dialogue: 1,0:00:04.66,0:00:05.12,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H002E2EFF&}문제는
+Dialogue: 0,0:00:05.12,0:00:06.45,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs104}섞자마자 직원들이
+Dialogue: 1,0:00:05.12,0:00:06.45,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs104}섞자마자 직원들이
+Dialogue: 0,0:00:06.45,0:00:07.03,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}국자로 다
+Dialogue: 1,0:00:06.45,0:00:07.03,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}국자로 다
+Dialogue: 0,0:00:07.03,0:00:08.07,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\fs118}퍼먹는다는 거임
+Dialogue: 1,0:00:07.03,0:00:08.07,Word,,0,0,0,,{\pos(540,1400)\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\fs118\c&H002E2EFF&}퍼먹는다는 거임
+Dialogue: 0,0:00:08.07,0:00:08.54,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}이럴 땐
+Dialogue: 1,0:00:08.07,0:00:08.54,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}이럴 땐
+Dialogue: 0,0:00:08.54,0:00:09.43,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}팔팔 끓여서
+Dialogue: 1,0:00:08.54,0:00:09.43,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H0000E1FF&}팔팔 끓여서
+Dialogue: 0,0:00:09.43,0:00:10.17,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\fs112}뜨거워서 못 먹게
+Dialogue: 1,0:00:09.43,0:00:10.17,Word,,0,0,0,,{\pos(540,1400)\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\fs112\c&H002E2EFF&}뜨거워서 못 먹게
+Dialogue: 0,0:00:10.17,0:00:10.94,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}하면 되는데
+Dialogue: 1,0:00:10.17,0:00:10.94,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}하면 되는데
+Dialogue: 0,0:00:10.94,0:00:11.40,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}문제는
+Dialogue: 1,0:00:10.94,0:00:11.40,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H002E2EFF&}문제는
+Dialogue: 0,0:00:11.40,0:00:11.94,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}직원들이
+Dialogue: 1,0:00:11.40,0:00:11.94,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}직원들이
+Dialogue: 0,0:00:11.94,0:00:12.87,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}포기를 안 하고
+Dialogue: 1,0:00:11.94,0:00:12.87,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}포기를 안 하고
+Dialogue: 0,0:00:12.87,0:00:13.34,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}통 앞에서
+Dialogue: 1,0:00:12.87,0:00:13.34,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}통 앞에서
+Dialogue: 0,0:00:13.34,0:00:14.16,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}후후 불면서
+Dialogue: 1,0:00:13.34,0:00:14.16,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}후후 불면서
+Dialogue: 0,0:00:14.16,0:00:15.03,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}식힌다는 거임
+Dialogue: 1,0:00:14.16,0:00:15.03,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}식힌다는 거임
+Dialogue: 0,0:00:15.03,0:00:15.80,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}그래서 하룻밤
+Dialogue: 1,0:00:15.03,0:00:15.80,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}그래서 하룻밤
+Dialogue: 0,0:00:15.80,0:00:16.34,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}재워서
+Dialogue: 1,0:00:15.80,0:00:16.34,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}재워서
+Dialogue: 0,0:00:16.34,0:00:17.38,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs89}직원들이 퇴근한 뒤에
+Dialogue: 1,0:00:16.34,0:00:17.38,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs89}직원들이 퇴근한 뒤에
+Dialogue: 0,0:00:17.38,0:00:18.32,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}식히면 되는데
+Dialogue: 1,0:00:17.38,0:00:18.32,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}식히면 되는데
+Dialogue: 0,0:00:18.32,0:00:18.76,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}문제는
+Dialogue: 1,0:00:18.32,0:00:18.76,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H002E2EFF&}문제는
+Dialogue: 0,0:00:18.76,0:00:19.31,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}직원들이
+Dialogue: 1,0:00:18.76,0:00:19.31,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}직원들이
+Dialogue: 0,0:00:19.31,0:00:20.22,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}퇴근을 안 하고
+Dialogue: 1,0:00:19.31,0:00:20.22,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}퇴근을 안 하고
+Dialogue: 0,0:00:20.22,0:00:20.84,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}통 옆에서
+Dialogue: 1,0:00:20.22,0:00:20.84,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}통 옆에서
+Dialogue: 0,0:00:20.84,0:00:21.78,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}같이 자 버림
+Dialogue: 1,0:00:20.84,0:00:21.78,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H002E2EFF&}같이 자 버림
+Dialogue: 0,0:00:21.78,0:00:22.30,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}다음 날엔
+Dialogue: 1,0:00:21.78,0:00:22.30,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}다음 날엔
+Dialogue: 0,0:00:22.30,0:00:23.20,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}이걸 얼리면서
+Dialogue: 1,0:00:22.30,0:00:23.20,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}이걸 얼리면서
+Dialogue: 0,0:00:23.20,0:00:24.05,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs112}공기를 넣어 줘야
+Dialogue: 1,0:00:23.20,0:00:24.05,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs112}공기를 넣어 줘야
+Dialogue: 0,0:00:24.05,0:00:24.96,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs120}부드러워지는데
+Dialogue: 1,0:00:24.05,0:00:24.96,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs120}부드러워지는데
+Dialogue: 0,0:00:24.96,0:00:25.36,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}문제는
+Dialogue: 1,0:00:24.96,0:00:25.36,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H002E2EFF&}문제는
+Dialogue: 0,0:00:25.36,0:00:26.17,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}공기를 어디서
+Dialogue: 1,0:00:25.36,0:00:26.17,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}공기를 어디서
+Dialogue: 0,0:00:26.17,0:00:27.05,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}구하냐는 거임
+Dialogue: 1,0:00:26.17,0:00:27.05,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}구하냐는 거임
+Dialogue: 0,0:00:27.05,0:00:27.52,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}이럴 땐
+Dialogue: 1,0:00:27.05,0:00:27.52,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}이럴 땐
+Dialogue: 0,0:00:27.52,0:00:28.58,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}밤새 후후 불던
+Dialogue: 1,0:00:27.52,0:00:28.58,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H0000E1FF&}밤새 후후 불던
+Dialogue: 0,0:00:28.58,0:00:29.23,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}직원들이
+Dialogue: 1,0:00:28.58,0:00:29.23,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}직원들이
+Dialogue: 0,0:00:29.23,0:00:30.00,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}볼이 빵빵하게
+Dialogue: 1,0:00:29.23,0:00:30.00,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H0000E1FF&}볼이 빵빵하게
+Dialogue: 0,0:00:30.00,0:00:30.63,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}입김을 넣어
+Dialogue: 1,0:00:30.00,0:00:30.63,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}입김을 넣어
+Dialogue: 0,0:00:30.63,0:00:31.46,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}주면 되는데
+Dialogue: 1,0:00:30.63,0:00:31.46,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}주면 되는데
+Dialogue: 0,0:00:31.46,0:00:31.93,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}문제는
+Dialogue: 1,0:00:31.46,0:00:31.93,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H002E2EFF&}문제는
+Dialogue: 0,0:00:31.93,0:00:33.12,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs112}전날 회식 메뉴가
+Dialogue: 1,0:00:31.93,0:00:33.12,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs112}전날 회식 메뉴가
+Dialogue: 0,0:00:33.12,0:00:34.08,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\fs104}마늘 보쌈이었다는
+Dialogue: 1,0:00:33.12,0:00:34.08,Word,,0,0,0,,{\pos(540,1400)\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\fs104\c&H002E2EFF&}마늘 보쌈이었다는
+Dialogue: 0,0:00:34.08,0:00:34.46,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}거임
+Dialogue: 1,0:00:34.08,0:00:34.46,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}거임
+Dialogue: 0,0:00:34.46,0:00:35.12,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}그래서 입김
+Dialogue: 1,0:00:34.46,0:00:35.12,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}그래서 입김
+Dialogue: 0,0:00:35.12,0:00:35.80,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}넣기 전엔
+Dialogue: 1,0:00:35.12,0:00:35.80,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}넣기 전엔
+Dialogue: 0,0:00:35.80,0:00:36.49,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}바닐라 껌을
+Dialogue: 1,0:00:35.80,0:00:36.49,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H0000E1FF&}바닐라 껌을
+Dialogue: 0,0:00:36.49,0:00:37.31,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}꼭 씹어야 함
+Dialogue: 1,0:00:36.49,0:00:37.31,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}꼭 씹어야 함
+Dialogue: 0,0:00:37.31,0:00:37.75,Shadow,,0,0,0,,{\pos(546,1686)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}이제 통에
+Dialogue: 1,0:00:37.31,0:00:37.75,Word,,0,0,0,,{\pos(540,1680)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}이제 통에
+Dialogue: 0,0:00:37.75,0:00:38.68,Shadow,,0,0,0,,{\pos(546,1686)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}담으면 되는데
+Dialogue: 1,0:00:37.75,0:00:38.68,Word,,0,0,0,,{\pos(540,1680)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}담으면 되는데
+Dialogue: 0,0:00:38.68,0:00:39.12,Shadow,,0,0,0,,{\pos(548,1688)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}문제는
+Dialogue: 1,0:00:38.68,0:00:39.12,Word,,0,0,0,,{\pos(540,1680)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H002E2EFF&}문제는
+Dialogue: 0,0:00:39.12,0:00:39.80,Shadow,,0,0,0,,{\pos(546,1686)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}입김이 너무
+Dialogue: 1,0:00:39.12,0:00:39.80,Word,,0,0,0,,{\pos(540,1680)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}입김이 너무
+Dialogue: 0,0:00:39.80,0:00:40.66,Shadow,,0,0,0,,{\pos(546,1686)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}많이 들어가서
+Dialogue: 1,0:00:39.80,0:00:40.66,Word,,0,0,0,,{\pos(540,1680)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}많이 들어가서
+Dialogue: 0,0:00:40.66,0:00:41.22,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}아이스크림이
+Dialogue: 1,0:00:40.66,0:00:41.22,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}아이스크림이
+Dialogue: 0,0:00:41.22,0:00:41.69,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}통째로
+Dialogue: 1,0:00:41.22,0:00:41.69,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}통째로
+Dialogue: 0,0:00:41.69,0:00:42.56,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}둥둥 떠오름
+Dialogue: 1,0:00:41.69,0:00:42.56,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H002E2EFF&}둥둥 떠오름
+Dialogue: 0,0:00:42.56,0:00:42.97,Shadow,,0,0,0,,{\pos(546,1686)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}이럴 땐
+Dialogue: 1,0:00:42.56,0:00:42.97,Word,,0,0,0,,{\pos(540,1680)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}이럴 땐
+Dialogue: 0,0:00:42.97,0:00:43.79,Shadow,,0,0,0,,{\pos(546,1686)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}뚜껑을 덮어서
+Dialogue: 1,0:00:42.97,0:00:43.79,Word,,0,0,0,,{\pos(540,1680)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}뚜껑을 덮어서
+Dialogue: 0,0:00:43.79,0:00:44.74,Shadow,,0,0,0,,{\pos(546,1686)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}누르면 되는데
+Dialogue: 1,0:00:43.79,0:00:44.74,Word,,0,0,0,,{\pos(540,1680)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}누르면 되는데
+Dialogue: 0,0:00:44.74,0:00:45.41,Shadow,,0,0,0,,{\pos(546,1686)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}뚜껑이 계속
+Dialogue: 1,0:00:44.74,0:00:45.41,Word,,0,0,0,,{\pos(540,1680)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}뚜껑이 계속
+Dialogue: 0,0:00:45.41,0:00:45.87,Shadow,,0,0,0,,{\pos(548,1688)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}뽁 하고
+Dialogue: 1,0:00:45.41,0:00:45.87,Word,,0,0,0,,{\pos(540,1680)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H002E2EFF&}뽁 하고
+Dialogue: 0,0:00:45.87,0:00:46.67,Shadow,,0,0,0,,{\pos(546,1686)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}튀어 오르니까
+Dialogue: 1,0:00:45.87,0:00:46.67,Word,,0,0,0,,{\pos(540,1680)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}튀어 오르니까
+Dialogue: 0,0:00:46.67,0:00:47.32,Shadow,,0,0,0,,{\pos(546,1106)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}직원 한 명이
+Dialogue: 1,0:00:46.67,0:00:47.32,Word,,0,0,0,,{\pos(540,1100)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}직원 한 명이
+Dialogue: 0,0:00:47.32,0:00:47.96,Shadow,,0,0,0,,{\pos(546,1106)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}뚜껑 위에
+Dialogue: 1,0:00:47.32,0:00:47.96,Word,,0,0,0,,{\pos(540,1100)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}뚜껑 위에
+Dialogue: 0,0:00:47.96,0:00:48.69,Shadow,,0,0,0,,{\pos(548,1108)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}올라앉음
+Dialogue: 1,0:00:47.96,0:00:48.69,Word,,0,0,0,,{\pos(540,1100)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H0000E1FF&}올라앉음
+Dialogue: 0,0:00:48.69,0:00:49.22,Shadow,,0,0,0,,{\pos(546,1686)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}그 상태로
+Dialogue: 1,0:00:48.69,0:00:49.22,Word,,0,0,0,,{\pos(540,1680)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}그 상태로
+Dialogue: 0,0:00:49.22,0:00:49.99,Shadow,,0,0,0,,{\pos(546,1686)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}영하 30도
+Dialogue: 1,0:00:49.22,0:00:49.99,Word,,0,0,0,,{\pos(540,1680)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}영하 30도
+Dialogue: 0,0:00:49.99,0:00:51.10,Shadow,,0,0,0,,{\pos(546,1686)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs118}냉동실에 넣어서
+Dialogue: 1,0:00:49.99,0:00:51.10,Word,,0,0,0,,{\pos(540,1680)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs118}냉동실에 넣어서
+Dialogue: 0,0:00:51.10,0:00:51.75,Shadow,,0,0,0,,{\pos(546,1686)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}꽁꽁 얼리면
+Dialogue: 1,0:00:51.10,0:00:51.75,Word,,0,0,0,,{\pos(540,1680)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}꽁꽁 얼리면
+Dialogue: 0,0:00:51.75,0:00:52.30,Shadow,,0,0,0,,{\pos(546,1686)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}되는데
+Dialogue: 1,0:00:51.75,0:00:52.30,Word,,0,0,0,,{\pos(540,1680)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}되는데
+Dialogue: 0,0:00:52.30,0:00:52.70,Shadow,,0,0,0,,{\pos(548,1688)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}문제는
+Dialogue: 1,0:00:52.30,0:00:52.70,Word,,0,0,0,,{\pos(540,1680)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H002E2EFF&}문제는
+Dialogue: 0,0:00:52.70,0:00:53.46,Shadow,,0,0,0,,{\pos(546,1686)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}뚜껑에 앉은
+Dialogue: 1,0:00:52.70,0:00:53.46,Word,,0,0,0,,{\pos(540,1680)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}뚜껑에 앉은
+Dialogue: 0,0:00:53.46,0:00:54.03,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}직원도
+Dialogue: 1,0:00:53.46,0:00:54.03,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}직원도
+Dialogue: 0,0:00:54.03,0:00:54.66,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}같이 꽁꽁
+Dialogue: 1,0:00:54.03,0:00:54.66,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}같이 꽁꽁
+Dialogue: 0,0:00:54.66,0:00:55.72,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\fs99}얼어 나온다는 거임
+Dialogue: 1,0:00:54.66,0:00:55.72,Word,,0,0,0,,{\pos(540,1400)\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\fs99\c&H002E2EFF&}얼어 나온다는 거임
+Dialogue: 0,0:00:55.72,0:00:56.72,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs112}그래서 그 직원은
+Dialogue: 1,0:00:55.72,0:00:56.72,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)\fs112}그래서 그 직원은
+Dialogue: 0,0:00:56.72,0:00:57.56,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}녹을 때까지
+Dialogue: 1,0:00:56.72,0:00:57.56,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}녹을 때까지
+Dialogue: 0,0:00:57.56,0:00:58.34,Shadow,,0,0,0,,{\pos(546,1406)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}투게더랑 같이
+Dialogue: 1,0:00:57.56,0:00:58.34,Word,,0,0,0,,{\pos(540,1400)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}투게더랑 같이
+Dialogue: 0,0:00:58.34,0:00:59.36,Shadow,,0,0,0,,{\pos(548,1408)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}전국을 돌게 됨
+Dialogue: 1,0:00:58.34,0:00:59.36,Word,,0,0,0,,{\pos(540,1400)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H0000E1FF&}전국을 돌게 됨
+Dialogue: 0,0:00:59.36,0:01:00.13,Shadow,,0,0,0,,{\pos(546,1686)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}그래서 지금도
+Dialogue: 1,0:00:59.36,0:01:00.13,Word,,0,0,0,,{\pos(540,1680)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}그래서 지금도
+Dialogue: 0,0:01:00.13,0:01:00.54,Shadow,,0,0,0,,{\pos(546,1686)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}집에서
+Dialogue: 1,0:01:00.13,0:01:00.54,Word,,0,0,0,,{\pos(540,1680)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}집에서
+Dialogue: 0,0:01:00.54,0:01:01.38,Shadow,,0,0,0,,{\pos(546,1686)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}뚜껑 열 때
+Dialogue: 1,0:01:00.54,0:01:01.38,Word,,0,0,0,,{\pos(540,1680)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}뚜껑 열 때
+Dialogue: 0,0:01:01.38,0:01:01.80,Shadow,,0,0,0,,{\pos(548,1688)\blur4\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)}뽁 하는
+Dialogue: 1,0:01:01.38,0:01:01.80,Word,,0,0,0,,{\pos(540,1680)\fs138\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\c&H002E2EFF&}뽁 하는
+Dialogue: 0,0:01:01.80,0:01:02.65,Shadow,,0,0,0,,{\pos(546,1686)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}소리가 나는 건
+Dialogue: 1,0:01:01.80,0:01:02.65,Word,,0,0,0,,{\pos(540,1680)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}소리가 나는 건
+Dialogue: 0,0:01:02.65,0:01:03.63,Shadow,,0,0,0,,{\pos(548,1688)\blur4\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\fs112}그날 직원 입김이
+Dialogue: 1,0:01:02.65,0:01:03.63,Word,,0,0,0,,{\pos(540,1680)\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)\fs112\c&H0000E1FF&}그날 직원 입김이
+Dialogue: 0,0:01:03.63,0:01:04.23,Shadow,,0,0,0,,{\pos(546,1686)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}빠져나오는
+Dialogue: 1,0:01:03.63,0:01:04.23,Word,,0,0,0,,{\pos(540,1680)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}빠져나오는
+Dialogue: 0,0:01:04.23,0:01:05.06,Shadow,,0,0,0,,{\pos(546,1686)\blur4\fscx80\fscy80\t(0,80,\fscx100\fscy100)}소리라고 함
+Dialogue: 1,0:01:04.23,0:01:05.06,Word,,0,0,0,,{\pos(540,1680)\fscx80\fscy80\t(0,80,\fscx100\fscy100)}소리라고 함

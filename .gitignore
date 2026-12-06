@@ -1,0 +1,31 @@
+# 로그인 정보 — 절대 올리지 않음
+**/.fish_profile/
+**/naver_prof/
+.env
+*.env
+
+# 남의 영상(레퍼런스 다운로드)
+bmat/refs_dl/*.mp4
+bmat/refs_dl/*.webm
+bmat/refs_dl/*.info.json
+
+# 빌드 찌꺼기·중간 파일
+**/_build/
+**/__pycache__/
+*.wav
+*.mkv
+bmat/voice/samples/gen_*.png
+bmat/voice/run/
+bmat/voice/t2dir/
+
+# 큰 중간 영상 (최종 완성본만 올림)
+out/*.mp4
+bmat/preview/*.mp4
+bmat/full/투게더만드는법_본편_v1.mp4
+
+# 배경음악은 원본 사이트에서 받기 (README 참고)
+assets/music/*.mp3
+
+# 남의 영상 화면 캡처, 예전 edge-tts 줄별 음성
+bmat/refs_dl/
+bmat/*/audio/line_*.mp3
