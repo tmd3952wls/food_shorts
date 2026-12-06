@@ -69,8 +69,11 @@ for n_, kw, _ in EM:
 
 ev = []
 for i, (t0, t1, w, hl) in enumerate(words):
-    nxt = words[i + 1][0] if i + 1 < len(words) else t1 + 0.4
-    end = nxt if nxt - t1 < 0.25 else t1 + 0.15
+    if i + 1 < len(words):
+        nxt = words[i + 1][0]
+        end = nxt if nxt - t1 < 0.25 else t1 + 0.15
+    else:
+        end = t1 + 10.0                        # 마지막 자막은 영상 끝까지 유지 (영상보다 길어도 잘려서 문제없음)
     if hl:
         pop = rf"\fs{BIG}\fscx70\fscy70\t(0,70,\fscx112\fscy112)\t(70,140,\fscx100\fscy100)"
         sh, col = SH + 2, COL[hl]

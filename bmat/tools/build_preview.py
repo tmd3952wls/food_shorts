@@ -70,7 +70,9 @@ def main():
     shutil.copy(ROOT / "assets" / "fonts" / "Jua-Regular.ttf", fdir / "Jua-Regular.ttf")
 
     # 3) 합성 + 소리 (cwd=work 에서 실행해 자막 경로 이스케이프 문제 피함)
-    inputs = ["-i", joined.name, "-i", base / spec["narration"], "-stream_loop", "-1", "-i", spec["bgm"]]
+    # bgm_start: 음악 파일 앞 무음·작은 도입부를 건너뛰어 영상 첫 프레임부터 음악이 들리게 함 (Run Amok = 1.6초)
+    inputs = ["-i", joined.name, "-i", base / spec["narration"],
+              "-stream_loop", "-1", "-ss", f"{spec.get('bgm_start', 0)}", "-i", spec["bgm"]]
     narr_idx, bgm_idx = 1, 2
     fc = ["[0:v]subtitles=subs.ass:fontsdir=fonts,format=yuv420p[vout]"]
     fc.append(f"[0:a]volume={spec.get('sfx_vol', 0.5)}[sfx]")

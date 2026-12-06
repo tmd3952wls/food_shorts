@@ -22,6 +22,7 @@ bmat/voice/t2dir/
 out/*.mp4
 bmat/preview/*.mp4
 bmat/full/투게더만드는법_본편_v1.mp4
+bmat/full/투게더만드는법_본편_v2.mp4
 
 # 배경음악은 원본 사이트에서 받기 (README 참고)
 assets/music/*.mp3

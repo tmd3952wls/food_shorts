@@ -3,7 +3,7 @@
 과자·아이스크림 같은 제품이 **공장에서 만들어지는 과정**을, 실제 공정 순서는 지키되 이유와 방법은 전부 엉터리인 **병맛 B급 클레이 애니메이션** 쇼츠로 만든다.
 첫 편은 **「투게더 만드는 법」**이다(9:16, 한국어, 55초).
 
-- 최종 완성본: `bmat/full/투게더만드는법_본편_v2.mp4`
+- 최종 완성본: `bmat/full/투게더만드는법_본편_v3.mp4`
 - 대본: `bmat/full/script_ko.txt`
 - 유튜브 제목·설명·태그: `bmat/full/youtube_metadata_ko.txt`
 
@@ -35,6 +35,7 @@
 | 강조 | 노랑(발견·희망) / 빨강(충격), 글자 크기 138 |
 | 분량 | **한 자막 2~3단어**. 0.33초보다 짧게 지나가는 덩어리는 옆 단어와 합친다 |
 | 긴 덩어리 | 7글자 이상이면 화면 폭(880px)에 맞게 글자를 줄인다 |
+| 마지막 자막 | 영상이 끝날 때까지 사라지지 않는다 |
 
 ### 목소리
 - **fish.audio "보이스1"**(모델 Fish Audio Drama 3)을 쓰고, 생성한 음성을 **1.1배속**으로 빠르게 한다.
@@ -46,6 +47,7 @@
 - 배경음악: **"Run Amok" — Kevin MacLeod (incompetech.com)**, CC BY 4.0
   - 저장소에는 넣지 않았다. incompetech.com에서 받아 `assets/music/RunAmok.mp3`에 둔다.
   - **유튜브 설명란에 출처를 반드시 적는다.**
+  - 음악 파일 앞 0.75초는 무음이고 1.6초까지는 작은 도입부라서, `spec.json`의 `bgm_start: 1.6`으로 건너뛰어 영상 첫 프레임부터 음악이 들리게 한다.
 
 ---
 
@@ -99,7 +101,7 @@ python bmat/tools/make_subs.py bmat/full/audio
 
 ### ⑦ 조립
 ```bash
-python bmat/tools/build_preview.py bmat/full/spec.json "bmat/full/투게더만드는법_본편_v2.mp4"
+python bmat/tools/build_preview.py bmat/full/spec.json "bmat/full/투게더만드는법_본편_v3.mp4"
 ```
 - `spec.json`의 `cuts[].end`는 컷이 끝나는 시각이다. 다음 컷의 첫 해설 줄 시작 −0.03초로 잡는다.
 - 각 컷은 그 길이에 맞게 속도를 바꾼다(setpts). `tpad`로 끝 프레임이 모자라지 않게 한다.
