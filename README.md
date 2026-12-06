@@ -113,8 +113,15 @@ python bmat/tools/build_preview.py bmat/full/spec.json "bmat/full/투게더만�
 - 프레임 수가 길이×30과 맞는지 본다.
 
 ### ⑨ 전달
-네이버 메일 '내게쓰기'로 저장한다. 첨부는 영상, 본문은 [제목] [설명] [태그] [업로드 설정] [대본] 순서다.
+```bash
+python tools/send_mail_factory.py "bmat/full/투게더만드는법_본편_v3.mp4" bmat/full/youtube_metadata_ko.txt "[공장쇼츠] 투게더 만드는 법 — 완성본 v3"
+```
+- 네이버 SMTP(앱 비밀번호)로 '내게쓰기'를 보낸다. 브라우저 로그인이 필요 없다.
+  - 앱 비밀번호는 `60SEC_YOUTUBE_AUTO_SHORT/.env`의 `NAVER_SMTP_USER`·`NAVER_SMTP_PASS`에 있다. 그 프로젝트의 send_mail.py를 그대로 불러 써서 화면에 출력되지 않는다.
+- SMTP 첨부 한도가 24MB라서, 넘으면 메일용 압축 사본(`*_mail.mp4`, 약 3Mbps)을 자동으로 만들어 첨부한다. 원본은 폴더와 GitHub에 있다.
+- 본문 순서: [제목] [설명] [태그] [업로드 설정] [대본]
 - 업로드 설정: 비공개 / 아동용 아님 / AI 사용 예
+- `tools/naver_self.py`(브라우저 방식, 원본 크기 첨부 가능)는 예비용이다. 네이버 로그인이 유지된 크롬이 있어야 한다.
 
 ---
 

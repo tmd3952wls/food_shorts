@@ -30,3 +30,5 @@ assets/music/*.mp3
 # 남의 영상 화면 캡처, 예전 edge-tts 줄별 음성
 bmat/refs_dl/
 bmat/*/audio/line_*.mp3
+tools/mailshots/
+bmat/full/*_mail.mp4
