@@ -9,7 +9,7 @@
  "cuts": [
   {
    "file": "C:/Users/tmd39/flow-mcp-out/SR_full/scene-01.mp4",
-   "end": 1.9
+   "end": 1.3
   },
   {
    "file": "C:/Users/tmd39/flow-mcp-out/SR_full/scene-02.mp4",
@@ -91,5 +91,7 @@
    "file": "C:/Users/tmd39/flow-mcp-out/SR_full/scene-21.mp4",
    "end": 60.76
   }
- ]
+ ],
+ "sfx_norm": -24,
+ "sfx_duck": true
 }
