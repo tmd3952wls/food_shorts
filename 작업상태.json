@@ -32,19 +32,19 @@
   },
   "episodes": {
     "투게더": "완료 (bmat/)",
-    "새우깡": "완료 saewoo/full/새우깡만드는법_본편_v2.mp4 + 4K 완성 saewoo/full/새우깡만드는법_본편_v2_4K.mp4 (2160x3840, 1801프레임, 404MB). 4K 메일 미발송(네이버 로그인 필요). 유튜브 업로드 남음",
+    "새우깡": "완료 saewoo/full/새우깡만드는법_본편_v2.mp4 + 4K saewoo/full/새우깡만드는법_본편_v2_4K.mp4 (2160x3840, 404MB) 네이버 대용량 메일 발송 완료(12-08). 유튜브 업로드 남음",
     "채널아트": "완료 channel_art/ (profile_800, banner_2560x1440, make_banner.py)",
     "신라면": "완료 shinramyun/full/신라면만드는법_본편_v3.mp4 (훅 1.3초, 화산·파마풀림·뽀글이 폭발 효과음만 낮춤, -14.1 LUFS), 메일·푸쉬 완료. 유튜브 업로드만 남음",
-    "홈런볼": "v1 완성 + 4K 완성 homerunball/full/홈런볼만드는법_본편_v1_4K.mp4 (2160x3840, 1934프레임, 414MB). 4K 메일 미발송(네이버 로그인 필요). 유튜브 업로드 남음"
+    "홈런볼": "v1 완성 + 4K homerunball/full/홈런볼만드는법_본편_v1_4K.mp4 (2160x3840, 414MB) 네이버 대용량 메일 발송 완료(12-08). 유튜브 업로드 남음"
   },
   "credits_left_approx": 14670,
   "current": {
-    "episode": "홈런볼·새우깡 4K 메일 대기",
-    "stage": "10_vmake 4K 파일 2개 완료. 공용 크롬(9333) 네이버 로그인이 풀려 naver_bigmail 이 LOGIN_NEEDED 로 멈춤(2026-12-08 03:5x, 60분 대기 시간초과)",
+    "episode": "홈런볼·새우깡 4K 메일 완료",
+    "stage": "10_vmake 4K + naver_bigmail 2건 발송 완료(2026-12-08)",
     "next": [
-      "사용자에게 공용 크롬 창에서 네이버 로그인 부탁 → 홈런볼 4K 메일: python naver_bigmail.py --video homerunball/full/홈런볼만드는법_본편_v1_4K.mp4 --name 홈런볼만드는법_4K --body-file homerunball/full/youtube_metadata_ko.txt --subject \"[무익한연구소 4K] 홈런볼 속이 비어 있는 진짜 이유\"",
-      "이어서 새우깡 4K 메일: --video saewoo/full/새우깡만드는법_본편_v2_4K.mp4 --name 새우깡만드는법_4K --body-file saewoo/full/youtube_metadata_ko.txt --subject \"[무익한연구소 4K] 바닷가 갈매기가 새우깡을 쫓아오는 진짜 이유\"",
-      "새우깡·신라면·홈런볼 유튜브 업로드 (무익한연구소 채널용 크롬 프로필 확인 필요)"
+      "신라면도 '고화질' 하면 같은 방식(vmake → naver_bigmail --body-file shinramyun/full/youtube_metadata_ko.txt --subject \"[무익한연구소 4K] <제목>\")",
+      "새우깡·신라면·홈런볼 유튜브 업로드 (무익한연구소 채널용 크롬 프로필 확인 필요)",
+      "새 제품 편"
     ]
   }
 }
