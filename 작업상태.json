@@ -19,7 +19,7 @@
     "7_검사": "프레임 수, blackdetect/freezedetect/silencedetect, ebur128 약 -14 LUFS, 자막 프레임 시트",
     "8_메일": "python tools/send_mail_factory.py <mp4> <metadata.txt> \"<제목>\" (네이버 내게쓰기, 24MB 넘으면 자동 압축)",
     "9_푸쉬": "git add/commit/push (컷 이미지·대본·오디오·완성본, 임시 _chk·take 폴더 제외)",
-    "10_vmake": "사용자가 '고화질 해' 라고 말할 때만 실행(자동 X). 그 전엔 평소처럼 SMTP 메일(압축본)로 확인용 전달. 실행: python C:/Users/tmd39/Desktop/60SEC_YOUTUBE_AUTO_SHORT/tools/vmake_upscale.py --video <최종.mp4> --out <최종_4K.mp4> (기본 fast·4k, 공용 크롬 .vmake_chrome 포트 9333, 화면 밖). 끝나면 4K 파일을 메일링: 같은 폴더 tools/naver_bigmail.py --video <4K.mp4> --name <한글이름> (SMTP 24MB 한도라 대용량 첨부). LOGIN_NEEDED면 즉시 사용자에게 알리고 --login. 결제창이면 멈춤(exit 4). 공용 크롬·다른 세션 탭 닫지 말 것."
+    "10_vmake": "사용자가 '고화질 해' 라고 말할 때만 실행(자동 X). 그 전엔 평소처럼 SMTP 메일(압축본)로 확인용 전달. 실행: python C:/Users/tmd39/Desktop/60SEC_YOUTUBE_AUTO_SHORT/tools/vmake_upscale.py --video <최종.mp4> --out <최종_4K.mp4> (기본 fast·4k, 공용 크롬 .vmake_chrome 포트 9333, 화면 밖). 끝나면 4K 파일을 메일링: 같은 폴더 tools/naver_bigmail.py --video <4K.mp4> --name <한글이름> (SMTP 24MB 한도라 대용량 첨부). LOGIN_NEEDED면 즉시 사용자에게 알리고 --login. 결제창이면 멈춤(exit 4). 공용 크롬·다른 세션 탭 닫지 말 것. | 12-08 보완: 50MB 넘는 영상은 스크립트가 자동 재인코딩(CDP 50MB 한도). 로그인 판정은 localStorage vmake-auth-store signedIn(예전엔 'Log in' 글자 유무라 익명 상태를 못 잡아 5초 미리보기만 됨). Download가 0바이트면 다운로드 주소에서 직접 받음. naver_bigmail 은 --body-file <youtube_metadata_ko.txt> --subject \"[무익한연구소 4K] <제목>\" 로 사용. 네이버 로그인이 공용 크롬(9333)에서 풀리면 사용자 로그인 필요"
   },
   "참고_예시_먼저_읽기": {
     "대본_형식": "saewoo/대본_v1_새우깡만드는법.md (같은 표 형식·말투로 작성)",
@@ -32,18 +32,19 @@
   },
   "episodes": {
     "투게더": "완료 (bmat/)",
-    "새우깡": "완료 saewoo/full/새우깡만드는법_본편_v2.mp4, 메일·푸쉬 완료. 유튜브 업로드만 남음",
+    "새우깡": "완료 saewoo/full/새우깡만드는법_본편_v2.mp4 + 4K 완성 saewoo/full/새우깡만드는법_본편_v2_4K.mp4 (2160x3840, 1801프레임, 404MB). 4K 메일 미발송(네이버 로그인 필요). 유튜브 업로드 남음",
     "채널아트": "완료 channel_art/ (profile_800, banner_2560x1440, make_banner.py)",
     "신라면": "완료 shinramyun/full/신라면만드는법_본편_v3.mp4 (훅 1.3초, 화산·파마풀림·뽀글이 폭발 효과음만 낮춤, -14.1 LUFS), 메일·푸쉬 완료. 유튜브 업로드만 남음",
-    "홈런볼": "v1 완성 homerunball/full/홈런볼만드는법_본편_v1.mp4 (64.5초, 1934프레임, -13.9 LUFS, 훅=HR_full scene-24, 효과음은 훅 0.5·컷14 크림 찍찍 0.4만 낮춤), 메일·푸쉬 완료. 사용자 검토 대기 → '고화질' 하면 vmake FAST 4K 후 naver_bigmail. 유튜브 업로드 남음"
+    "홈런볼": "v1 완성 + 4K 완성 homerunball/full/홈런볼만드는법_본편_v1_4K.mp4 (2160x3840, 1934프레임, 414MB). 4K 메일 미발송(네이버 로그인 필요). 유튜브 업로드 남음"
   },
   "credits_left_approx": 14670,
   "current": {
-    "episode": "홈런볼 v1 사용자 검토 대기",
-    "stage": "8_메일·9_푸쉬 완료. 수정 요청 오면 spec.json 고쳐 v2로 재조립. 컷→영상: 컷1=HR_full scene-24(scene-01은 업로드 시간초과 실패), 컷5=scene-22, 컷8=scene-23, 나머지 컷[2,3,4,6,7,9..23]=scene-02..21",
+    "episode": "홈런볼·새우깡 4K 메일 대기",
+    "stage": "10_vmake 4K 파일 2개 완료. 공용 크롬(9333) 네이버 로그인이 풀려 naver_bigmail 이 LOGIN_NEEDED 로 멈춤(2026-12-08 03:5x, 60분 대기 시간초과)",
     "next": [
-      "사용자가 '고화질' 하면 pipeline.10_vmake 실행(최종본 → 홈런볼만드는법_본편_v1_4K.mp4) 후 naver_bigmail 메일",
-      "새우깡·신라면·홈런볼 유튜브 업로드"
+      "사용자에게 공용 크롬 창에서 네이버 로그인 부탁 → 홈런볼 4K 메일: python naver_bigmail.py --video homerunball/full/홈런볼만드는법_본편_v1_4K.mp4 --name 홈런볼만드는법_4K --body-file homerunball/full/youtube_metadata_ko.txt --subject \"[무익한연구소 4K] 홈런볼 속이 비어 있는 진짜 이유\"",
+      "이어서 새우깡 4K 메일: --video saewoo/full/새우깡만드는법_본편_v2_4K.mp4 --name 새우깡만드는법_4K --body-file saewoo/full/youtube_metadata_ko.txt --subject \"[무익한연구소 4K] 바닷가 갈매기가 새우깡을 쫓아오는 진짜 이유\"",
+      "새우깡·신라면·홈런볼 유튜브 업로드 (무익한연구소 채널용 크롬 프로필 확인 필요)"
     ]
   }
 }

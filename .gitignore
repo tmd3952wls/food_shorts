@@ -49,3 +49,9 @@ homerunball/full/*_mail.mp4
 homerunball/full/_chk/
 homerunball/full/_build/
 homerunball/voice/take/
+
+# 4K 업스케일 결과(400MB대)·작업 로그
+*_4K.mp4
+_vmake.log
+_bigmail.log
+vmake_debug/
