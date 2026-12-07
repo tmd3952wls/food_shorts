@@ -1,0 +1,105 @@
+{
+ "narration": "audio/narration.wav",
+ "timing": "audio/timing.json",
+ "subs": "audio/subs.ass",
+ "bgm": "C:/Users/tmd39/Desktop/factory_shorts/assets/music/RunAmok.mp3",
+ "bgm_vol": 0.17,
+ "sfx_vol": 0.6,
+ "bgm_start": 1.6,
+ "cuts": [
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/HR_full/scene-24.mp4",
+   "end": 1.69,
+   "sfx": 0.5
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/HR_full/scene-02.mp4",
+   "end": 2.57
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/HR_full/scene-03.mp4",
+   "end": 6.86
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/HR_full/scene-04.mp4",
+   "end": 8.85
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/HR_full/scene-22.mp4",
+   "end": 11.58
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/HR_full/scene-05.mp4",
+   "end": 14.23
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/HR_full/scene-06.mp4",
+   "end": 17.59
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/HR_full/scene-23.mp4",
+   "end": 21.82
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/HR_full/scene-07.mp4",
+   "end": 25.64
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/HR_full/scene-08.mp4",
+   "end": 27.83
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/HR_full/scene-09.mp4",
+   "end": 30.92
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/HR_full/scene-10.mp4",
+   "end": 34.44
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/HR_full/scene-11.mp4",
+   "end": 36.24
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/HR_full/scene-12.mp4",
+   "end": 39.59,
+   "sfx": 0.4
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/HR_full/scene-13.mp4",
+   "end": 40.96
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/HR_full/scene-14.mp4",
+   "end": 44.31
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/HR_full/scene-15.mp4",
+   "end": 46.3
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/HR_full/scene-16.mp4",
+   "end": 48.86
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/HR_full/scene-17.mp4",
+   "end": 50.96
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/HR_full/scene-18.mp4",
+   "end": 53.06
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/HR_full/scene-19.mp4",
+   "end": 57.78
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/HR_full/scene-20.mp4",
+   "end": 59.14
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/HR_full/scene-21.mp4",
+   "end": 64.48
+  }
+ ]
+}
