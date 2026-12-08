@@ -1,0 +1,5 @@
+[
+ {"screen": 9, "word": "문제는", "kind": "warning", "color": "r", "why": "'문제는' 전환 1", "at": [230, 420], "at_why": "지붕 갈매기 얼굴 피해 하늘"},
+ {"screen": 24, "word": "문제는", "kind": "warning", "color": "r", "why": "'문제는' 전환 2"},
+ {"screen": 32, "word": "문제는", "kind": "warning", "color": "r", "why": "'문제는' 전환 3"}
+]
