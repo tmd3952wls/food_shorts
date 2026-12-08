@@ -1,6 +1,6 @@
 {
   "_사용법": "새 대화에서 '바탕화면 factory_shorts\\작업상태.json 읽고 이어서 해줘' 라고 하면 이 파일만 보고 이어서 작업함. 단계가 끝날 때마다 current 를 갱신.",
-  "channel": "무익한연구소 (병맛 공장 제조과정 점토 쇼츠, 9:16 한국어, 약 55~60초)",
+  "channel": "말안되는 연구소 (새 채널, 12-09 확정. 옛 이름 무익한연구소) — 병맛 공장 제조과정 점토 쇼츠, 9:16 한국어, 약 55~60초",
   "repo": "github tmd3952wls/food_shorts main — 상시 푸쉬 허락. 로그인 프로필(.fish_profile, naver_prof)·.env·남의 영상은 커밋 금지",
   "rules": [
     "첫 장면(1~3초)은 신기·자극·화려하게. 컷·영상 단계마다 다시 보고 약하면 묻지 말고 다시 만듦",
@@ -38,14 +38,15 @@
     "신라면": "완료 shinramyun/full/신라면만드는법_본편_v3.mp4 (훅 1.3초, 화산·파마풀림·뽀글이 폭발 효과음만 낮춤, -14.1 LUFS), 메일·푸쉬 완료. 유튜브 업로드만 남음",
     "홈런볼": "완료: v3_typo homerunball/full/홈런볼만드는법_본편_v3_typo.mp4 + 4K 홈런볼만드는법_본편_v3_typo_4K.mp4 (2160x3840, 434MB) 네이버 대용량 메일 발송·받은메일함 확인(12-09). 유튜브 업로드 남음(v3_typo 4K 로)",
     "초코파이": "진행 중: chocopie/대본_v1_초코파이만드는법.md (37줄 ~57초, 장치=손 큰 할머니 '많이 먹어' 두 배, 콜백=손주 12명→12개입, 상자 '情'=할머니 손글씨, 실제 48시간 숙성 사실 사용). 훅 A(초코파이 쩍 갈라지며 마시멜로 늘어남+초콜릿 폭발)/B(초콜릿 폭포+마시멜로 탑)",
-    "채널아트_v2": "새 채널용 다시 만듦(12-09, 채널명 미정): channel_art/v2/ 프로필 시안 3종 profile_A_yellow_smug·B_red_shock·C_mint_deadpan (800x800, make_profiles_v2.py) + 배너 banner_noname_2560x1440 (글자 없음). 채널명 받으면: cd channel_art/v2 && python make_banner_v2.py \"<채널명>\" [\"<부제>\"] → banner_2560x1440.png/jpg + _mobile/_desktop/_guides 미리보기. 부품 flow-mcp-out/CH2_parts, 누끼 v2/cut (rembg isnet)"
+    "채널아트_v2": "새 채널용 다시 만듦(12-09, 채널명 미정): channel_art/v2/ 프로필 시안 3종 profile_A_yellow_smug·B_red_shock·C_mint_deadpan (800x800, make_profiles_v2.py) + 배너 banner_noname_2560x1440 (글자 없음). 채널명 받으면: cd channel_art/v2 && python make_banner_v2.py \"<채널명>\" [\"<부제>\"] → banner_2560x1440.png/jpg + _mobile/_desktop/_guides 미리보기. 부품 flow-mcp-out/CH2_parts, 누끼 v2/cut (rembg isnet)",
+    "채널아트_v3": "최종(12-09): channel_art/v3/ — 뚱뚱한 직원. 배너 banner_2560x1440.png ('말안되는 연구소' + '아무도 안 궁금한 제조 과정을 알려드림'), banner_noname_*, 프로필 시안 profile_A_yellow_smug·B_red_shock·C_mint_deadpan (사용자 선택 대기). 다시 뽑기: cd channel_art/v3 && python make_banner_v3.py \"말안되는 연구소\" [\"부제\"]. 부품 flow-mcp-out/CH3_parts"
   },
   "credits_left_approx": 14670,
   "current": {
     "episode": "초코파이",
     "stage": "1_대본 v1 완료, 사용자 피드백 대기 (12-09)",
     "next": [
-      "채널명 받으면 배너에 이름 넣기 + 프로필 시안 선택 받기 (channel_art/v2)",
+      "채널아트 v3 프로필 A/B/C 선택 받기 (channel_art/v3), 배너 피드백",
       "피드백 반영 후 2_컷이미지 (chocopie/storyboard_v1, 훅 A·B 둘 다)",
       "유튜브 업로드는 사용자가 '나중에'로 미룸 — 무익한연구소 채널 크롬 프로필 미확인(프로필 목록에 이름 없음)",
       "자막은 4b 방식(가운데 한 줄, '문제는' 경고 배지만)"
