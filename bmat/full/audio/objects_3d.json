@@ -1,0 +1,8 @@
+[
+ {"screen": 4, "word": "문제는", "kind": "warning", "color": "r", "why": "첫 '문제는' 전환"},
+ {"screen": 14, "word": "문제는", "kind": "warning", "color": "r", "why": "둘째 '문제는' 전환"},
+ {"screen": 16, "word": "빵빵하게", "kind": "inflate", "color": "y", "why": "공기 주입 해결 (y)"},
+ {"screen": 24, "word": "뽁", "kind": "burst", "color": "r", "appear": "screen", "why": "뚜껑 뽁 반전 (r)", "at": [330, 880], "at_why": "일꾼 얼굴 피해 덕트 앞"},
+ {"screen": 26, "word": "30도", "kind": "snow", "color": "c", "why": "영하 30도 수치", "at": [950, 1130], "at_why": "투게더 로고 피해 오른쪽 연기 위 (30도 옆 뱃지)"},
+ {"screen": 32, "word": "뽁", "kind": "burst", "color": "r", "appear": "word", "pop_delay": 9, "why": "마지막 뽁 콜백", "at": [520, 780], "at_why": "로고 피해 뚜껑과 통 사이 (입김 빠지는 자리)"}
+]

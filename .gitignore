@@ -55,3 +55,13 @@ homerunball/voice/take/
 _vmake.log
 _bigmail.log
 vmake_debug/
+
+# 타이포+3D 자막 중간물 (joined.mkv·오버레이 mov·스틸·검사 시트)
+**/_build_typo/
+**/_build_typo_cuts.log
+**/style_frames_typo/raw/
+**/style_frames_typo/raw3d/
+**/style_frames_typo/_scan/
+**/frames/_sheet/
+**/frames/_z*.png
+homerunball/hf_test/
