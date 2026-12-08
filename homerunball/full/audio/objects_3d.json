@@ -1,8 +1,5 @@
 [
- {"screen": 6, "word": "문제는", "kind": "warning", "color": "r", "why": "첫 '문제는' 전환"},
- {"screen": 12, "word": "풍선처럼", "kind": "inflate", "color": "y", "why": "반죽이 풍선처럼 부풂 (y)"},
- {"screen": 16, "word": "문제는", "kind": "warning", "color": "r", "why": "둘째 '문제는' 전환"},
- {"screen": 20, "word": "뿜어져", "kind": "burst", "color": "r", "appear": "screen", "why": "크림 천장까지 뿜어짐 (r)"},
- {"screen": 24, "word": "온도는", "kind": "gauge", "color": "c", "why": "크림 넣는 힘·온도 수치", "appear": "screen"},
- {"screen": 29, "word": "날아가서", "kind": "burst", "color": "r", "appear": "screen", "why": "과자 수천 개 날아감 반전 (r)"}
+ {"screen": 10, "word": "문제는", "kind": "warning", "color": "r", "why": "첫 '문제는' 전환", "at": [210, 590], "at_why": "야구선수 얼굴 옆 빈 벽"},
+ {"screen": 29, "word": "문제는", "kind": "warning", "color": "r", "why": "둘째 '문제는' 전환"},
+ {"screen": 48, "word": "문제는", "kind": "warning", "color": "r", "why": "셋째 '문제는' 전환", "at": [190, 480], "at_why": "뒤쪽 직원 얼굴 피해 기계 앞"}
 ]

@@ -20,7 +20,7 @@
     "8_메일": "python tools/send_mail_factory.py <mp4> <metadata.txt> \"<제목>\" (네이버 내게쓰기, 24MB 넘으면 자동 압축)",
     "9_푸쉬": "git add/commit/push (컷 이미지·대본·오디오·완성본, 임시 _chk·take 폴더 제외)",
     "10_vmake": "사용자가 '고화질 해' 라고 말할 때만 실행(자동 X). 그 전엔 평소처럼 SMTP 메일(압축본)로 확인용 전달. 실행: python C:/Users/tmd39/Desktop/60SEC_YOUTUBE_AUTO_SHORT/tools/vmake_upscale.py --video <최종.mp4> --out <최종_4K.mp4> (기본 fast·4k, 공용 크롬 .vmake_chrome 포트 9333, 화면 밖). 끝나면 4K 파일을 메일링: 같은 폴더 tools/naver_bigmail.py --video <4K.mp4> --name <한글이름> (SMTP 24MB 한도라 대용량 첨부). LOGIN_NEEDED면 즉시 사용자에게 알리고 --login. 결제창이면 멈춤(exit 4). 공용 크롬·다른 세션 탭 닫지 말 것. | 12-08 보완: 50MB 넘는 영상은 스크립트가 자동 재인코딩(CDP 50MB 한도). 로그인 판정은 localStorage vmake-auth-store signedIn(예전엔 'Log in' 글자 유무라 익명 상태를 못 잡아 5초 미리보기만 됨). Download가 0바이트면 다운로드 주소에서 직접 받음. naver_bigmail 은 --body-file <youtube_metadata_ko.txt> --subject \"[무익한연구소 4K] <제목>\" 로 사용. 네이버 로그인이 공용 크롬(9333)에서 풀리면 사용자 로그인 필요",
-    "4b_자막_타이포(v4~)": "사용자 승인된 기본 방식(12-08): 1안 Clean Editorial + Three.js 3D. ① audio/phrases_typo.txt (한 줄=한 화면, ' / ' 2줄, 어절 안 끊기, 조사만 줄 X, 로고 겹치면 줄 끝 @y) ② audio/objects_3d.json 큐 5~7곳 (kind warning|snow|gauge|inflate|burst, color y|r|c, appear word|screen, at [x,y]=얼굴·로고 피할 때) ③ cd <제품>/full && python ../../bmat/tools/build_preview_typo.py spec.json <out.mp4> --cuts-only (joined.mkv) ④ 스틸 검토: python ../../bmat/tools/make_typo_subs.py audio --style A --total <마지막컷end> --spec spec.json --objects audio/objects_3d.json --frames <f,...> --still-dir style_frames_typo/raw ⑤ 전체: 같은 명령 --out _build_typo/typo_overlay.mov → build_preview_typo.py spec.json <out> --overlay _build_typo/typo_overlay.mov ⑥ 검수: frames/ref_strip.png, 3d_spring_strip.png, 3d_burst_strip.png, all_screens_sheet.jpg, qa.json (겹침 0, black/freeze 없음, -14 LUFS, 프레임수)"
+    "4b_자막_타이포(v4~)": "사용자 승인된 기본 방식(12-08): 1안 Clean Editorial + Three.js 3D. ① audio/phrases_typo.txt (한 줄=한 화면, ' / ' 2줄, 어절 안 끊기, 조사만 줄 X, 로고 겹치면 줄 끝 @y) ② audio/objects_3d.json 큐 5~7곳 (kind warning|snow|gauge|inflate|burst, color y|r|c, appear word|screen, at [x,y]=얼굴·로고 피할 때) ③ cd <제품>/full && python ../../bmat/tools/build_preview_typo.py spec.json <out.mp4> --cuts-only (joined.mkv) ④ 스틸 검토: python ../../bmat/tools/make_typo_subs.py audio --style A --total <마지막컷end> --spec spec.json --objects audio/objects_3d.json --frames <f,...> --still-dir style_frames_typo/raw ⑤ 전체: 같은 명령 --out _build_typo/typo_overlay.mov → build_preview_typo.py spec.json <out> --overlay _build_typo/typo_overlay.mov ⑥ 검수: frames/ref_strip.png, 3d_spring_strip.png, 3d_burst_strip.png, all_screens_sheet.jpg, qa.json (겹침 0, black/freeze 없음, -14 LUFS, 프레임수) | 12-09 사용자 확정: 자막은 화면 가운데 고정(--bottom 1015, 가운데 가로 띠 스크림 자동), 한 화면에 한 줄만(phrases_typo 에 ' / ' 쓰지 말 것), 3D 는 '문제는' 경고 배지(warning)만 — 구슬(inflate/burst)·게이지는 주제와 달라 쓰지 않음. 배지가 얼굴을 가리면 at [x,y] 로 옮김"
   },
   "참고_예시_먼저_읽기": {
     "대본_형식": "saewoo/대본_v1_새우깡만드는법.md (같은 표 형식·말투로 작성)",
@@ -36,16 +36,16 @@
     "새우깡": "완료 saewoo/full/새우깡만드는법_본편_v2.mp4 + 4K saewoo/full/새우깡만드는법_본편_v2_4K.mp4 (2160x3840, 404MB) 네이버 대용량 메일 발송 완료(12-08). 유튜브 업로드 남음",
     "채널아트": "완료 channel_art/ (profile_800, banner_2560x1440, make_banner.py)",
     "신라면": "완료 shinramyun/full/신라면만드는법_본편_v3.mp4 (훅 1.3초, 화산·파마풀림·뽀글이 폭발 효과음만 낮춤, -14.1 LUFS), 메일·푸쉬 완료. 유튜브 업로드만 남음",
-    "홈런볼": "v1 완성 + 4K(v1) 메일 완료. 12-08 v2_typo 완성: homerunball/full/홈런볼만드는법_본편_v2_typo.mp4 (프리미엄 타이포 1안 + Three.js 3D 6곳, 64.47s 1934f, -13.9 LUFS) SMTP 메일 발송 완료. 유튜브 업로드는 v2_typo 로 할 예정(사용자 확인). 4K 는 '고화질' 하면"
+    "홈런볼": "v1 + 4K(v1) 메일 완료. 12-08 v2_typo(구슬·게이지 포함) → 사용자 피드백으로 12-09 v3_typo 완성: homerunball/full/홈런볼만드는법_본편_v3_typo.mp4 (자막 화면 가운데 고정 --bottom 1015, 한 화면 한 줄 64화면, 3D 는 '문제는' 경고 배지 3곳만) SMTP 메일 발송 완료. 유튜브 업로드 남음(v3_typo 로). 4K 는 '고화질' 하면"
   },
   "credits_left_approx": 14670,
   "current": {
-    "episode": "홈런볼 v2_typo (타이포+3D) 완성·메일 완료",
-    "stage": "12-08 렌더·검수·SMTP 메일 완료",
+    "episode": "홈런볼 v3_typo 완성·메일 완료",
+    "stage": "12-09",
     "next": [
-      "홈런볼 v2_typo 유튜브 업로드 / '고화질' 하면 vmake 4K",
-      "새우깡·신라면도 타이포+3D 로 다시 할지 사용자에게 확인",
-      "새 제품 편은 4b_자막_타이포 방식으로"
+      "사용자 확인 후 홈런볼 v3_typo 유튜브 업로드 / '고화질' 하면 vmake 4K",
+      "새우깡·신라면도 이 방식으로 다시 할지 확인",
+      "새 제품 편은 4b 방식"
     ]
   },
   "typo_experiment": {

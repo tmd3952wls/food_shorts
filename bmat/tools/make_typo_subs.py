@@ -71,7 +71,7 @@ def text_on(bg):
     return "#FFFFFF" if contrast(bg, "#FFFFFF") >= 4.5 else "#111111"
 
 
-def build_screens(audio_dir: Path, total_f: int, cut_frames=None):
+def build_screens(audio_dir: Path, total_f: int, cut_frames=None, bottom_y=None):
     timing = json.loads((audio_dir / "timing.json").read_text(encoding="utf-8"))
     em = json.loads((audio_dir / "emphasis.json").read_text(encoding="utf-8"))
     words = [{"n": e["n"], "t0": w[0], "t1": w[1], "w": CLEAN(w[2]), "em": None}
@@ -85,7 +85,7 @@ def build_screens(audio_dir: Path, total_f: int, cut_frames=None):
     phr = [l.strip() for l in (audio_dir / "phrases_typo.txt").read_text(encoding="utf-8").splitlines() if l.strip()]
     screens, i = [], 0
     for s in phr:
-        bottom = BOTTOM_Y
+        bottom = bottom_y or BOTTOM_Y
         if "@" in s:
             s, b = s.rsplit("@", 1)
             s, bottom = s.strip(), int(b)
@@ -163,7 +163,10 @@ window.setup = async (SCREENS, ST, CUES) => {
     document.fonts.load('700 91px "Noto Serif KR"', samp)]);
   await document.fonts.ready;
   const stage = document.getElementById('stage');
-  if (ST.scrim) { const s = document.createElement('div'); s.id = 'scrim'; stage.appendChild(s); }
+  if (ST.scrim) { const s = document.createElement('div'); s.id = 'scrim'; stage.appendChild(s);
+    if (ST.band) {   // 자막을 화면 가운데에 둘 땐 아래 그라데이션 대신 자막 뒤 가로 띠만 은은하게
+      s.style.cssText = `top:${ST.band[0]}px;bottom:auto;height:${ST.band[1]}px;` +
+        'background:linear-gradient(to bottom,rgba(0,0,0,0) 0%,rgba(0,0,0,.26) 38%,rgba(0,0,0,.26) 62%,rgba(0,0,0,0) 100%)'; } }
   let cv = null;                     // 3D 캔버스: 스크림 위, 자막 아래 (자막 글자를 덮지 않음)
   if (CUES && CUES.length) { cv = document.createElement('canvas'); cv.id = 'three-layer'; cv.width = 1080; cv.height = 1920;
     cv.style.cssText = 'position:absolute;left:0;top:0;width:1080px;height:1920px'; stage.appendChild(cv); }
@@ -265,7 +268,7 @@ def build_cues(path, screens):
 
 
 def render(audio_dir, style, total, out=None, stills=None, still_dir=None, serif_dy=0.0, spec=None,
-           objects=None, still_frames=None):
+           objects=None, still_frames=None, bottom_y=None):
     total_f = round(total * FPS)
     cut_frames = None
     if spec:
@@ -273,7 +276,9 @@ def render(audio_dir, style, total, out=None, stills=None, still_dir=None, serif
     st = dict(STYLES[style])
     st["box"] = {"y": st["y"], "r": st["r"]}
     st["box_text"] = {k: text_on(v) for k, v in st["box"].items()}
-    screens = build_screens(audio_dir, total_f, cut_frames)
+    screens = build_screens(audio_dir, total_f, cut_frames, bottom_y)
+    if bottom_y and bottom_y < 1300 and st["scrim"]:
+        st["band"] = [bottom_y - 230, 300]          # 한 줄 자막(약 110px) 위아래로 넉넉한 띠
     cues = build_cues(objects, screens) if objects else []
     html = (HTML.replace("__F__", ORIGIN + "/fonts").replace("__ORIGIN__", ORIGIN)
             .replace("__MAXW__", str(MAX_W)).replace("__BOTTOM__", str(H - BOTTOM_Y))
@@ -400,11 +405,12 @@ def main():
     ap.add_argument("--spec", help="spec.json — 컷 경계에서 자막 묶음을 끝내기 위해 읽음")
     ap.add_argument("--objects", help="objects_3d.json — Three.js 3D 오브제 큐시트")
     ap.add_argument("--frames", help="쉼표로 구분한 프레임 번호 (스틸)")
+    ap.add_argument("--bottom", type=int, help="모든 자막 묶음의 아래 끝 y (기본 1460). 화면 가운데 고정이면 1015")
     a = ap.parse_args()
     stills = [float(x) for x in a.stills.split(",")] if a.stills else None
     frames = [int(x) for x in a.frames.split(",")] if a.frames else None
     render(Path(a.audio_dir).resolve(), a.style, a.total, a.out, stills, a.still_dir, a.serif_dy, a.spec,
-           a.objects, frames)
+           a.objects, frames, a.bottom)
 
 
 if __name__ == "__main__":
