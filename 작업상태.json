@@ -37,19 +37,19 @@
     "채널아트": "완료 channel_art/ (profile_800, banner_2560x1440, make_banner.py)",
     "신라면": "완료 shinramyun/full/신라면만드는법_본편_v3.mp4 (훅 1.3초, 화산·파마풀림·뽀글이 폭발 효과음만 낮춤, -14.1 LUFS), 메일·푸쉬 완료. 유튜브 업로드만 남음",
     "홈런볼": "완료: v3_typo homerunball/full/홈런볼만드는법_본편_v3_typo.mp4 + 4K 홈런볼만드는법_본편_v3_typo_4K.mp4 (2160x3840, 434MB) 네이버 대용량 메일 발송·받은메일함 확인(12-09). 유튜브 업로드 남음(v3_typo 4K 로)",
-    "초코파이": "진행 중: chocopie/대본_v1_초코파이만드는법.md (37줄 ~57초, 장치=손 큰 할머니 '많이 먹어' 두 배, 콜백=손주 12명→12개입, 상자 '情'=할머니 손글씨, 실제 48시간 숙성 사실 사용). 훅 A(초코파이 쩍 갈라지며 마시멜로 늘어남+초콜릿 폭발)/B(초콜릿 폭포+마시멜로 탑)",
+    "초코파이": "진행 중: chocopie/대본_v1_초코파이만드는법.md (37줄 ~57초, 장치=손 큰 할머니 '많이 먹어' 두 배, 콜백=손주 12명→12개입, 상자 '情'=할머니 손글씨, 실제 48시간 숙성 사실 사용). 훅 A(초코파이 쩍 갈라지며 마시멜로 늘어남+초콜릿 폭발)/B(초콜릿 폭포+마시멜로 탑) — 크리스마스 편 뒤로 미룸",
     "채널아트_v2": "새 채널용 다시 만듦(12-09, 채널명 미정): channel_art/v2/ 프로필 시안 3종 profile_A_yellow_smug·B_red_shock·C_mint_deadpan (800x800, make_profiles_v2.py) + 배너 banner_noname_2560x1440 (글자 없음). 채널명 받으면: cd channel_art/v2 && python make_banner_v2.py \"<채널명>\" [\"<부제>\"] → banner_2560x1440.png/jpg + _mobile/_desktop/_guides 미리보기. 부품 flow-mcp-out/CH2_parts, 누끼 v2/cut (rembg isnet)",
-    "채널아트_v3": "최종(12-09): channel_art/v3/ — 뚱뚱한 직원. 배너 banner_2560x1440.png ('말안되는 연구소' + '아무도 안 궁금한 제조 과정을 알려드림'), banner_noname_*, 프로필 시안 profile_A_yellow_smug·B_red_shock·C_mint_deadpan (사용자 선택 대기). 다시 뽑기: cd channel_art/v3 && python make_banner_v3.py \"말안되는 연구소\" [\"부제\"]. 부품 flow-mcp-out/CH3_parts"
+    "채널아트_v3": "최종(12-09): channel_art/v3/ — 뚱뚱한 직원. 배너 banner_2560x1440.png ('말안되는 연구소' + '아무도 안 궁금한 제조 과정을 알려드림'), banner_noname_*, 프로필 시안 profile_A_yellow_smug·B_red_shock·C_mint_deadpan (사용자 선택 대기). 다시 뽑기: cd channel_art/v3 && python make_banner_v3.py \"말안되는 연구소\" [\"부제\"]. 부품 flow-mcp-out/CH3_parts",
+    "산타": "진행 중: santa/대본_v1_산타만나는법.md (26줄 ~52초, 어이없는 공식: 실눈 꿀팁→무궁화 꽃이 피었습니다 규칙→거울·CCTV·선글라스 대치→핀란드 산타마을 1년 내내). 크리스마스 전(12-20 전후) 업로드 목표"
   },
   "credits_left_approx": 14670,
   "current": {
-    "episode": "초코파이",
+    "episode": "산타",
     "stage": "1_대본 v1 완료, 사용자 피드백 대기 (12-09)",
     "next": [
-      "채널아트 v3 프로필 A/B/C 선택 받기 (channel_art/v3), 배너 피드백",
-      "피드백 반영 후 2_컷이미지 (chocopie/storyboard_v1, 훅 A·B 둘 다)",
-      "유튜브 업로드는 사용자가 '나중에'로 미룸 — 무익한연구소 채널 크롬 프로필 미확인(프로필 목록에 이름 없음)",
-      "자막은 4b 방식(가운데 한 줄, '문제는' 경고 배지만)"
+      "피드백 반영 후 2_컷이미지 (santa/storyboard_v1, 훅 A·B 둘 다, 산타·순록 점토 디자인 고정)",
+      "채널아트 v3 프로필 A/B/C 선택 대기",
+      "유튜브 업로드는 새 채널 '말안되는 연구소' 개설 후"
     ]
   },
   "typo_experiment": {
