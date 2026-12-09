@@ -25,7 +25,7 @@ def interp(kind):
 
 
 # ---------------------------------------------------------------- 재질
-def clay(name, color, rough=0.6, sss=0.12, bump=0.35, fp=0.12, shiny=False):
+def clay(name, color, rough=0.72, sss=0.12, bump=0.45, fp=0.3, shiny=False, dent=0.35):
     m = bpy.data.materials.new(name)
     m.use_nodes = True
     nt = m.node_tree; N = nt.nodes; L = nt.links
@@ -37,7 +37,7 @@ def clay(name, color, rough=0.6, sss=0.12, bump=0.35, fp=0.12, shiny=False):
     p.inputs["Subsurface Scale"].default_value = 0.04
     tc = N.new("ShaderNodeTexCoord")
     nz = N.new("ShaderNodeTexNoise"); nz.inputs["Scale"].default_value = 9; nz.inputs["Detail"].default_value = 8
-    vo = N.new("ShaderNodeTexVoronoi"); vo.inputs["Scale"].default_value = 70
+    vo = N.new("ShaderNodeTexVoronoi"); vo.inputs["Scale"].default_value = 45
     try:
         vo.feature = "DISTANCE_TO_EDGE"
     except Exception:
@@ -48,10 +48,18 @@ def clay(name, color, rough=0.6, sss=0.12, bump=0.35, fp=0.12, shiny=False):
     L.new(nz.outputs["Fac"], b1.inputs["Height"])
     L.new(vo.outputs["Distance"], b2.inputs["Height"])
     L.new(b1.outputs["Normal"], b2.inputs["Normal"])
-    L.new(b2.outputs["Normal"], p.inputs["Normal"])
+    nd = N.new("ShaderNodeTexNoise"); nd.inputs["Scale"].default_value = 28; nd.inputs["Detail"].default_value = 3
+    b3 = N.new("ShaderNodeBump"); b3.inputs["Strength"].default_value = dent; b3.inputs["Distance"].default_value = 0.008
+    L.new(tc.outputs["Object"], nd.inputs["Vector"]); L.new(nd.outputs["Fac"], b3.inputs["Height"])
+    L.new(b2.outputs["Normal"], b3.inputs["Normal"])
+    L.new(b3.outputs["Normal"], p.inputs["Normal"])
+    try:
+        p.inputs["Specular IOR Level"].default_value = 0.3
+    except Exception:
+        pass
     # 살짝 얼룩진 색
     mix = N.new("ShaderNodeMix"); mix.data_type = "RGBA"; mix.blend_type = "MULTIPLY"
-    mix.inputs["Factor"].default_value = 0.12
+    mix.inputs["Factor"].default_value = 0.18
     nz2 = N.new("ShaderNodeTexNoise"); nz2.inputs["Scale"].default_value = 3
     L.new(tc.outputs["Object"], nz2.inputs["Vector"])
     mix.inputs[6].default_value = (*color, 1)
@@ -70,12 +78,13 @@ def flat(name, color, rough=0.8, emit=0.0):
 
 
 def cardboard(name, color):
-    m = clay(name, color, rough=0.85, sss=0.0, bump=0.15, fp=0.0)
+    m = clay(name, color, rough=0.9, sss=0.0, bump=0.12, fp=0.0, dent=0.1)
     nt = m.node_tree; N = nt.nodes; L = nt.links
-    w = N.new("ShaderNodeTexWave"); w.inputs["Scale"].default_value = 22; w.inputs["Distortion"].default_value = 0.4
-    b = N.new("ShaderNodeBump"); b.inputs["Strength"].default_value = 0.12
+    w = N.new("ShaderNodeTexWave"); w.inputs["Scale"].default_value = 70; w.inputs["Distortion"].default_value = 0.0
+    b = N.new("ShaderNodeBump"); b.inputs["Strength"].default_value = 0.7; b.inputs["Distance"].default_value = 0.01
     tc = [n for n in N if n.type == "TEX_COORD"][0]
     L.new(tc.outputs["Object"], w.inputs["Vector"]); L.new(w.outputs["Fac"], b.inputs["Height"])
+    L.new([n for n in N if n.type == "BUMP"][-2].outputs["Normal"], b.inputs["Normal"])
     L.new(b.outputs["Normal"], N["Principled BSDF"].inputs["Normal"])
     return m
 
@@ -112,10 +121,18 @@ TIE = {"red": clay("tie_red", (0.75, 0.06, 0.05)), "blue": clay("tie_blue", (0.0
 BLACK = clay("glasses", (0.02, 0.02, 0.02), rough=0.3, sss=0.0)
 NET = clay("net", (0.98, 0.98, 0.98), sss=0.0, bump=0.0)
 PAPER = flat("paper", (0.95, 0.94, 0.9), rough=0.9)
-WALL = cardboard("wall", (0.5, 0.33, 0.18))
+WALL = cardboard("wall", (0.46, 0.3, 0.15))
+WALL2 = cardboard("wall2", (0.4, 0.26, 0.13))
+FLOORC = cardboard("floorc", (0.36, 0.23, 0.11))
+TAPE = clay("tape", (0.75, 0.62, 0.38), rough=0.35, sss=0.0, bump=0.05, fp=0.0, dent=0.05)
+SEAM = flat("seam", (0.08, 0.05, 0.03))
+FELT = clay("felt", (0.04, 0.22, 0.08), rough=0.95, sss=0.0, bump=0.6, fp=0.0, dent=0.6)
+STICK = clay("stick", (0.72, 0.5, 0.28), rough=0.7, sss=0.0, bump=0.2, fp=0.0, dent=0.15)
+CAB = cardboard("cab", (0.5, 0.35, 0.2))
+PIN = {c: clay("pin" + str(i), c, rough=0.3, sss=0.0, bump=0.0, fp=0.0, dent=0.0) for i, c in enumerate([(0.8, 0.05, 0.05), (0.05, 0.3, 0.8), (0.9, 0.7, 0.05)])}
 FLOOR = wood("floor", (0.3, 0.16, 0.07))
 TABLEW = wood("table", (0.42, 0.22, 0.1))
-SKY = flat("sky", (0.55, 0.75, 1.0), emit=2.0)
+SKY = flat("sky", (0.35, 0.6, 0.95), emit=0.7)
 BOARD = clay("board", (0.96, 0.96, 0.95), rough=0.3, sss=0.0, bump=0.05)
 FRAMEM = clay("frame", (0.55, 0.55, 0.58), rough=0.4)
 LEAF = clay("leaf", (0.18, 0.5, 0.15))
@@ -123,7 +140,7 @@ POT = clay("pot", (0.7, 0.32, 0.2))
 
 
 # ---------------------------------------------------------------- 도형 도우미
-def lumpy(o, sub=2, amt=0.018, scale=0.6):
+def lumpy(o, sub=2, amt=0.03, scale=0.4):
     o.modifiers.new("sub", "SUBSURF").levels = sub
     o.modifiers["sub"].render_levels = sub
     if amt:
@@ -131,7 +148,7 @@ def lumpy(o, sub=2, amt=0.018, scale=0.6):
         d = o.modifiers.new("lump", "DISPLACE"); d.texture = t; d.strength = amt; d.texture_coords = "OBJECT"
 
 
-def sph(name, loc, scale, mat, parent=None, rot=(0, 0, 0), amt=0.015, seg=24):
+def sph(name, loc, scale, mat, parent=None, rot=(0, 0, 0), amt=0.028, seg=24):
     bpy.ops.mesh.primitive_uv_sphere_add(segments=seg, ring_count=seg // 2, radius=1, location=loc, rotation=rot)
     o = bpy.context.object; o.name = name; o.scale = scale
     o.data.materials.append(mat)
@@ -167,36 +184,65 @@ def empty(name, loc=(0, 0, 0), parent=None):
     return o
 
 
-# ---------------------------------------------------------------- 방
-bpy.ops.mesh.primitive_plane_add(size=14, location=(0, 0, 0)); fl = bpy.context.object; fl.data.materials.append(FLOOR)
-box("wall_back", (0, 2.6, 2.5), (9, 0.1, 5), WALL, bevel=0)
-box("ceiling", (0, 0, 4.6), (9, 9, 0.1), WALL, bevel=0)
-box("wall_left", (-3.2, 0, 2.5), (0.1, 9, 5), WALL, bevel=0)
-box("wall_right", (3.2, 0, 2.5), (0.1, 9, 5), WALL, bevel=0)
-# 창문
-box("win_frame", (1.35, 2.53, 3.1), (1.4, 0.08, 1.2), FRAMEM)
-box("win_sky", (1.35, 2.48, 3.1), (1.22, 0.02, 1.02), SKY, bevel=0)
-box("win_bar_v", (1.35, 2.46, 3.1), (0.06, 0.04, 1.05), FRAMEM)
-box("win_bar_h", (1.35, 2.46, 3.1), (1.25, 0.04, 0.06), FRAMEM)
-# 화이트보드 (글자 없음)
-box("board_frame", (-1.25, 2.52, 2.9), (1.7, 0.06, 1.05), FRAMEM)
-box("board", (-1.25, 2.48, 2.9), (1.58, 0.04, 0.93), BOARD, bevel=0.01)
+# ---------------------------------------------------------------- 방 (골판지 상자 디오라마)
+box("floor_back", (0, 0, -0.03), (14, 14, 0.04), SEAM, bevel=0)
+for i, (x0, w_) in enumerate([(-3.0, 3.0), (0.03, 3.0), (3.06, 3.0)]):
+    box(f"floor{i}", (x0, 0, 0), (w_ - 0.03, 14, 0.02), FLOORC, bevel=0.004)
+box("wall_backing", (0, 2.7, 2.5), (9, 0.05, 5), SEAM, bevel=0)
+for i, x0 in enumerate([-3.0, 0.0, 3.0]):
+    box(f"wall_back{i}", (x0, 2.6, 2.3), (2.97, 0.1, 4.6), WALL if i % 2 == 0 else WALL2, bevel=0.01)
+for x0 in (-1.5, 1.5):
+    box(f"tape{x0}", (x0, 2.54, 2.3), (0.16, 0.02, 4.6), TAPE, bevel=0.003)
+box("ceiling", (0, 0, 4.6), (9, 9, 0.1), WALL2, bevel=0)
+box("wall_left", (-3.2, 0, 2.5), (0.1, 9, 5), WALL2, bevel=0)
+box("wall_right", (3.2, 0, 2.5), (0.1, 9, 5), WALL2, bevel=0)
+# 창문 (골판지 틀)
+box("win_frame", (1.55, 2.53, 3.15), (1.2, 0.08, 1.05), CAB, bevel=0.02)
+box("win_sky", (1.55, 2.48, 3.15), (1.02, 0.02, 0.87), SKY, bevel=0)
+box("win_bar_v", (1.55, 2.46, 3.15), (0.06, 0.04, 0.9), CAB)
+box("win_bar_h", (1.55, 2.46, 3.15), (1.05, 0.04, 0.06), CAB)
+# 초록 펠트 게시판 + 압정 (글자 없음)
+box("cork_frame", (-1.3, 2.52, 3.0), (1.35, 0.08, 0.95), STICK, bevel=0.02)
+box("cork", (-1.3, 2.47, 3.0), (1.2, 0.04, 0.8), FELT, bevel=0.01)
+for i, (px, pz) in enumerate([(-1.75, 3.25), (-0.95, 3.3), (-1.4, 2.8), (-0.8, 2.75)]):
+    sph(f"pin{i}", (px, 2.43, pz), (0.04, 0.03, 0.04), list(PIN.values())[i % 3], amt=0)
+box("note", (-1.6, 2.445, 2.95), (0.28, 0.01, 0.34), PAPER, rot=(0, 0.08, 0), bevel=0)
 # 시계 (숫자 없음)
-cyl("clock", (0.1, 2.5, 3.95), 0.26, 0.06, BOARD, rot=(math.pi / 2, 0, 0))
-cyl("clock_rim", (0.1, 2.52, 3.95), 0.29, 0.05, FRAMEM, rot=(math.pi / 2, 0, 0))
-box("clock_h", (0.1, 2.45, 4.02), (0.03, 0.02, 0.15), BLACK, bevel=0.005)
-box("clock_m", (0.17, 2.45, 3.95), (0.2, 0.02, 0.025), BLACK, bevel=0.005)
+cyl("clock", (0.15, 2.5, 3.95), 0.24, 0.06, BOARD, rot=(math.pi / 2, 0, 0))
+cyl("clock_rim", (0.15, 2.52, 3.95), 0.28, 0.05, STICK, rot=(math.pi / 2, 0, 0))
+box("clock_h", (0.15, 2.45, 4.02), (0.03, 0.02, 0.15), BLACK, bevel=0.005)
+box("clock_m", (0.22, 2.45, 3.95), (0.2, 0.02, 0.025), BLACK, bevel=0.005)
+# 서류함 (골판지) + 서류 더미
+for k, cx in enumerate((2.45,)):
+    box("cabinet", (cx, 2.15, 0.75), (0.8, 0.6, 1.5), CAB, bevel=0.03)
+    for j in range(3):
+        box(f"drawer{j}", (cx, 1.84, 0.3 + j * 0.47), (0.7, 0.03, 0.4), WALL2, bevel=0.015)
+        cyl(f"handle{j}", (cx, 1.8, 0.42 + j * 0.47), 0.03, 0.18, BLACK, rot=(0, math.pi / 2, 0))
+    for j in range(6):
+        box(f"stack{j}", (cx + random.uniform(-0.03, 0.03), 2.15, 1.52 + j * 0.025), (0.42, 0.3, 0.02), PAPER, rot=(0, 0, random.uniform(-0.1, 0.1)), bevel=0)
 # 화분
 cyl("pot", (-2.6, 2.1, 0.3), 0.28, 0.6, POT)
 for i in range(7):
     a = i / 7 * math.tau
     sph(f"leaf{i}", (-2.6 + 0.25 * math.cos(a), 2.1 + 0.25 * math.sin(a), 0.85 + 0.15 * (i % 3)), (0.12, 0.35, 0.05), LEAF,
         rot=(0.6 * math.cos(a), 0.6 * math.sin(a), a))
-# 테이블
-TC = Vector((0, 0.2, 0))
-cyl("table_top", (TC.x, TC.y, 0.76), 0.85, 0.08, TABLEW, verts=64)
-cyl("table_leg", (TC.x, TC.y, 0.38), 0.09, 0.76, TABLEW)
-cyl("table_base", (TC.x, TC.y, 0.03), 0.45, 0.06, TABLEW)
+# 아이스크림 막대 테이블 (직사각형)
+TC = Vector((0, 0.25, 0))
+TW, TD, TH = 1.7, 1.05, 0.78
+n_pl = 9
+for i in range(n_pl):
+    y = TC.y - TD / 2 + (i + 0.5) * TD / n_pl
+    box(f"plank{i}", (TC.x, y, TH), (TW, TD / n_pl - 0.018, 0.06), STICK, rot=(0, 0, random.uniform(-0.01, 0.01)), bevel=0.012)
+for sx in (-1, 1):
+    box(f"rail{sx}", (TC.x + sx * (TW / 2 - 0.12), TC.y, TH - 0.06), (0.08, TD - 0.05, 0.05), STICK, bevel=0.01)
+    for sy in (-1, 1):
+        box(f"leg{sx}{sy}", (TC.x + sx * (TW / 2 - 0.12), TC.y + sy * (TD / 2 - 0.1), TH / 2), (0.09, 0.09, TH), STICK, bevel=0.012)
+for j in range(5):   # 테이블 위 서류
+    box(f"tpaper{j}", (TC.x + random.uniform(-0.6, 0.6), TC.y + random.uniform(-0.3, 0.3), TH + 0.035 + j * 0.003),
+        (0.3, 0.4, 0.004), PAPER, rot=(0, 0, random.uniform(-0.6, 0.6)), bevel=0)
+for j in range(7):   # 바닥 서류
+    box(f"fpaper{j}", (random.uniform(-2.2, 2.2), random.uniform(-1.6, 1.8), 0.02), (0.3, 0.4, 0.004), PAPER,
+        rot=(0, 0, random.uniform(0, 3)), bevel=0)
 
 MEET = Vector((TC.x, TC.y, 1.2))   # 손이 모이는 곳
 
@@ -227,12 +273,15 @@ def make_char(name, pos, kind, tie, fat=1.0, outfit=SHIRT, collar=None):
         sph(f"{name}_ear{sx}", (0.42 * sx, 0, H), (0.06, 0.06, 0.11), SKIN, P)
         sph(f"{name}_cheek{sx}", (0.25 * sx, -0.33, H - 0.13), (0.09, 0.04, 0.065), CHEEK, P, amt=0)
         sph(f"{name}_eye{sx}", (0.15 * sx, -0.35, H + 0.08), (0.11, 0.09, 0.12), EYEW, P, amt=0)
-        sph(f"{name}_pupil{sx}", (0.15 * sx + 0.01, -0.44, H + 0.05), (0.045, 0.03, 0.05), PUPIL, P, amt=0)
-        b = sph(f"{name}_brow{sx}", (0.16 * sx, -0.37, H + 0.24), (0.12, 0.035, 0.032), BROW, P, amt=0)
-        b.rotation_euler = (0, 0.35 * sx, 0)          # 안쪽이 내려간 진지한 눈썹
+        sph(f"{name}_pupil{sx}", (0.13 * sx, -0.445, H + 0.04), (0.04, 0.03, 0.045), PUPIL, P, amt=0)
+        lid = sph(f"{name}_lid{sx}", (0.15 * sx, -0.355, H + 0.13), (0.125, 0.1, 0.085), SKIN, P, amt=0)
+        lid.rotation_euler = (0, -0.45 * sx, 0)        # 안쪽이 내려온 화난 눈꺼풀
+        b = sph(f"{name}_brow{sx}", (0.15 * sx, -0.38, H + 0.22), (0.14, 0.045, 0.04), BROW, P, amt=0)
+        b.rotation_euler = (0, -0.6 * sx, 0)           # V자 눈썹
     sph(f"{name}_nose", (0, -0.44, H - 0.04), (0.09, 0.08, 0.075), SKIN, P)
-    sph(f"{name}_mouth", (0, -0.38, H - 0.2), (0.13, 0.04, 0.06), MOUTH, P, amt=0)
-    sph(f"{name}_teeth", (0, -0.405, H - 0.18), (0.1, 0.02, 0.022), EYEW, P, amt=0)
+    sph(f"{name}_mouth", (0, -0.37, H - 0.21), (0.15, 0.05, 0.085), MOUTH, P, amt=0)
+    sph(f"{name}_teeth", (0, -0.405, H - 0.155), (0.11, 0.02, 0.025), EYEW, P, amt=0)
+    sph(f"{name}_teethb", (0, -0.4, H - 0.27), (0.09, 0.02, 0.02), EYEW, P, amt=0)
     # 옷깃·넥타이
     for sx in (-1, 1):
         sph(f"{name}_collar{sx}", (0.1 * sx, -0.3, H - 0.43), (0.12, 0.05, 0.07), collar or outfit, P, rot=(0, 0, 0.5 * sx), amt=0)
@@ -359,8 +408,8 @@ for fr in range(1, FRAMES + 2):
 cam_d = bpy.data.cameras.new("cam"); cam = bpy.data.objects.new("cam", cam_d); sc.collection.objects.link(cam)
 sc.camera = cam
 cam_d.lens = 34
-cam_d.dof.use_dof = True; cam_d.dof.aperture_fstop = 2.2
-focus = empty("focus", (TC.x, TC.y + 0.2, 1.3)); cam_d.dof.focus_object = focus
+cam_d.dof.use_dof = True; cam_d.dof.aperture_fstop = 1.1
+focus = empty("focus", (TC.x, TC.y + 0.3, 1.5)); cam_d.dof.focus_object = focus
 for fr in range(1, FRAMES + 2):
     u = (fr - 1) / FRAMES
     cam.location = Vector((0.0, -5.6 + 0.4 * u, 2.5 - 0.1 * u)) + Vector([random.uniform(-0.004, 0.004) for _ in range(3)])
@@ -375,8 +424,8 @@ def area(name, loc, size, energy, color):
     o.rotation_euler = (Vector((0, 0.3, 1.0)) - Vector(loc)).to_track_quat("-Z", "Y").to_euler()
 
 
-area("key", (-2.6, -3.5, 4.2), 3.5, 700, (1.0, 0.88, 0.72))
-area("fill", (3.5, -3.0, 2.5), 4.0, 160, (0.85, 0.9, 1.0))
+area("key", (-2.6, -3.3, 4.2), 2.2, 850, (1.0, 0.85, 0.66))
+area("fill", (3.5, -3.0, 2.5), 4.0, 90, (0.85, 0.9, 1.0))
 area("rim", (0.5, 1.9, 4.2), 3.0, 350, (1.0, 0.85, 0.65))
 area("top", (0, 0.3, 4.35), 2.5, 150, (1.0, 0.95, 0.85))
 w = bpy.data.worlds.new("w"); sc.world = w; w.use_nodes = True
