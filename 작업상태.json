@@ -42,12 +42,13 @@
   "채널아트_v2": "새 채널용 다시 만듦(12-09, 채널명 미정): channel_art/v2/ 프로필 시안 3종 profile_A_yellow_smug·B_red_shock·C_mint_deadpan (800x800, make_profiles_v2.py) + 배너 banner_noname_2560x1440 (글자 없음). 채널명 받으면: cd channel_art/v2 && python make_banner_v2.py \"<채널명>\" [\"<부제>\"] → banner_2560x1440.png/jpg + _mobile/_desktop/_guides 미리보기. 부품 flow-mcp-out/CH2_parts, 누끼 v2/cut (rembg isnet)",
   "채널아트_v3": "최종(12-09): channel_art/v3/ — 뚱뚱한 직원. 배너 banner_2560x1440.png ('말안되는 연구소' + '아무도 안 궁금한 제조 과정을 알려드림'), banner_noname_*, 프로필 시안 profile_A_yellow_smug·B_red_shock·C_mint_deadpan (사용자 선택 대기). 다시 뽑기: cd channel_art/v3 && python make_banner_v3.py \"말안되는 연구소\" [\"부제\"]. 부품 flow-mcp-out/CH3_parts",
   "산타": "진행 중: santa/대본_v1_산타만나는법.md (26줄 ~52초, 어이없는 공식: 실눈 꿀팁→무궁화 꽃이 피었습니다 규칙→거울·CCTV·선글라스 대치→핀란드 산타마을 1년 내내). 크리스마스 전(12-20 전후) 업로드 목표",
-  "점심메뉴": "진행 중: lunch/대본_v3_점심메뉴정하는법.md (22줄 ~47초, 가위바위보 져 주기 → 모두가 지려는 가위바위보 → 새벽 3시 대리 실수 승 → 아침 해장국 → '축하합니다. 점심 메뉴 정하기에 성공하셨습니다.'). v1 메뉴 사다리·v2 선거는 사용자 '별로'. 인물: 부장(대머리 빨간 넥타이)·과장(뿔테 파란)·대리(가르마 노랑)·막내(위생모). 훅 A(선풍기처럼 도는 손)/B(주먹 충돌)"
+  "점심메뉴": "진행 중: lunch/대본_v3_점심메뉴정하는법.md (22줄 ~47초, 가위바위보 져 주기 → 모두가 지려는 가위바위보 → 새벽 3시 대리 실수 승 → 아침 해장국 → '축하합니다. 점심 메뉴 정하기에 성공하셨습니다.'). v1 메뉴 사다리·v2 선거는 사용자 '별로'. 인물: 부장(대머리 빨간 넥타이)·과장(뿔테 파란)·대리(가르마 노랑)·막내(위생모). 훅 A(선풍기처럼 도는 손)/B(주먹 충돌)",
+  "블렌더시험": "12-09 lunch/blender/ 훅 장면 Blender v1·v2 vs Flow 비교 → 사용자 'Flow가 더 잘함'. Flow 유지"
  },
  "credits_left_approx": 14670,
  "current": {
   "episode": "점심메뉴",
-  "stage": "1_대본 v3 완료, 사용자 피드백 대기 (12-09)",
+  "stage": "3_영상 승인 대기 (12-10) — 컷 이미지 21장 완료(lunch/storyboard_v1, collect_storyboard.py), 훅 A 선택. 해설 fish 보이스1 테이크2(383/390) → lunch/full/audio (축하합니다 앞뒤 0.6/0.4초 쉼 추가, 50.65초). phrases_typo·emphasis·objects_3d(문제는 화면 5·24) 작성. 다음: 영상 21컷×3초 약 189크레딧 승인 후 Flow 영상. 주의: 큰 Flow 프로젝트는 'tile menu did not open'·180초 타임아웃 반복 → 새 프로젝트 '점심메뉴 v3'(LUNCH_sb2)에서 생성",
   "next": [
    "피드백 반영 후 2_컷이미지 (lunch/storyboard_v1, 훅 A·B 둘 다, 점토 메뉴 5종 디자인 고정)",
    "산타 편: 유튜브 업로드만 남음",
