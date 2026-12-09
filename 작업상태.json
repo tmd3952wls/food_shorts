@@ -41,12 +41,12 @@
   "채널아트_v2": "새 채널용 다시 만듦(12-09, 채널명 미정): channel_art/v2/ 프로필 시안 3종 profile_A_yellow_smug·B_red_shock·C_mint_deadpan (800x800, make_profiles_v2.py) + 배너 banner_noname_2560x1440 (글자 없음). 채널명 받으면: cd channel_art/v2 && python make_banner_v2.py \"<채널명>\" [\"<부제>\"] → banner_2560x1440.png/jpg + _mobile/_desktop/_guides 미리보기. 부품 flow-mcp-out/CH2_parts, 누끼 v2/cut (rembg isnet)",
   "채널아트_v3": "최종(12-09): channel_art/v3/ — 뚱뚱한 직원. 배너 banner_2560x1440.png ('말안되는 연구소' + '아무도 안 궁금한 제조 과정을 알려드림'), banner_noname_*, 프로필 시안 profile_A_yellow_smug·B_red_shock·C_mint_deadpan (사용자 선택 대기). 다시 뽑기: cd channel_art/v3 && python make_banner_v3.py \"말안되는 연구소\" [\"부제\"]. 부품 flow-mcp-out/CH3_parts",
   "산타": "진행 중: santa/대본_v1_산타만나는법.md (26줄 ~52초, 어이없는 공식: 실눈 꿀팁→무궁화 꽃이 피었습니다 규칙→거울·CCTV·선글라스 대치→핀란드 산타마을 1년 내내). 크리스마스 전(12-20 전후) 업로드 목표",
-  "점심메뉴": "진행 중: lunch/대본_v1_점심메뉴정하는법.md (23줄 ~50초, 어이없는 공식: 사다리 타기=메뉴들의 진짜 사다리 오르기 시합, 결말=사다리 타기는 두 사람이 같은 칸에 도착 못 함(순열) → 다 같이 같은 메뉴 못 먹음). 훅 A(메뉴들 사다리 등반·김치찌개 김 로켓)/B(화이트보드 사다리가 튀어나옴)"
+  "점심메뉴": "진행 중: lunch/대본_v2_점심메뉴정하는법.md (23줄 ~50초). v1(메뉴 사다리) 폐기 → v2: 부장(짜장면)·과장(김치찌개)·대리(돈가스)가 다수결을 진짜 선거로 앎, 막내=선관위원장, 결말=콩도르세의 역설(1785). 훅 A(유세 무대 꽃가루 폭발)/B(유세차 질주)"
  },
  "credits_left_approx": 14670,
  "current": {
   "episode": "점심메뉴",
-  "stage": "1_대본 v1 완료, 사용자 피드백 대기 (12-09)",
+  "stage": "1_대본 v2 완료, 사용자 피드백 대기 (12-09)",
   "next": [
    "피드백 반영 후 2_컷이미지 (lunch/storyboard_v1, 훅 A·B 둘 다, 점토 메뉴 5종 디자인 고정)",
    "산타 편: 유튜브 업로드만 남음",
