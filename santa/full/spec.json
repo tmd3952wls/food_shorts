@@ -1,0 +1,114 @@
+{
+ "narration": "audio/narration.wav",
+ "timing": "audio/timing.json",
+ "subs": "audio/subs.ass",
+ "bgm": "C:/Users/tmd39/Desktop/factory_shorts/assets/music/RunAmok.mp3",
+ "bgm_vol": 0.17,
+ "sfx_vol": 0.6,
+ "bgm_start": 1.6,
+ "cuts": [
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/SANTA_full/scene-01.mp4",
+   "end": 1.91,
+   "sfx": 0.8
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/SANTA_full/scene-02.mp4",
+   "end": 3.99
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/SANTA_full/scene-03.mp4",
+   "end": 6.75
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/SANTA_full/scene-04.mp4",
+   "end": 8.27
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/SANTA_full/scene-27.mp4",
+   "end": 10.01
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/SANTA_full/scene-28.mp4",
+   "end": 12.63
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/SANTA_full/scene-07.mp4",
+   "end": 14.43
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/SANTA_full/scene-08.mp4",
+   "end": 17.28
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/SANTA_full/scene-09.mp4",
+   "end": 19.61
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/SANTA_full/scene-10.mp4",
+   "end": 21.75
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/SANTA_full/scene-11.mp4",
+   "end": 23.35,
+   "sfx": 0.4
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/SANTA_full/scene-12.mp4",
+   "end": 25.44
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/SANTA_full/scene-21.mp4",
+   "end": 27.45
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/SANTA_full/scene-29.mp4",
+   "end": 29.23
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/SANTA_full/scene-13.mp4",
+   "end": 31.71
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/SANTA_full/scene-23.mp4",
+   "end": 33.91
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/SANTA_full/scene-14.mp4",
+   "end": 37.42
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/SANTA_full/scene-15.mp4",
+   "end": 39.55,
+   "sfx": 0.6
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/SANTA_full/scene-16.mp4",
+   "end": 40.81
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/SANTA_full/scene-17.mp4",
+   "end": 44.27
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/SANTA_full/scene-24.mp4",
+   "end": 46.02
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/SANTA_full/scene-25.mp4",
+   "end": 47.3
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/SANTA_full/scene-18.mp4",
+   "end": 49.68
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/SANTA_full/scene-19.mp4",
+   "end": 51.28
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/SANTA_full/scene-20.mp4",
+   "end": 53.76
+  }
+ ]
+}

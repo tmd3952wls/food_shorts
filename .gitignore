@@ -69,3 +69,8 @@ homerunball/hf_test/
 **/frames_v3/_z*.png
 **/frames_v3/_z*.png
 _vmake*.log
+
+# santa
+santa/full/*_mail.mp4
+santa/voice/take/
+refs/**/*.vtt
