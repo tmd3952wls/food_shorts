@@ -40,26 +40,18 @@
   "초코파이": "진행 중: chocopie/대본_v1_초코파이만드는법.md (37줄 ~57초, 장치=손 큰 할머니 '많이 먹어' 두 배, 콜백=손주 12명→12개입, 상자 '情'=할머니 손글씨, 실제 48시간 숙성 사실 사용). 훅 A(초코파이 쩍 갈라지며 마시멜로 늘어남+초콜릿 폭발)/B(초콜릿 폭포+마시멜로 탑) — 크리스마스 편 뒤로 미룸",
   "채널아트_v2": "새 채널용 다시 만듦(12-09, 채널명 미정): channel_art/v2/ 프로필 시안 3종 profile_A_yellow_smug·B_red_shock·C_mint_deadpan (800x800, make_profiles_v2.py) + 배너 banner_noname_2560x1440 (글자 없음). 채널명 받으면: cd channel_art/v2 && python make_banner_v2.py \"<채널명>\" [\"<부제>\"] → banner_2560x1440.png/jpg + _mobile/_desktop/_guides 미리보기. 부품 flow-mcp-out/CH2_parts, 누끼 v2/cut (rembg isnet)",
   "채널아트_v3": "최종(12-09): channel_art/v3/ — 뚱뚱한 직원. 배너 banner_2560x1440.png ('말안되는 연구소' + '아무도 안 궁금한 제조 과정을 알려드림'), banner_noname_*, 프로필 시안 profile_A_yellow_smug·B_red_shock·C_mint_deadpan (사용자 선택 대기). 다시 뽑기: cd channel_art/v3 && python make_banner_v3.py \"말안되는 연구소\" [\"부제\"]. 부품 flow-mcp-out/CH3_parts",
-  "산타": "진행 중: santa/대본_v1_산타만나는법.md (26줄 ~52초, 어이없는 공식: 실눈 꿀팁→무궁화 꽃이 피었습니다 규칙→거울·CCTV·선글라스 대치→핀란드 산타마을 1년 내내). 크리스마스 전(12-20 전후) 업로드 목표"
+  "산타": "진행 중: santa/대본_v1_산타만나는법.md (26줄 ~52초, 어이없는 공식: 실눈 꿀팁→무궁화 꽃이 피었습니다 규칙→거울·CCTV·선글라스 대치→핀란드 산타마을 1년 내내). 크리스마스 전(12-20 전후) 업로드 목표",
+  "점심메뉴": "진행 중: lunch/대본_v1_점심메뉴정하는법.md (23줄 ~50초, 어이없는 공식: 사다리 타기=메뉴들의 진짜 사다리 오르기 시합, 결말=사다리 타기는 두 사람이 같은 칸에 도착 못 함(순열) → 다 같이 같은 메뉴 못 먹음). 훅 A(메뉴들 사다리 등반·김치찌개 김 로켓)/B(화이트보드 사다리가 튀어나옴)"
  },
  "credits_left_approx": 14670,
  "current": {
-  "episode": "산타",
-  "stage": "본편 v1 완성·네이버메일(도착 확인)·푸쉬 완료 (12-09)",
-  "result": "santa/full/산타만나는법_본편_v1.mp4 (53.77s, 1613프레임, -14.2 LUFS, 컷별 sfx 11:0.4 18:0.6 1:0.8)",
+  "episode": "점심메뉴",
+  "stage": "1_대본 v1 완료, 사용자 피드백 대기 (12-09)",
   "next": [
-   "사용자 피드백 반영",
-   "채널아트 v3 프로필 A/B/C 선택 대기",
-   "유튜브 업로드는 새 채널 '말안되는 연구소' 크롬 프로필 생긴 뒤 (요청 시)",
-   "'고화질 해' 하면 vmake 4K",
-   "초코파이는 크리스마스 이후"
-  ],
-  "files": {
-   "컷매핑": "santa/tools/cut_to_clip.json",
-   "spec": "santa/tools/make_spec.py → santa/full/spec.json",
-   "컷시트": "santa/tools/clip_sheet.py",
-   "메타": "santa/full/youtube_metadata_ko.txt"
-  }
+   "피드백 반영 후 2_컷이미지 (lunch/storyboard_v1, 훅 A·B 둘 다, 점토 메뉴 5종 디자인 고정)",
+   "산타 편: 유튜브 업로드만 남음",
+   "채널아트 v3 프로필 A/B/C 선택 대기"
+  ]
  },
  "typo_experiment": {
   "what": "투게더 편 자막만 ASS(주아체) → HTML/CSS+GSAP+Playwright 프리미엄 타이포 오버레이로 바꾸는 실험 (2026-12-08 사용자 프롬프트)",
