@@ -1,0 +1,95 @@
+{
+ "narration": "audio/narration.wav",
+ "timing": "audio/timing.json",
+ "subs": "audio/subs.ass",
+ "bgm": "C:/Users/tmd39/Desktop/factory_shorts/assets/music/RunAmok.mp3",
+ "bgm_vol": 0.17,
+ "sfx_vol": 0.6,
+ "bgm_start": 1.6,
+ "cuts": [
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/LUNCH_vid/scene-01.mp4",
+   "end": 1.99
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/LUNCH_vid/scene-02.mp4",
+   "end": 3.37
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/LUNCH_vid/scene-03.mp4",
+   "end": 6.07
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/LUNCH_vid/scene-04.mp4",
+   "end": 8.3
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/LUNCH_vid/scene-05.mp4",
+   "end": 10.79
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/LUNCH_vid/scene-06.mp4",
+   "end": 13.53
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/LUNCH_vid/scene-07.mp4",
+   "end": 16.49
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/LUNCH_vid/scene-08.mp4",
+   "end": 19.13
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/LUNCH_vid/scene-09.mp4",
+   "end": 21.3
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/LUNCH_vid/scene-10.mp4",
+   "end": 23.38
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/LUNCH_vid/scene-11.mp4",
+   "end": 25.86
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/LUNCH_vid/scene-12.mp4",
+   "end": 28.06
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/LUNCH_vid/scene-13.mp4",
+   "end": 29.93
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/LUNCH_vid/scene-14.mp4",
+   "end": 32.58
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/LUNCH_vid/scene-15.mp4",
+   "end": 34.65
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/LUNCH_vid/scene-16.mp4",
+   "end": 37.38
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/LUNCH_vid/scene-17.mp4",
+   "end": 39.97
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/LUNCH_vid/scene-18.mp4",
+   "end": 42.36
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/LUNCH_vid/scene-19.mp4",
+   "end": 44.99
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/LUNCH_vid/scene-20.mp4",
+   "end": 47.99
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/LUNCH_vid/scene-21.mp4",
+   "end": 50.65
+  }
+ ]
+}
