@@ -51,11 +51,7 @@
  "current": {
   "episode": "점심메뉴",
   "stage": "송년회 편: 스토리보드 완료, 영상 크레딧(198) 승인 대기",
-  "next": [
-   "피드백 반영 후 2_컷이미지 (lunch/storyboard_v1, 훅 A·B 둘 다, 점토 메뉴 5종 디자인 고정)",
-   "산타 편: 유튜브 업로드만 남음",
-   "채널아트 v3 프로필 A/B/C 선택 대기"
-  ]
+  "next": "송년회 이어서: ① 사용자 승인 받으면 yearend/tools/prompts_video.py 를 lunch/tools/prompts_video.py 처럼 만들어(컷 끝=다음 줄 시작-0.05, 12·20·21컷 4초, 나머지 3초, 인물 설명 매 컷 포함) Flow 영상 생성(Omni 1.2 Flash 720p, first_frame=yearend/storyboard_v1/scene-NN.jpeg) → ② make_spec(lunch/tools/make_spec.py 복사) → ③ 타이포 자막 make_typo_subs + build_preview_typo → ④ 검사 → ⑤ 썸네일(한 인물, 상단 두 줄 제목 흰/노랑 + 좌우 꽉 찬 검정 띠, tools/make_thumb.py, 영상 맨 앞 0.1초) → ⑥ 메일·푸쉬"
  },
  "typo_experiment": {
   "what": "투게더 편 자막만 ASS(주아체) → HTML/CSS+GSAP+Playwright 프리미엄 타이포 오버레이로 바꾸는 실험 (2026-12-08 사용자 프롬프트)",
