@@ -82,3 +82,9 @@ lunch/full/*_mail.mp4
 lunch/full/_build_typo/
 lunch/full/*_4K.mp4
 lunch/full/_*.log
+
+# 송년회 편 중간물
+yearend/_chk/
+yearend/full/_*.jpg
+yearend/full/style_frames_typo/
+yearend/full/*_mail.mp4

@@ -1,0 +1,8 @@
+ready True 'eam\nPlus\n보이스1\n\n'
+gen 33 s ['0:53', '0:53']
+saved 1
+FAIL_DL 2 Timeout 90000ms exceeded while waiting for event "download"
+=========================== logs ===========================
+waiting for event "download"
+
+EXIT 0

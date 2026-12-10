@@ -1,0 +1,5 @@
+ready True 'eam\nPlus\n보이스1\n\n'
+gen 33 s ['1:10', '1:04']
+saved 1
+saved 2
+EXIT 0
