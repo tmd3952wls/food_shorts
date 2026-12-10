@@ -2,7 +2,7 @@
  {
   "img": "C:/Users/tmd39/flow-mcp-out/LUNCH_thumb2/scene-03-v2.jpeg",
   "out": "lunch/thumb/thumb_3_강풍_v2.jpg",
-  "top": 230,
+  "top": 80,
   "shade": 0,
   "lines": [
    [
@@ -17,15 +17,15 @@
    ]
   ],
   "box": [
-   40,
-   40,
-   235
+   0,
+   45,
+   255
   ]
  },
  {
   "img": "C:/Users/tmd39/flow-mcp-out/LUNCH_thumb2/scene-03-v2.jpeg",
   "out": "lunch/thumb/thumb_3_강풍_v2_4K.jpg",
-  "top": 230,
+  "top": 80,
   "shade": 0,
   "lines": [
    [
@@ -40,9 +40,9 @@
    ]
   ],
   "box": [
-   40,
-   40,
-   235
+   0,
+   45,
+   255
   ],
   "scale": 2
  }

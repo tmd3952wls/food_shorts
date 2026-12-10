@@ -71,7 +71,7 @@ def make(t):
         mx, my, a = t["box"]
         bh = sum(int(sz * 1.08) for _, sz, _ in t["lines"])
         ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-        ImageDraw.Draw(ov).rounded_rectangle([mx, y - my, W - mx, y + bh + my - 10], radius=28 * W // 1080, fill=(0, 0, 0, a))
+        ImageDraw.Draw(ov).rounded_rectangle([mx, (y - my) if mx else 0, W - mx, y + bh + my - 10], radius=(28 * W // 1080) if mx else 0, fill=(0, 0, 0, a))
         img.alpha_composite(ov)
         d = ImageDraw.Draw(img)
     for txt, size, color in t["lines"]:
