@@ -24,7 +24,7 @@ def text_line(d, cx, y, txt, size, color, stroke=None):
     f = ImageFont.truetype(FONT, size)
     sw = stroke if stroke is not None else max(8, size // 9)
     w = d.textlength(txt, font=f)
-    while w > W - 60:  # 화면 넘치면 줄임
+    while w > W - 60 * W // 1080:  # 화면 넘치면 줄임
         size -= 4
         f = ImageFont.truetype(FONT, size)
         sw = max(8, size // 9)
@@ -34,13 +34,21 @@ def text_line(d, cx, y, txt, size, color, stroke=None):
 
 
 def make(t):
+    global W, H
+    k = t.get("scale", 1)  # 2 → 2160x3840 (4K 영상용)
+    W, H = 1080 * k, 1920 * k
+    if k != 1:
+        t = dict(t, top=t.get("top", 120) * k, shade=t.get("shade", 700) * k,
+                 lines=[[a, b * k, c] for a, b, c in t["lines"]])
+        if t.get("box"):
+            t["box"] = [t["box"][0] * k, t["box"][1] * k, t["box"][2]]
     img = Image.open(t["img"]).convert("RGB")
     img = fit(img, t.get("focus_y", 0.5))
     img = ImageEnhance.Contrast(ImageEnhance.Color(img).enhance(1.15)).enhance(1.06)
     # 글자 뒤 위쪽 어둡게 (가독성)
     grad = Image.new("L", (W, H), 0)
     gd = ImageDraw.Draw(grad)
-    top_h = t.get("shade", 700)
+    top_h = max(t.get("shade", 700), 1)
     for yy in range(top_h):
         gd.line([(0, yy), (W, yy)], fill=int(170 * (1 - yy / top_h) ** 1.4))
     img = Image.composite(Image.new("RGB", (W, H), "black"), img, grad)
@@ -59,6 +67,13 @@ def make(t):
 
     d = ImageDraw.Draw(img)
     y = t.get("top", 120)
+    if t.get("box"):  # 제목 뒤 검정 상자: [좌우여백, 위아래여백, 투명도0~255]
+        mx, my, a = t["box"]
+        bh = sum(int(sz * 1.08) for _, sz, _ in t["lines"])
+        ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        ImageDraw.Draw(ov).rounded_rectangle([mx, y - my, W - mx, y + bh + my - 10], radius=28 * W // 1080, fill=(0, 0, 0, a))
+        img.alpha_composite(ov)
+        d = ImageDraw.Draw(img)
     for txt, size, color in t["lines"]:
         y = text_line(d, W / 2, y, txt, size, color)
 

@@ -1,0 +1,49 @@
+[
+ {
+  "img": "C:/Users/tmd39/flow-mcp-out/LUNCH_thumb2/scene-03-v2.jpeg",
+  "out": "lunch/thumb/thumb_3_강풍_v2.jpg",
+  "top": 230,
+  "shade": 0,
+  "lines": [
+   [
+    "회사에서 점심 메뉴",
+    122,
+    "#FFFFFF"
+   ],
+   [
+    "정하는 법",
+    178,
+    "#FFE14D"
+   ]
+  ],
+  "box": [
+   40,
+   40,
+   235
+  ]
+ },
+ {
+  "img": "C:/Users/tmd39/flow-mcp-out/LUNCH_thumb2/scene-03-v2.jpeg",
+  "out": "lunch/thumb/thumb_3_강풍_v2_4K.jpg",
+  "top": 230,
+  "shade": 0,
+  "lines": [
+   [
+    "회사에서 점심 메뉴",
+    122,
+    "#FFFFFF"
+   ],
+   [
+    "정하는 법",
+    178,
+    "#FFE14D"
+   ]
+  ],
+  "box": [
+   40,
+   40,
+   235
+  ],
+  "scale": 2
+ }
+]
