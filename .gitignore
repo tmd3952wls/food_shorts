@@ -80,3 +80,5 @@ lunch/blender/renders/
 *.blend1
 lunch/full/*_mail.mp4
 lunch/full/_build_typo/
+lunch/full/*_4K.mp4
+lunch/full/_*.log
