@@ -1,163 +1,92 @@
 [
  {
-  "img": "C:/Users/tmd39/flow-mcp-out/LUNCH_thumb/scene-01-v1.jpeg",
-  "out": "lunch/thumb/thumb_1_돋보기.jpg",
-  "top": 70,
-  "shade": 620,
+  "img": "C:/Users/tmd39/flow-mcp-out/LUNCH_thumb2/scene-01-v2.jpeg",
+  "out": "lunch/thumb/thumb_1_돋보기눈.jpg",
+  "top": 80,
+  "shade": 520,
   "lines": [
    [
-    "회사에서",
-    105,
+    "회사에서 점심 메뉴",
+    122,
     "#FFFFFF"
-   ],
-   [
-    "점심 메뉴",
-    185,
-    "#FFE14D"
    ],
    [
     "정하는 법",
-    140,
-    "#FFFFFF"
+    178,
+    "#FFE14D"
    ]
-  ],
-  "tag": [
-   "손목 힘줄까지 분석",
-   88,
-   "#FFFFFF",
-   "#E8262B",
-   540,
-   1640,
-   -3
   ]
  },
  {
-  "img": "C:/Users/tmd39/flow-mcp-out/LUNCH_thumb/scene-02-v2.jpeg",
-  "out": "lunch/thumb/thumb_2_선풍기손.jpg",
-  "top": 70,
-  "shade": 560,
+  "img": "C:/Users/tmd39/flow-mcp-out/LUNCH_thumb2/scene-02-v1.jpeg",
+  "out": "lunch/thumb/thumb_2_고깔모자눈물.jpg",
+  "top": 80,
+  "shade": 520,
   "lines": [
    [
-    "회사에서",
-    105,
+    "회사에서 점심 메뉴",
+    122,
     "#FFFFFF"
-   ],
-   [
-    "점심 메뉴",
-    185,
-    "#FFE14D"
    ],
    [
     "정하는 법",
-    140,
-    "#FFFFFF"
+    178,
+    "#FFE14D"
    ]
-  ],
-  "tag": [
-   "손이 선풍기가 됨",
-   92,
-   "#111111",
-   "#FFE14D",
-   540,
-   560,
-   3
   ]
  },
  {
-  "img": "C:/Users/tmd39/flow-mcp-out/LUNCH_thumb/scene-03-v1.jpeg",
-  "out": "lunch/thumb/thumb_3_새벽4시.jpg",
-  "top": 70,
-  "shade": 560,
-  "focus_y": 0.5,
+  "img": "C:/Users/tmd39/flow-mcp-out/LUNCH_thumb2/scene-03-v2.jpeg",
+  "out": "lunch/thumb/thumb_3_강풍.jpg",
+  "top": 80,
+  "shade": 520,
   "lines": [
    [
-    "회사에서",
-    105,
+    "회사에서 점심 메뉴",
+    122,
     "#FFFFFF"
-   ],
-   [
-    "점심 메뉴",
-    185,
-    "#FFE14D"
    ],
    [
     "정하는 법",
-    140,
-    "#FFFFFF"
+    178,
+    "#FFE14D"
    ]
-  ],
-  "tag": [
-   "새벽 4시째 무승부",
-   88,
-   "#FFFFFF",
-   "#E8262B",
-   540,
-   1650,
-   -3
   ]
  },
  {
-  "img": "C:/Users/tmd39/flow-mcp-out/LUNCH_thumb/scene-05-v2.jpeg",
-  "out": "lunch/thumb/thumb_4_해장국.jpg",
-  "top": 70,
-  "shade": 560,
+  "img": "C:/Users/tmd39/flow-mcp-out/LUNCH_thumb2/scene-04-v2.jpeg",
+  "out": "lunch/thumb/thumb_4_새벽좀비.jpg",
+  "top": 80,
+  "shade": 520,
   "lines": [
    [
-    "회사에서",
-    105,
+    "회사에서 점심 메뉴",
+    122,
     "#FFFFFF"
-   ],
-   [
-    "점심 메뉴",
-    185,
-    "#FFE14D"
    ],
    [
     "정하는 법",
-    140,
-    "#FFFFFF"
+    178,
+    "#FFE14D"
    ]
-  ],
-  "tag": [
-   "(성공함)",
-   110,
-   "#FFFFFF",
-   "#E8262B",
-   790,
-   560,
-   6
   ]
  },
  {
-  "img": "C:/Users/tmd39/flow-mcp-out/LUNCH_thumb/scene-06-v1.jpeg",
-  "out": "lunch/thumb/thumb_5_부장분노.jpg",
-  "top": 70,
-  "shade": 560,
+  "img": "C:/Users/tmd39/flow-mcp-out/LUNCH_thumb2/scene-05-v1.jpeg",
+  "out": "lunch/thumb/thumb_5_분노먹구름.jpg",
+  "top": 80,
+  "shade": 520,
   "lines": [
    [
-    "회사에서",
-    105,
+    "회사에서 점심 메뉴",
+    122,
     "#FFFFFF"
-   ],
-   [
-    "점심 메뉴",
-    185,
-    "#FFE14D"
    ],
    [
     "정하는 법",
-    140,
-    "#FFFFFF"
+    178,
+    "#FFE14D"
    ]
-  ],
-  "tag": [
-   "부장님을 이겨버림",
-   80,
-   "#FFFFFF",
-   "#E8262B",
-   360,
-   525,
-   -4
   ]
  }
 ]
