@@ -12,7 +12,7 @@
  ],
  "pipeline": {
   "1_대본": "<제품>/대본_v1_<제품>만드는법.md (실제 공정표 + 훅 후보 A·B·C + 줄별 해설·화면 표)",
-  "2_컷이미지": "Flow flow_generate 이미지(0크레딧, 항상 768x1376 세로). 이미지엔 aspect_ratio 를 아예 넣지 말 것(16:9·9:16 모두 오류로 실패). 프롬프트 필수: 'Vertical portrait 9:16 composition', 'Absolutely no text ... except the \"<로고>\" logo', 'All workers have the same plain peach-beige clay skin'. 모아서 <제품>/storyboard_v1/scene-NN.jpeg + cuts.tsv, 시트: python bmat/tools/sheet.py <dir> <dir>/<이름>_스토리보드.jpg \"<제목>\"",
+  "2_컷이미지": "Flow flow_generate 이미지(0크레딧, 항상 768x1376 세로). 이미지엔 aspect_ratio 를 아예 넣지 말 것(16:9·9:16 모두 오류로 실패). 프롬프트 필수: 'Vertical portrait 9:16 composition', 'Absolutely no text ... except the \"<로고>\" logo', 'All workers have the same plain peach-beige clay skin'. 모아서 <제품>/storyboard_v1/scene-NN.jpeg + cuts.tsv, 시트: python bmat/tools/sheet.py <dir> <dir>/<이름>_스토리보드.jpg \"<제목>\" | 12-11: Nano Banana 3(무료, model='Nano Banana 3', max_credits 0) + download_quality upscaled(2K 3060x5440) 사용. Flow 다운로드가 'tile menu did not open'으로 막히면 공용 크롬 9333의 Flow 탭을 bring_to_front 한 뒤 flow_download(제목) 로 몇 장씩 받기",
   "3_해설": "cd bmat/voice && python fish_full.py <lines.txt> <out prefix> (반드시 bmat/voice 안에서 실행) → 글자 일치 높은 테이크 → python bmat/tools/fish_narr.py <take.mp3> <audio_dir> --tempo 1.1",
   "4_자막": "python bmat/tools/make_subs.py <audio_dir> (lines.txt, phrases.txt '/'로 3단어 이하, emphasis.json → subs.ass, Y=1340, Jua)",
   "5_영상": "Flow 영상 Omni 1.2 Flash 720p, 3크레딧/초, first_frame=컷 이미지. 프롬프트: 'Clumsy amateur claymation stop-motion animation, choppy 12 frames per second stop-motion movement with slight frame-to-frame jitter, lumpy plasticine and cardboard set exactly as in the first frame. Action: … Camera: … Sound: … No music. No speech, no voices.' flow_wait 엔 반드시 job_ids. 720초 타임아웃 실패도 flow_assets 로 찾아 flow_download | Flow 업로드 90초 시간초과로 실패한 컷은 같은 프롬프트로 다시 생성(번호는 이어서 붙음 → spec 파일명 바꿈). 전체 대기는 마지막 씬 파일만 보지 말고 빠진 번호 확인",
@@ -44,12 +44,13 @@
   "채널아트_v3": "최종(12-09): channel_art/v3/ — 뚱뚱한 직원. 배너 banner_2560x1440.png ('말안되는 연구소' + '아무도 안 궁금한 제조 과정을 알려드림'), banner_noname_*, 프로필 시안 profile_A_yellow_smug·B_red_shock·C_mint_deadpan (사용자 선택 대기). 다시 뽑기: cd channel_art/v3 && python make_banner_v3.py \"말안되는 연구소\" [\"부제\"]. 부품 flow-mcp-out/CH3_parts",
   "산타": "진행 중: santa/대본_v1_산타만나는법.md (26줄 ~52초, 어이없는 공식: 실눈 꿀팁→무궁화 꽃이 피었습니다 규칙→거울·CCTV·선글라스 대치→핀란드 산타마을 1년 내내). 크리스마스 전(12-20 전후) 업로드 목표",
   "점심메뉴": "완료(12-10): lunch/full/점심메뉴정하는법_본편_v1.mp4, 메일·푸쉬 완료, 유튜브 업로드만 남음. 대본 v3(가위바위보 져 주기), 컷 이미지 lunch/storyboard_v1 (collect_storyboard.py, Flow LUNCH_storyboard+LUNCH_sb2), 영상 LUNCH_vid scene-01~21, 해설 fish 테이크2 + 축하 멘트 앞뒤 쉼",
-  "블렌더시험": "12-09 lunch/blender/ 훅 장면 Blender v1·v2 vs Flow 비교 → 사용자 'Flow가 더 잘함'. Flow 유지"
+  "블렌더시험": "12-09 lunch/blender/ 훅 장면 Blender v1·v2 vs Flow 비교 → 사용자 'Flow가 더 잘함'. Flow 유지",
+  "송년회": "진행 중(12-11): yearend/대본_v2_송년회장기자랑안하는법.md (A안 막내 탈출, 22줄). 해설 fish 테이크 t11 → yearend/full/audio (축하 앞뒤 쉼 0.6/0.4, 50.57초). 자막 입력 phrases_typo 56화면·emphasis·objects(문제는 3곳) 준비. 컷 이미지 yearend/storyboard_v1 (21컷, 2K 3060x5440, 출처 flow-mcp-out/YE_all, collect_storyboard.py). Flow 프로젝트 '송년회 장기자랑 v2'. 영상 예상 198크레딧 — 사용자 승인 대기"
  },
  "credits_left_approx": 14670,
  "current": {
   "episode": "점심메뉴",
-  "stage": "완료 (12-10) 점심메뉴 v1 — lunch/full/점심메뉴정하는법_본편_v1.mp4 (50.67초, -14.2 LUFS, 21컷 Omni 3초·192크레딧). 네이버 내게쓰기 확인·푸쉬 완료. 4K(lunch/full/점심메뉴정하는법_본편_v1_4K.mp4, 2160x3840, 325MB, git 제외) 대용량 메일 발송·도착 확인 완료. 유튜브 업로드만 남음(요청 시). 교훈: 컷 끝을 다음 줄 시작과 같은 프레임에 두면 한 단어 자막이 1프레임만 뜸 → 0.05초 앞당김(prompts_video.py) | 12-10 썸네일: lunch/thumb/thumb_3_강풍_v2(.jpg/_4K.jpg) 를 맨 앞 0.1초(3프레임+무음)로 붙인 점심메뉴정하는법_본편_v2_썸네일.mp4 / _4K.mp4 완성, 4K 대용량 메일 도착 확인. 업로드 때 첫 프레임을 썸네일로 지정 | 썸네일 최종: 제목 맨 위 + 좌우 꽉 찬 검정 띠로 수정, 4K '(썸네일 최종)' 메일 발송",
+  "stage": "송년회 편: 스토리보드 완료, 영상 크레딧(198) 승인 대기",
   "next": [
    "피드백 반영 후 2_컷이미지 (lunch/storyboard_v1, 훅 A·B 둘 다, 점토 메뉴 5종 디자인 고정)",
    "산타 편: 유튜브 업로드만 남음",
