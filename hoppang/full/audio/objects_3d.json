@@ -1,0 +1,4 @@
+[
+ {"screen": 5, "word": "문제는", "kind": "warning", "color": "r", "why": "첫 '문제는'"},
+ {"screen": 23, "word": "문제는", "kind": "warning", "color": "r", "why": "둘째 '문제는'"}
+]

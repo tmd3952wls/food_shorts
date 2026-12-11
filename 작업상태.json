@@ -12,7 +12,7 @@
  ],
  "pipeline": {
   "1_대본": "<제품>/대본_v1_<제품>만드는법.md (실제 공정표 + 훅 후보 A·B·C + 줄별 해설·화면 표)",
-  "2_컷이미지": "Flow flow_generate 이미지(0크레딧, 항상 768x1376 세로). 이미지엔 aspect_ratio 를 아예 넣지 말 것(16:9·9:16 모두 오류로 실패). 프롬프트 필수: 'Vertical portrait 9:16 composition', 'Absolutely no text ... except the \"<로고>\" logo', 'All workers have the same plain peach-beige clay skin'. 모아서 <제품>/storyboard_v1/scene-NN.jpeg + cuts.tsv, 시트: python bmat/tools/sheet.py <dir> <dir>/<이름>_스토리보드.jpg \"<제목>\" | 12-11: Nano Banana 3(무료, model='Nano Banana 3', max_credits 0) + download_quality upscaled(2K 3060x5440) 사용. Flow 다운로드가 'tile menu did not open'으로 막히면 공용 크롬 9333의 Flow 탭을 bring_to_front 한 뒤 flow_download(제목) 로 몇 장씩 받기",
+  "2_컷이미지": "Flow flow_generate 이미지(0크레딧, 항상 768x1376 세로). 이미지엔 aspect_ratio 를 아예 넣지 말 것(16:9·9:16 모두 오류로 실패). 프롬프트 필수: 'Vertical portrait 9:16 composition', 'Absolutely no text ... except the \"<로고>\" logo', 'All workers have the same plain peach-beige clay skin'. 모아서 <제품>/storyboard_v1/scene-NN.jpeg + cuts.tsv, 시트: python bmat/tools/sheet.py <dir> <dir>/<이름>_스토리보드.jpg \"<제목>\" | 12-11: Nano Banana 3(무료, model='Nano Banana 3', max_credits 0) + download_quality upscaled(2K 3060x5440) 사용. Flow 다운로드가 'tile menu did not open'으로 막히면 공용 크롬 9333의 Flow 탭을 bring_to_front 한 뒤 flow_download(제목) 로 몇 장씩 받기 | 12-12: 공용 크롬 9333 에서 멈춘 예전 Flow 탭(Runtime 무응답)이 있으면 flow 도구가 connectOverCDP 시간초과 → 그 탭만 CDP Page.reload (닫지 말 것). upscaled 다운로드가 tile menu 로 막히면 quality original 로 한 장씩 받기",
   "3_해설": "cd bmat/voice && python fish_full.py <lines.txt> <out prefix> (반드시 bmat/voice 안에서 실행) → 글자 일치 높은 테이크 → python bmat/tools/fish_narr.py <take.mp3> <audio_dir> --tempo 1.1",
   "4_자막": "python bmat/tools/make_subs.py <audio_dir> (lines.txt, phrases.txt '/'로 3단어 이하, emphasis.json → subs.ass, Y=1340, Jua)",
   "5_영상": "Flow 영상 Omni 1.2 Flash 720p, 3크레딧/초, first_frame=컷 이미지. 프롬프트: 'Clumsy amateur claymation stop-motion animation, choppy 12 frames per second stop-motion movement with slight frame-to-frame jitter, lumpy plasticine and cardboard set exactly as in the first frame. Action: … Camera: … Sound: … No music. No speech, no voices.' flow_wait 엔 반드시 job_ids. 720초 타임아웃 실패도 flow_assets 로 찾아 flow_download | Flow 업로드 90초 시간초과로 실패한 컷은 같은 프롬프트로 다시 생성(번호는 이어서 붙음 → spec 파일명 바꿈). 전체 대기는 마지막 씬 파일만 보지 말고 빠진 번호 확인",
@@ -46,13 +46,13 @@
   "점심메뉴": "완료(12-10): lunch/full/점심메뉴정하는법_본편_v1.mp4, 메일·푸쉬 완료, 유튜브 업로드만 남음. 대본 v3(가위바위보 져 주기), 컷 이미지 lunch/storyboard_v1 (collect_storyboard.py, Flow LUNCH_storyboard+LUNCH_sb2), 영상 LUNCH_vid scene-01~21, 해설 fish 테이크2 + 축하 멘트 앞뒤 쉼",
   "블렌더시험": "12-09 lunch/blender/ 훅 장면 Blender v1·v2 vs Flow 비교 → 사용자 'Flow가 더 잘함'. Flow 유지",
   "송년회": "완료(12-11): yearend/full/송년회장기자랑안하는법_본편_v2_썸네일.mp4 (50.67초, 썸네일 0.1초+본편 v1, -14.4 LUFS, 1520프레임). 영상 YE_vid 21컷 198크레딧, 9컷 효과음 0.6배, 배지 기본 위치. 썸네일 yearend/thumb/thumb_2_꽃가루경악(+_4K). 네이버메일 도착 확인, 푸쉬 cfa0408. 유튜브 업로드 남음, '고화질 해' 하면 4K | 12-11 4K: yearend/full/송년회장기자랑안하는법_본편_v2_썸네일_4K.mp4 (Vmake Fast 4K, 2160x3840, 1520프레임, -14.4 LUFS, 썸네일 4K crf15) → 네이버 대용량 메일 '[무익한연구소 4K] 송년회 장기자랑 안 하는 법' 도착 확인. 유튜브 업로드만 남음 | 12-11 고정댓글(1986 스웨덴 성냥 공장) 넣어 4K 대용량 메일 재발송·도착 확인",
-  "호빵": "진행 중(12-12): hoppang/대본_v1_호빵만드는법.md — A 이불 밖은 위험해(23줄) / B 팥이냐 야채냐(22줄, 반반 호빵) / C 딱 좋은 0.5초(22줄, 호빵 대포). A안 고정댓글 초안 포함. 사용자 선택 대기"
+  "호빵": "진행 중(12-12): C안 확정 hoppang/대본_v2_호빵만드는법.md (22줄, 고정댓글 포함). 해설 fish 테이크1 x1.1 44.2초(글자 329/335) → full/audio. 컷 이미지 hoppang/storyboard_v1 21컷 (Flow '호빵 만드는 법' 프로젝트, HP_all, Nano Banana 3; 업스케일 다운로드 막혀 일부 1530x2720 원본). 자막 phrases_typo 49화면·emphasis·objects_3d(배지 2곳). 영상 프롬프트 tools/prompts_video.py, cut_plan 65초=195크레딧 — 사용자 승인 대기"
  },
  "credits_left_approx": 14670,
  "current": {
   "episode": "호빵",
-  "stage": "대본 v1 A·B·C 3안 작성(12-12), 사용자 선택 대기",
-  "next": "대본 확정되면 송년회 편처럼: 해설 fish(보이스1, 1.1배) → 컷 이미지 storyboard_v1 → 사용자 확인 → Flow 영상(크레딧 승인) → 타이포 자막 → 검사 → 썸네일 → 메일(고정댓글 포함)·푸쉬"
+  "stage": "스토리보드 21컷 완료(12-12), 영상 195크레딧 승인 대기",
+  "next": "승인되면 tools/prompts_video.json + storyboard_v1 로 Flow 영상(HP_vid, Omni 1.2 Flash 720p 9:16) → make_spec → 타이포 자막 → 검사 → 썸네일 → 메일(고정댓글 포함)·푸쉬"
  },
  "typo_experiment": {
   "what": "투게더 편 자막만 ASS(주아체) → HTML/CSS+GSAP+Playwright 프리미엄 타이포 오버레이로 바꾸는 실험 (2026-12-08 사용자 프롬프트)",
