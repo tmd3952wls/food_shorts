@@ -1,0 +1,6 @@
+[
+ {"img": "C:/Users/tmd39/Desktop/factory_shorts/hoppang/thumb/clip-01.jpeg", "out": "hoppang/thumb/thumb_1_김뿜는손님.jpg", "top": 80, "shade": 0,
+  "lines": [["호빵", 122, "#FFFFFF"], ["만드는 법", 178, "#FFE14D"]], "box": [0, 45, 255]},
+ {"img": "C:/Users/tmd39/Desktop/factory_shorts/hoppang/thumb/clip-01.jpeg", "out": "hoppang/thumb/thumb_1_김뿜는손님_4K.jpg", "top": 80, "shade": 0,
+  "lines": [["호빵", 122, "#FFFFFF"], ["만드는 법", 178, "#FFE14D"]], "box": [0, 45, 255], "scale": 2}
+]

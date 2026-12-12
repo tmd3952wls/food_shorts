@@ -22,7 +22,7 @@
   "9_푸쉬": "git add/commit/push (컷 이미지·대본·오디오·완성본, 임시 _chk·take 폴더 제외)",
   "10_vmake": "사용자가 '고화질 해' 라고 말할 때만 실행(자동 X). 그 전엔 평소처럼 SMTP 메일(압축본)로 확인용 전달. 실행: python C:/Users/tmd39/Desktop/60SEC_YOUTUBE_AUTO_SHORT/tools/vmake_upscale.py --video <최종.mp4> --out <최종_4K.mp4> (기본 fast·4k, 공용 크롬 .vmake_chrome 포트 9333, 화면 밖). 끝나면 4K 파일을 메일링: 같은 폴더 tools/naver_bigmail.py --video <4K.mp4> --name <한글이름> (SMTP 24MB 한도라 대용량 첨부). LOGIN_NEEDED면 즉시 사용자에게 알리고 --login. 결제창이면 멈춤(exit 4). 공용 크롬·다른 세션 탭 닫지 말 것. | 12-08 보완: 50MB 넘는 영상은 스크립트가 자동 재인코딩(CDP 50MB 한도). 로그인 판정은 localStorage vmake-auth-store signedIn(예전엔 'Log in' 글자 유무라 익명 상태를 못 잡아 5초 미리보기만 됨). Download가 0바이트면 다운로드 주소에서 직접 받음. naver_bigmail 은 --body-file <youtube_metadata_ko.txt> --subject \"[무익한연구소 4K] <제목>\" 로 사용. 네이버 로그인이 공용 크롬(9333)에서 풀리면 사용자 로그인 필요",
   "4b_자막_타이포(v4~)": "사용자 승인된 기본 방식(12-08): 1안 Clean Editorial + Three.js 3D. ① audio/phrases_typo.txt (한 줄=한 화면, ' / ' 2줄, 어절 안 끊기, 조사만 줄 X, 로고 겹치면 줄 끝 @y) ② audio/objects_3d.json 큐 5~7곳 (kind warning|snow|gauge|inflate|burst, color y|r|c, appear word|screen, at [x,y]=얼굴·로고 피할 때) ③ cd <제품>/full && python ../../bmat/tools/build_preview_typo.py spec.json <out.mp4> --cuts-only (joined.mkv) ④ 스틸 검토: python ../../bmat/tools/make_typo_subs.py audio --style A --total <마지막컷end> --spec spec.json --objects audio/objects_3d.json --frames <f,...> --still-dir style_frames_typo/raw ⑤ 전체: 같은 명령 --out _build_typo/typo_overlay.mov → build_preview_typo.py spec.json <out> --overlay _build_typo/typo_overlay.mov ⑥ 검수: frames/ref_strip.png, 3d_spring_strip.png, 3d_burst_strip.png, all_screens_sheet.jpg, qa.json (겹침 0, black/freeze 없음, -14 LUFS, 프레임수) | 12-09 사용자 확정: 자막은 화면 가운데 고정(--bottom 1015, 가운데 가로 띠 스크림 자동), 한 화면에 한 줄만(phrases_typo 에 ' / ' 쓰지 말 것), 3D 는 '문제는' 경고 배지(warning)만 — 구슬(inflate/burst)·게이지는 주제와 달라 쓰지 않음. 배지는 기본 위치('문제는' 글자 위) 그대로 — 얼굴을 가려도 옮기지 않음(사용자 12-11)",
-  "11_썸네일": "Flow 이미지로 인물 한 명 표정·상황만(내용 예상 X, 그림 속 글자 X) 후보 → python tools/make_thumb.py <spec.json> (lines=[[1줄,122,'#FFFFFF'],[2줄,178,'#FFE14D']], top 80, shade 0, box [0,45,255] = 화면 맨 위부터 좌우 꽉 찬 검정 띠, scale 2 → 4K판). 예시 lunch/thumb/spec_final.json. 영상 앞 0.1초 붙이기: ffmpeg -loop 1 -framerate 30 -t 0.1 썸네일 + anullsrc 0.1초 + 본편 concat (1080 crf17, 4K crf15)"
+  "11_썸네일": "Flow 이미지로 인물 한 명 표정·상황만(내용 예상 X, 그림 속 글자 X) 후보 → python tools/make_thumb.py <spec.json> (lines=[[1줄,122,'#FFFFFF'],[2줄,178,'#FFE14D']], top 80, shade 0, box [0,45,255] = 화면 맨 위부터 좌우 꽉 찬 검정 띠, scale 2 → 4K판). 예시 lunch/thumb/spec_final.json. 영상 앞 0.1초 붙이기: ffmpeg -loop 1 -framerate 30 -t 0.1 썸네일 + anullsrc 0.1초 + 본편 concat (1080 crf17, 4K crf15) | 12-12: 썸네일 이미지 생성은 aspect_ratio 를 넣지 말고(영상 뒤엔 '9:16 option 없음' 실패) model 'Nano Banana 3' + 프롬프트에 'Vertical portrait 9:16 composition.' — 다운로드 실패분은 flow_assets 제목으로 flow_download original"
  },
  "참고_예시_먼저_읽기": {
   "대본_형식": "saewoo/대본_v1_새우깡만드는법.md (같은 표 형식·말투로 작성)",
@@ -46,13 +46,13 @@
   "점심메뉴": "완료(12-10): lunch/full/점심메뉴정하는법_본편_v1.mp4, 메일·푸쉬 완료, 유튜브 업로드만 남음. 대본 v3(가위바위보 져 주기), 컷 이미지 lunch/storyboard_v1 (collect_storyboard.py, Flow LUNCH_storyboard+LUNCH_sb2), 영상 LUNCH_vid scene-01~21, 해설 fish 테이크2 + 축하 멘트 앞뒤 쉼",
   "블렌더시험": "12-09 lunch/blender/ 훅 장면 Blender v1·v2 vs Flow 비교 → 사용자 'Flow가 더 잘함'. Flow 유지",
   "송년회": "완료(12-11): yearend/full/송년회장기자랑안하는법_본편_v2_썸네일.mp4 (50.67초, 썸네일 0.1초+본편 v1, -14.4 LUFS, 1520프레임). 영상 YE_vid 21컷 198크레딧, 9컷 효과음 0.6배, 배지 기본 위치. 썸네일 yearend/thumb/thumb_2_꽃가루경악(+_4K). 네이버메일 도착 확인, 푸쉬 cfa0408. 유튜브 업로드 남음, '고화질 해' 하면 4K | 12-11 4K: yearend/full/송년회장기자랑안하는법_본편_v2_썸네일_4K.mp4 (Vmake Fast 4K, 2160x3840, 1520프레임, -14.4 LUFS, 썸네일 4K crf15) → 네이버 대용량 메일 '[무익한연구소 4K] 송년회 장기자랑 안 하는 법' 도착 확인. 유튜브 업로드만 남음 | 12-11 고정댓글(1986 스웨덴 성냥 공장) 넣어 4K 대용량 메일 재발송·도착 확인",
-  "호빵": "진행 중(12-12): C안 확정 hoppang/대본_v2_호빵만드는법.md (22줄, 고정댓글 포함). 해설 fish 테이크1 x1.1 44.2초(글자 329/335) → full/audio. 컷 이미지 hoppang/storyboard_v1 21컷 (Flow '호빵 만드는 법' 프로젝트, HP_all, Nano Banana 3; 업스케일 다운로드 막혀 일부 1530x2720 원본). 자막 phrases_typo 49화면·emphasis·objects_3d(배지 2곳). 영상 프롬프트 tools/prompts_video.py, cut_plan 65초=195크레딧 — 사용자 승인 대기"
+  "호빵": "완료(12-12): hoppang/full/호빵만드는법_본편_v2_썸네일.mp4 (45.03초, 썸네일 0.1초+본편 v1, -14.3 LUFS, 1351프레임). C안 '딱 좋은 0.5초', 해설 44.2초(fish 테이크1), 영상 HP_vid 21컷 195크레딧(효과음 배수 조정 없음, 최대 평균 -18dB), 배지 '문제는' 2곳 기본 위치. 썸네일 hoppang/thumb/thumb_1_김뿜는손님(+_4K). 메타 hoppang/full/youtube_metadata_ko.txt(고정댓글 1982 오스트리아 만두 공장). 네이버메일 '[무익한연구소] 호빵 만드는 법' 도착 확인. 유튜브 업로드 남음, '고화질 해' 하면 4K"
  },
  "credits_left_approx": 14670,
  "current": {
   "episode": "호빵",
-  "stage": "스토리보드 21컷 완료(12-12), 영상 195크레딧 승인 대기",
-  "next": "승인되면 tools/prompts_video.json + storyboard_v1 로 Flow 영상(HP_vid, Omni 1.2 Flash 720p 9:16) → make_spec → 타이포 자막 → 검사 → 썸네일 → 메일(고정댓글 포함)·푸쉬"
+  "stage": "완료·메일·푸쉬(12-12)",
+  "next": "유튜브 업로드 지시 대기 / '고화질 해' 시 4K(vmake_upscale → 썸네일 4K 앞 붙이기 → naver_bigmail)"
  },
  "typo_experiment": {
   "what": "투게더 편 자막만 ASS(주아체) → HTML/CSS+GSAP+Playwright 프리미엄 타이포 오버레이로 바꾸는 실험 (2026-12-08 사용자 프롬프트)",

@@ -1,0 +1,95 @@
+{
+ "narration": "audio/narration.wav",
+ "timing": "audio/timing.json",
+ "subs": "audio/subs.ass",
+ "bgm": "C:/Users/tmd39/Desktop/factory_shorts/assets/music/RunAmok.mp3",
+ "bgm_vol": 0.17,
+ "sfx_vol": 0.6,
+ "bgm_start": 1.6,
+ "cuts": [
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/HP_vid/scene-01.mp4",
+   "end": 1.27
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/HP_vid/scene-02.mp4",
+   "end": 3.17
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/HP_vid/scene-03.mp4",
+   "end": 6.11
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/HP_vid/scene-04.mp4",
+   "end": 8.17
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/HP_vid/scene-05.mp4",
+   "end": 10.32
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/HP_vid/scene-06.mp4",
+   "end": 12.67
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/HP_vid/scene-07.mp4",
+   "end": 14.65
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/HP_vid/scene-08.mp4",
+   "end": 18.08
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/HP_vid/scene-09.mp4",
+   "end": 19.88
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/HP_vid/scene-10.mp4",
+   "end": 22.53
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/HP_vid/scene-11.mp4",
+   "end": 24.25
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/HP_vid/scene-12.mp4",
+   "end": 26.06
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/HP_vid/scene-13.mp4",
+   "end": 28.78
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/HP_vid/scene-14.mp4",
+   "end": 31.14
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/HP_vid/scene-15.mp4",
+   "end": 33.79
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/HP_vid/scene-16.mp4",
+   "end": 35.39
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/HP_vid/scene-17.mp4",
+   "end": 37.51
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/HP_vid/scene-18.mp4",
+   "end": 38.89
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/HP_vid/scene-19.mp4",
+   "end": 39.99
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/HP_vid/scene-20.mp4",
+   "end": 41.9
+  },
+  {
+   "file": "C:/Users/tmd39/flow-mcp-out/HP_vid/scene-21.mp4",
+   "end": 44.94
+  }
+ ]
+}
