@@ -16,7 +16,7 @@ C = "the customer (very fat clay man in a brown winter coat, red knitted beanie 
 CROWD = "other very fat clay customers in colorful knitted hats, scarves and winter coats"
 POST = " Absolutely no text, letters or numbers anywhere. All humans have the same plain peach-beige clay skin."
 S = [
- ("01", "1 훅 틀 열리며 펄떡", FACTORY + f"Dozens of cast-iron fish molds on the rotating griddle all snap open at once and golden {BUN}s leap "
+ ("01", "1 훅 틀 열리며 펄떡", FACTORY + f"Dozens of cast-iron fish molds on the rotating griddle all snap open at once and dozens of golden-brown crispy fish-shaped Korean pastries (bungeoppang) leap "
   f"out into the air flapping like live fish, crumbs and steam flying, {F} and {M} jumping back in surprise. " + FAT),
  ("02", "2 반죽·팥", FACTORY + f"{M} pours pale batter from a big kettle into an open fish mold and drops a spoonful of dark red bean paste "
   "into the middle. " + FAT),
