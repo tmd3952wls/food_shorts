@@ -46,13 +46,14 @@
   "점심메뉴": "완료(12-10): lunch/full/점심메뉴정하는법_본편_v1.mp4, 메일·푸쉬 완료, 유튜브 업로드만 남음. 대본 v3(가위바위보 져 주기), 컷 이미지 lunch/storyboard_v1 (collect_storyboard.py, Flow LUNCH_storyboard+LUNCH_sb2), 영상 LUNCH_vid scene-01~21, 해설 fish 테이크2 + 축하 멘트 앞뒤 쉼",
   "블렌더시험": "12-09 lunch/blender/ 훅 장면 Blender v1·v2 vs Flow 비교 → 사용자 'Flow가 더 잘함'. Flow 유지",
   "송년회": "완료(12-11): yearend/full/송년회장기자랑안하는법_본편_v2_썸네일.mp4 (50.67초, 썸네일 0.1초+본편 v1, -14.4 LUFS, 1520프레임). 영상 YE_vid 21컷 198크레딧, 9컷 효과음 0.6배, 배지 기본 위치. 썸네일 yearend/thumb/thumb_2_꽃가루경악(+_4K). 네이버메일 도착 확인, 푸쉬 cfa0408. 유튜브 업로드 남음, '고화질 해' 하면 4K | 12-11 4K: yearend/full/송년회장기자랑안하는법_본편_v2_썸네일_4K.mp4 (Vmake Fast 4K, 2160x3840, 1520프레임, -14.4 LUFS, 썸네일 4K crf15) → 네이버 대용량 메일 '[무익한연구소 4K] 송년회 장기자랑 안 하는 법' 도착 확인. 유튜브 업로드만 남음 | 12-11 고정댓글(1986 스웨덴 성냥 공장) 넣어 4K 대용량 메일 재발송·도착 확인",
-  "호빵": "완료(12-12): hoppang/full/호빵만드는법_본편_v2_썸네일.mp4 (45.03초, 썸네일 0.1초+본편 v1, -14.3 LUFS, 1351프레임). C안 '딱 좋은 0.5초', 해설 44.2초(fish 테이크1), 영상 HP_vid 21컷 195크레딧(효과음 배수 조정 없음, 최대 평균 -18dB), 배지 '문제는' 2곳 기본 위치. 썸네일 hoppang/thumb/thumb_1_김뿜는손님(+_4K). 메타 hoppang/full/youtube_metadata_ko.txt(고정댓글 1982 오스트리아 만두 공장). 네이버메일 '[무익한연구소] 호빵 만드는 법' 도착 확인. 유튜브 업로드 남음, '고화질 해' 하면 4K"
+  "호빵": "완료(12-12): hoppang/full/호빵만드는법_본편_v2_썸네일.mp4 (45.03초, 썸네일 0.1초+본편 v1, -14.3 LUFS, 1351프레임). C안 '딱 좋은 0.5초', 해설 44.2초(fish 테이크1), 영상 HP_vid 21컷 195크레딧(효과음 배수 조정 없음, 최대 평균 -18dB), 배지 '문제는' 2곳 기본 위치. 썸네일 hoppang/thumb/thumb_1_김뿜는손님(+_4K). 메타 hoppang/full/youtube_metadata_ko.txt(고정댓글 1982 오스트리아 만두 공장). 네이버메일 '[무익한연구소] 호빵 만드는 법' 도착 확인. 유튜브 업로드 남음, '고화질 해' 하면 4K",
+  "붕어빵": "진행 중(12-15): A안 「머리파 꼬리파」 확정 → bungeoppang/대본_v2(고정댓글 1983 노르웨이 생선 모양 빵 공장), lines.txt 22줄, fish 테이크1 49.55초(글자 364/374, '팥을'은 [파츨] 구어 발음), full/audio(phrases_typo 54화면, emphasis, objects_3d 5·26), tools/prompts_storyboard.py 21컷. Flow 새 아이디 로그인 대기(12-15 구글 전체 로그아웃 → 계정 선택 화면 띄워 둠)"
  },
  "credits_left_approx": 14670,
  "current": {
-  "episode": "호빵",
-  "stage": "완료·메일·푸쉬(12-12)",
-  "next": "유튜브 업로드 지시 대기 / '고화질 해' 시 4K(vmake_upscale → 썸네일 4K 앞 붙이기 → naver_bigmail)"
+  "episode": "붕어빵",
+  "stage": "해설·자막 준비 완료, Flow 새 아이디 로그인 대기(12-15)",
+  "next": "로그인 확인(flow_status) → flow_new_project → tools/flow_scenes.json 스토리보드 21컷(aspect_ratio 빼기) → 검토 → 영상 프롬프트·cut_plan → 크레딧 승인 → 영상 → 조립(호빵 순서)"
  },
  "typo_experiment": {
   "what": "투게더 편 자막만 ASS(주아체) → HTML/CSS+GSAP+Playwright 프리미엄 타이포 오버레이로 바꾸는 실험 (2026-12-08 사용자 프롬프트)",
