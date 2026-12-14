@@ -47,13 +47,13 @@
   "블렌더시험": "12-09 lunch/blender/ 훅 장면 Blender v1·v2 vs Flow 비교 → 사용자 'Flow가 더 잘함'. Flow 유지",
   "송년회": "완료(12-11): yearend/full/송년회장기자랑안하는법_본편_v2_썸네일.mp4 (50.67초, 썸네일 0.1초+본편 v1, -14.4 LUFS, 1520프레임). 영상 YE_vid 21컷 198크레딧, 9컷 효과음 0.6배, 배지 기본 위치. 썸네일 yearend/thumb/thumb_2_꽃가루경악(+_4K). 네이버메일 도착 확인, 푸쉬 cfa0408. 유튜브 업로드 남음, '고화질 해' 하면 4K | 12-11 4K: yearend/full/송년회장기자랑안하는법_본편_v2_썸네일_4K.mp4 (Vmake Fast 4K, 2160x3840, 1520프레임, -14.4 LUFS, 썸네일 4K crf15) → 네이버 대용량 메일 '[무익한연구소 4K] 송년회 장기자랑 안 하는 법' 도착 확인. 유튜브 업로드만 남음 | 12-11 고정댓글(1986 스웨덴 성냥 공장) 넣어 4K 대용량 메일 재발송·도착 확인",
   "호빵": "완료(12-12): hoppang/full/호빵만드는법_본편_v2_썸네일.mp4 (45.03초, 썸네일 0.1초+본편 v1, -14.3 LUFS, 1351프레임). C안 '딱 좋은 0.5초', 해설 44.2초(fish 테이크1), 영상 HP_vid 21컷 195크레딧(효과음 배수 조정 없음, 최대 평균 -18dB), 배지 '문제는' 2곳 기본 위치. 썸네일 hoppang/thumb/thumb_1_김뿜는손님(+_4K). 메타 hoppang/full/youtube_metadata_ko.txt(고정댓글 1982 오스트리아 만두 공장). 네이버메일 '[무익한연구소] 호빵 만드는 법' 도착 확인. 유튜브 업로드 남음, '고화질 해' 하면 4K",
-  "붕어빵": "진행 중(12-15): A안 「머리파 꼬리파」 확정 → bungeoppang/대본_v2(고정댓글 1983 노르웨이 생선 모양 빵 공장), lines.txt 22줄, fish 테이크1 49.55초(글자 364/374, '팥을'은 [파츨] 구어 발음), full/audio(phrases_typo 54화면, emphasis, objects_3d 5·26), tools/prompts_storyboard.py 21컷. Flow 새 아이디 로그인 대기(12-15 구글 전체 로그아웃 → 계정 선택 화면 띄워 둠) | 12-15 새 아이디 로그인 확인, Flow 프로젝트 '붕어빵 만드는 법'(7ae29e8d). 스토리보드 21컷 bungeoppang/storyboard_v1 (BG_storyboard 20장 + BG_fix 3·4·6 재생성). 영상 tools/prompts_video.py, cut_plan 66초=198크레딧 — 사용자 승인 대기"
+  "붕어빵": "진행 중(12-15): A안 「머리파 꼬리파」 확정 → bungeoppang/대본_v2(고정댓글 1983 노르웨이 생선 모양 빵 공장), lines.txt 22줄, fish 테이크1 49.55초(글자 364/374, '팥을'은 [파츨] 구어 발음), full/audio(phrases_typo 54화면, emphasis, objects_3d 5·26), tools/prompts_storyboard.py 21컷. Flow 새 아이디 로그인 대기(12-15 구글 전체 로그아웃 → 계정 선택 화면 띄워 둠) | 12-15 새 아이디 로그인 확인, Flow 프로젝트 '붕어빵 만드는 법'(7ae29e8d). 스토리보드 21컷 bungeoppang/storyboard_v1 (BG_storyboard 20장 + BG_fix 3·4·6 재생성). 영상 tools/prompts_video.py, cut_plan 66초=198크레딧 — 사용자 승인 대기 | 12-15 영상 생성 시도: 1~8컷 전부 Flow 'unusual activity' 차단(청구 0), 9~21컷·썸네일 2장 취소. 크롬 9333에 확장 4개 켜져 있음(Video DownloadHelper 등) — 사용자 조치 대기. 메타 full/youtube_metadata_ko.txt 작성 완료"
  },
  "credits_left_approx": 14670,
  "current": {
   "episode": "붕어빵",
-  "stage": "스토리보드 21컷 완료(12-15), 영상 198크레딧 승인 대기",
-  "next": "승인되면 tools/prompts_video.json + storyboard_v1 로 Flow 영상(BG_vid) → make_spec → 타이포 자막 → 검사 → 썸네일 → 메일(고정댓글)·푸쉬"
+  "stage": "영상 생성 Flow 차단(12-15)",
+  "next": "사용자가 확장 정리/잠시 후 재시도 → tools/flow_video_scenes.json 21컷 그대로 flow_generate(BG_vid) → make_spec → 자막 → 검사 → 썸네일(BG_thumb 후보 2 프롬프트) → 메일·푸쉬"
  },
  "typo_experiment": {
   "what": "투게더 편 자막만 ASS(주아체) → HTML/CSS+GSAP+Playwright 프리미엄 타이포 오버레이로 바꾸는 실험 (2026-12-08 사용자 프롬프트)",
