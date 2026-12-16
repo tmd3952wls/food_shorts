@@ -50,12 +50,12 @@
   "송년회": "완료(12-11): yearend/full/송년회장기자랑안하는법_본편_v2_썸네일.mp4 (50.67초, 썸네일 0.1초+본편 v1, -14.4 LUFS, 1520프레임). 영상 YE_vid 21컷 198크레딧, 9컷 효과음 0.6배, 배지 기본 위치. 썸네일 yearend/thumb/thumb_2_꽃가루경악(+_4K). 네이버메일 도착 확인, 푸쉬 cfa0408. 유튜브 업로드 남음, '고화질 해' 하면 4K | 12-11 4K: yearend/full/송년회장기자랑안하는법_본편_v2_썸네일_4K.mp4 (Vmake Fast 4K, 2160x3840, 1520프레임, -14.4 LUFS, 썸네일 4K crf15) → 네이버 대용량 메일 '[무익한연구소 4K] 송년회 장기자랑 안 하는 법' 도착 확인. 유튜브 업로드만 남음 | 12-11 고정댓글(1986 스웨덴 성냥 공장) 넣어 4K 대용량 메일 재발송·도착 확인",
   "호빵": "완료(12-12): hoppang/full/호빵만드는법_본편_v2_썸네일.mp4 (45.03초, 썸네일 0.1초+본편 v1, -14.3 LUFS, 1351프레임). C안 '딱 좋은 0.5초', 해설 44.2초(fish 테이크1), 영상 HP_vid 21컷 195크레딧(효과음 배수 조정 없음, 최대 평균 -18dB), 배지 '문제는' 2곳 기본 위치. 썸네일 hoppang/thumb/thumb_1_김뿜는손님(+_4K). 메타 hoppang/full/youtube_metadata_ko.txt(고정댓글 1982 오스트리아 만두 공장). 네이버메일 '[무익한연구소] 호빵 만드는 법' 도착 확인. 유튜브 업로드 남음, '고화질 해' 하면 4K",
   "붕어빵": "진행 중(12-15): A안 「머리파 꼬리파」 확정 → bungeoppang/대본_v2(고정댓글 1983 노르웨이 생선 모양 빵 공장), lines.txt 22줄, fish 테이크1 49.55초(글자 364/374, '팥을'은 [파츨] 구어 발음), full/audio(phrases_typo 54화면, emphasis, objects_3d 5·26), tools/prompts_storyboard.py 21컷. Flow 새 아이디 로그인 대기(12-15 구글 전체 로그아웃 → 계정 선택 화면 띄워 둠) | 12-15 새 아이디 로그인 확인, Flow 프로젝트 '붕어빵 만드는 법'(7ae29e8d). 스토리보드 21컷 bungeoppang/storyboard_v1 (BG_storyboard 20장 + BG_fix 3·4·6 재생성). 영상 tools/prompts_video.py, cut_plan 66초=198크레딧 — 사용자 승인 대기 | 12-15 영상 생성 시도: 1~8컷 전부 Flow 'unusual activity' 차단(청구 0), 9~21컷·썸네일 2장 취소. 크롬 9333에 확장 4개 켜져 있음(Video DownloadHelper 등) — 사용자 조치 대기. 메타 full/youtube_metadata_ko.txt 작성 완료 | 12-17 영상 생성 재개했다가 사용자 지시로 즉시 중단: 1번 컷만 Flow에 제출(약 9크레딧, 결과 미수령), 2~21컷 미제출. 이어서 할 땐 아래 pipeline.5b_영상_새UI 명령 그대로 다시 실행(이미 받은 컷은 건너뜀) → tools/make_spec.py → 타이포 자막 → 검사 → 썸네일 → 메일·푸쉬. 작업 목록 bungeoppang/tools/flowgen_jobs.json(21컷, Omni 3·4초, 총 198크레딧), 로그 tools/flowgen_run.log. 1번 컷이 Flow 프로젝트에 생겨 있으면 =m22로 받아 BG_vid/scene-01.mp4로 저장해 재사용",
-  "크리스마스케이크": "진행 중(12-17): 사용자가 다음 주제로 선택. 대본 v1 xmascake/대본_v1_크리스마스케이크만드는법.md (A 냉장고 속 산타[추천]·B 집까지 무사히·C 24일 하루, 각 22~23줄, A 고정댓글 초안 1986 스위스 '한스') — 사용자 선택 대기"
+  "크리스마스케이크": "진행 중(12-17): 대본 v1 xmascake/대본_v1_크리스마스케이크만드는법.md — A 냉장고 속 산타·B 집까지 무사히·C 24일 하루 + 추가 D 초콜릿 판은 하나(최종 추천)·E 플라스틱 칼·F 초 몇 개 드릴까요. 추천 D>A>F. A만 고정댓글 초안 있음(선택안 확정 후 그 안 고정댓글 작성). 사용자 선택 대기"
  },
  "credits_left_approx": 14670,
  "current": {
   "episode": "크리스마스케이크",
-  "stage": "대본 v1 3안 제시, 사용자 A/B/C 선택 대기",
+  "stage": "대본 v1 6안(A~F) 제시, 사용자 선택 대기(추천 D)",
   "next": "선택안 확정 → 대본_v2 + lines.txt → fish 보이스1 해설 → 자막(phrases_typo·emphasis·objects_3d) → 스토리보드 21컷(Flow 새 UI 이미지) → 영상(pipeline.5b_영상_새UI) → 조립·검사·썸네일·메일·푸쉬. 붕어빵은 보류"
  },
  "typo_experiment": {
