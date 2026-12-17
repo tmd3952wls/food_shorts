@@ -1,0 +1,49 @@
+[
+ {
+  "img": "C:/Users/tmd39/Desktop/factory_shorts/xmascake/thumb/cand-2.jpeg",
+  "out": "xmascake/thumb/thumb_울먹이는남자친구.jpg",
+  "top": 80,
+  "shade": 0,
+  "lines": [
+   [
+    "크리스마스 케이크",
+    122,
+    "#FFFFFF"
+   ],
+   [
+    "만드는 법",
+    178,
+    "#FFE14D"
+   ]
+  ],
+  "box": [
+   0,
+   45,
+   255
+  ]
+ },
+ {
+  "img": "C:/Users/tmd39/Desktop/factory_shorts/xmascake/thumb/cand-2.jpeg",
+  "out": "xmascake/thumb/thumb_울먹이는남자친구_4K.jpg",
+  "top": 80,
+  "shade": 0,
+  "lines": [
+   [
+    "크리스마스 케이크",
+    122,
+    "#FFFFFF"
+   ],
+   [
+    "만드는 법",
+    178,
+    "#FFE14D"
+   ]
+  ],
+  "box": [
+   0,
+   45,
+   255
+  ],
+  "scale": 2
+ }
+]

@@ -1,0 +1,101 @@
+16:01:38 job 1/22 animate -> scene-01.mp4 (try 1)
+16:01:57   settings: crop_16_9 16:9 crop_9_16 9:16 Omni 1.2 Flash arrow_drop_down 360p info 720p Length 3 Sec x1 x2 x3 x4 Generating will use 9 credits | checked crop_9_16 9:16,720p,x1 | cost 9
+16:12:26   ERR timeout waiting for video
+16:12:30 job 1/22 animate -> scene-01.mp4 (try 2)
+16:12:47   settings: crop_16_9 16:9 crop_9_16 9:16 Omni 1.2 Flash arrow_drop_down 360p info 720p Length 3 Sec x1 x2 x3 x4 Generating will use 9 credits | checked crop_9_16 9:16,720p,x1 | cost 9
+node:fs:484
+    return binding.readFileUtf8(path, stringToFlags(options.flag));
+                   ^
+
+Error: ENOENT: no such file or directory, open 'C:\proc\217200\fd\63'
+    at Object.readFileSync (node:fs:484:20)
+    at C:\Users\tmd39\Desktop\factory_shorts\tools\flowgen_factory.js:214:30
+    at Object.<anonymous> (C:\Users\tmd39\Desktop\factory_shorts\tools\flowgen_factory.js:231:3)
+    at Module._compile (node:internal/modules/cjs/loader:1929:14)
+    at Object..js (node:internal/modules/cjs/loader:2060:10)
+    at Module.load (node:internal/modules/cjs/loader:1651:32)
+    at Module._load (node:internal/modules/cjs/loader:1443:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+    at node:internal/main/run_main_module:33:47 {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\proc\\217200\\fd\\63'
+}
+
+Node.js v24.20.0
+16:14:01 skip C:/Users/tmd39/Desktop/factory_shorts/xmascake/vid/scene-01.mp4
+16:14:01 job 2/2 animate -> scene-02.mp4 (try 1)
+16:14:15   settings: crop_16_9 16:9 crop_9_16 9:16 Omni 1.2 Flash arrow_drop_down 360p info 720p Length 3 Sec x1 x2 x3 x4 Generating will use 9 credits | checked crop_9_16 9:16,720p,x1 | cost 9
+16:15:26   saved C:/Users/tmd39/Desktop/factory_shorts/xmascake/vid/scene-02.mp4 812274 Girlfriend chatting and boyfrien…
+16:15:26 ALLDONE
+16:15:32 skip C:/Users/tmd39/Desktop/factory_shorts/xmascake/vid/scene-01.mp4
+16:15:32 skip C:/Users/tmd39/Desktop/factory_shorts/xmascake/vid/scene-02.mp4
+16:15:32 job 3/22 animate -> scene-03.mp4 (try 1)
+16:15:46   settings: crop_16_9 16:9 crop_9_16 9:16 Omni 1.2 Flash arrow_drop_down 360p info 720p Length 3 Sec x1 x2 x3 x4 Generating will use 9 credits | checked crop_9_16 9:16,720p,x1 | cost 9
+16:17:01   saved C:/Users/tmd39/Desktop/factory_shorts/xmascake/vid/scene-03.mp4 1036566 Man pushing bakery door open
+16:17:01 job 4/22 animate -> scene-04.mp4 (try 1)
+16:17:15   settings: crop_16_9 16:9 crop_9_16 9:16 Omni 1.2 Flash arrow_drop_down 360p info 720p Length 3 Sec x1 x2 x3 x4 Generating will use 9 credits | checked crop_9_16 9:16,720p,x1 | cost 9
+16:18:46   saved C:/Users/tmd39/Desktop/factory_shorts/xmascake/vid/scene-04.mp4 1313631 Boyfriend reaching snowy factory…
+16:18:46 job 5/22 animate -> scene-05.mp4 (try 1)
+16:19:00   settings: crop_16_9 16:9 crop_9_16 9:16 Omni 1.2 Flash arrow_drop_down 360p info 720p Length 3 Sec x1 x2 x3 x4 Generating will use 9 credits | checked crop_9_16 9:16,720p,x1 | cost 9
+16:20:20   saved C:/Users/tmd39/Desktop/factory_shorts/xmascake/vid/scene-05.mp4 618840 Factory chief hands apron
+16:20:20 job 6/22 animate -> scene-06.mp4 (try 1)
+16:20:34   settings: crop_16_9 16:9 crop_9_16 9:16 Omni 1.2 Flash arrow_drop_down 360p info 720p Length 3 Sec x1 x2 x3 x4 Generating will use 9 credits | checked crop_9_16 9:16,720p,x1 | cost 9
+16:22:11   saved C:/Users/tmd39/Desktop/factory_shorts/xmascake/vid/scene-06.mp4 1148109 Boyfriend whisks egg foam
+16:22:11 job 7/22 animate -> scene-07.mp4 (try 1)
+16:22:24   settings: crop_16_9 16:9 crop_9_16 9:16 Omni 1.2 Flash arrow_drop_down 360p info 720p Length 3 Sec x1 x2 x3 x4 Generating will use 9 credits | checked crop_9_16 9:16,720p,x1 | cost 9
+16:24:16   saved C:/Users/tmd39/Desktop/factory_shorts/xmascake/vid/scene-07.mp4 970740 Assistant manager hands knife
+16:24:16 job 8/22 animate -> scene-08.mp4 (try 1)
+16:24:30   settings: crop_16_9 16:9 crop_9_16 9:16 Omni 1.2 Flash arrow_drop_down 360p info 720p Length 3 Sec x1 x2 x3 x4 Generating will use 9 credits | checked crop_9_16 9:16,720p,x1 | cost 9
+16:25:48   saved C:/Users/tmd39/Desktop/factory_shorts/xmascake/vid/scene-08.mp4 531218 Strawberry slides down cake layer
+16:25:48 job 9/22 animate -> scene-09.mp4 (try 1)
+16:26:02   settings: crop_16_9 16:9 crop_9_16 9:16 Omni 1.2 Flash arrow_drop_down 360p info 720p Length 3 Sec x1 x2 x3 x4 Generating will use 9 credits | checked crop_9_16 9:16,720p,x1 | cost 9
+16:26:35   ERR Flow: Something went wrong
+16:26:39 job 9/22 animate -> scene-09.mp4 (try 2)
+16:26:53   settings: crop_16_9 16:9 crop_9_16 9:16 Omni 1.2 Flash arrow_drop_down 360p info 720p Length 3 Sec x1 x2 x3 x4 Generating will use 9 credits | checked crop_9_16 9:16,720p,x1 | cost 9
+16:27:53   saved C:/Users/tmd39/Desktop/factory_shorts/xmascake/vid/scene-09.mp4 898761 Man brushing syrup on cake
+16:27:53 job 10/22 animate -> scene-10.mp4 (try 1)
+16:28:06   settings: crop_16_9 16:9 crop_9_16 9:16 Omni 1.2 Flash arrow_drop_down 360p info 720p Length 3 Sec x1 x2 x3 x4 Generating will use 9 credits | checked crop_9_16 9:16,720p,x1 | cost 9
+16:29:25   saved C:/Users/tmd39/Desktop/factory_shorts/xmascake/vid/scene-10.mp4 941259 Junior hands over piping bag
+16:29:25 job 11/22 animate -> scene-11.mp4 (try 1)
+16:29:39   settings: crop_16_9 16:9 crop_9_16 9:16 Omni 1.2 Flash arrow_drop_down 360p info 720p Length 3 Sec x1 x2 x3 x4 Generating will use 9 credits | checked crop_9_16 9:16,720p,x1 | cost 9
+16:31:19   saved C:/Users/tmd39/Desktop/factory_shorts/xmascake/vid/scene-11.mp4 1198567 Boyfriend spinning throwing whip…
+16:31:19 job 12/22 animate -> scene-12.mp4 (try 1)
+16:31:33   settings: crop_16_9 16:9 crop_9_16 9:16 Omni 1.2 Flash arrow_drop_down 360p info 720p Length 3 Sec x1 x2 x3 x4 Generating will use 9 credits | checked crop_9_16 9:16,720p,x1 | cost 9
+16:33:06   saved C:/Users/tmd39/Desktop/factory_shorts/xmascake/vid/scene-12.mp4 1304836 Boyfriend eating chocolate plaque
+16:33:06 job 13/22 animate -> scene-13.mp4 (try 1)
+16:33:19   settings: crop_16_9 16:9 crop_9_16 9:16 Omni 1.2 Flash arrow_drop_down 360p info 720p Length 3 Sec x1 x2 x3 x4 Generating will use 9 credits | checked crop_9_16 9:16,720p,x1 | cost 9
+16:33:52   ERR Flow: Something went wrong
+16:33:56 job 13/22 animate -> scene-13.mp4 (try 2)
+16:34:10   settings: crop_16_9 16:9 crop_9_16 9:16 Omni 1.2 Flash arrow_drop_down 360p info 720p Length 3 Sec x1 x2 x3 x4 Generating will use 9 credits | checked crop_9_16 9:16,720p,x1 | cost 9
+16:35:09   saved C:/Users/tmd39/Desktop/factory_shorts/xmascake/vid/scene-13.mp4 872973 Boyfriend hugs cake box tighter
+16:35:09 job 14/22 animate -> scene-14.mp4 (try 1)
+16:35:22   settings: crop_16_9 16:9 crop_9_16 9:16 Omni 1.2 Flash arrow_drop_down 360p info 720p Length 3 Sec x1 x2 x3 x4 Generating will use 9 credits | checked crop_9_16 9:16,720p,x1 | cost 9
+16:36:33   saved C:/Users/tmd39/Desktop/factory_shorts/xmascake/vid/scene-14.mp4 959440 Bus drives away from man
+16:36:33 job 15/22 animate -> scene-15.mp4 (try 1)
+16:36:47   settings: crop_16_9 16:9 crop_9_16 9:16 Omni 1.2 Flash arrow_drop_down 360p info 720p Length 3 Sec x1 x2 x3 x4 Generating will use 9 credits | checked crop_9_16 9:16,720p,x1 | cost 9
+16:37:57   saved C:/Users/tmd39/Desktop/factory_shorts/xmascake/vid/scene-15.mp4 860787 Boy trudging through snow
+16:37:57 job 16/22 animate -> scene-16.mp4 (try 1)
+16:38:11   settings: crop_16_9 16:9 crop_9_16 9:16 Omni 1.2 Flash arrow_drop_down 360p info 720p Length 3 Sec x1 x2 x3 x4 Generating will use 9 credits | checked crop_9_16 9:16,720p,x1 | cost 9
+16:39:21   saved C:/Users/tmd39/Desktop/factory_shorts/xmascake/vid/scene-16.mp4 960641 Fat man hugging cake box
+16:39:21 job 17/22 animate -> scene-17.mp4 (try 1)
+16:39:35   settings: crop_16_9 16:9 crop_9_16 9:16 Omni 1.2 Flash arrow_drop_down 360p info 720p Length 3 Sec x1 x2 x3 x4 Generating will use 9 credits | checked crop_9_16 9:16,720p,x1 | cost 9
+16:41:16   saved C:/Users/tmd39/Desktop/factory_shorts/xmascake/vid/scene-17.mp4 947452 Girlfriend taking photos of cake
+16:41:16 job 18/22 animate -> scene-18.mp4 (try 1)
+16:41:30   settings: crop_16_9 16:9 crop_9_16 9:16 Omni 1.2 Flash arrow_drop_down 360p info 720p Length 3 Sec x1 x2 x3 x4 Generating will use 9 credits | checked crop_9_16 9:16,720p,x1 | cost 9
+16:42:52   saved C:/Users/tmd39/Desktop/factory_shorts/xmascake/vid/scene-18.mp4 853023 Girlfriend slides cake to boyfriend
+16:42:52 job 19/22 animate -> scene-19.mp4 (try 1)
+16:43:06   settings: crop_16_9 16:9 crop_9_16 9:16 Omni 1.2 Flash arrow_drop_down 360p info 720p Length 3 Sec x1 x2 x3 x4 Generating will use 9 credits | checked crop_9_16 9:16,720p,x1 | cost 9
+16:44:25   saved C:/Users/tmd39/Desktop/factory_shorts/xmascake/vid/scene-19.mp4 1158393 Man eating cake while crying
+16:44:25 job 20/22 animate -> scene-20.mp4 (try 1)
+16:44:39   settings: crop_16_9 16:9 crop_9_16 9:16 Omni 1.2 Flash arrow_drop_down 360p info 720p Length 3 Sec x1 x2 x3 x4 Generating will use 9 credits | checked crop_9_16 9:16,720p,x1 | cost 9
+16:46:31   saved C:/Users/tmd39/Desktop/factory_shorts/xmascake/vid/scene-20.mp4 1016637 Girlfriend glares at boyfriend
+16:46:31 job 21/22 animate -> scene-21.mp4 (try 1)
+16:46:45   settings: crop_16_9 16:9 crop_9_16 9:16 Omni 1.2 Flash arrow_drop_down 360p info 720p Length 3 Sec x1 x2 x3 x4 Generating will use 9 credits | checked crop_9_16 9:16,720p,x1 | cost 9
+16:48:15   saved C:/Users/tmd39/Desktop/factory_shorts/xmascake/vid/scene-21.mp4 1558813 Confetti falling on stunned man
+16:48:15 job 22/22 animate -> scene-22.mp4 (try 1)
+16:48:29   settings: crop_16_9 16:9 crop_9_16 9:16 Omni 1.2 Flash arrow_drop_down 360p info 720p Length 3 Sec x1 x2 x3 x4 Generating will use 9 credits | checked crop_9_16 9:16,720p,x1 | cost 9
+16:50:00   saved C:/Users/tmd39/Desktop/factory_shorts/xmascake/vid/scene-22.mp4 858752 Boyfriend holding cake box standing
+16:50:00 ALLDONE

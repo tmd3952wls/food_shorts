@@ -1,0 +1,99 @@
+{
+ "narration": "audio/narration.wav",
+ "timing": "audio/timing.json",
+ "subs": "audio/subs.ass",
+ "bgm": "C:/Users/tmd39/Desktop/factory_shorts/assets/music/RunAmok.mp3",
+ "bgm_vol": 0.17,
+ "sfx_vol": 0.6,
+ "bgm_start": 1.6,
+ "cuts": [
+  {
+   "file": "C:/Users/tmd39/Desktop/factory_shorts/xmascake/vid/scene-01.mp4",
+   "end": 2.81
+  },
+  {
+   "file": "C:/Users/tmd39/Desktop/factory_shorts/xmascake/vid/scene-02.mp4",
+   "end": 4.8
+  },
+  {
+   "file": "C:/Users/tmd39/Desktop/factory_shorts/xmascake/vid/scene-03.mp4",
+   "end": 7.59
+  },
+  {
+   "file": "C:/Users/tmd39/Desktop/factory_shorts/xmascake/vid/scene-04.mp4",
+   "end": 9.37
+  },
+  {
+   "file": "C:/Users/tmd39/Desktop/factory_shorts/xmascake/vid/scene-05.mp4",
+   "end": 11.51
+  },
+  {
+   "file": "C:/Users/tmd39/Desktop/factory_shorts/xmascake/vid/scene-06.mp4",
+   "end": 13.25
+  },
+  {
+   "file": "C:/Users/tmd39/Desktop/factory_shorts/xmascake/vid/scene-07.mp4",
+   "end": 15.01
+  },
+  {
+   "file": "C:/Users/tmd39/Desktop/factory_shorts/xmascake/vid/scene-08.mp4",
+   "end": 16.77
+  },
+  {
+   "file": "C:/Users/tmd39/Desktop/factory_shorts/xmascake/vid/scene-09.mp4",
+   "end": 18.59
+  },
+  {
+   "file": "C:/Users/tmd39/Desktop/factory_shorts/xmascake/vid/scene-10.mp4",
+   "end": 20.39
+  },
+  {
+   "file": "C:/Users/tmd39/Desktop/factory_shorts/xmascake/vid/scene-11.mp4",
+   "end": 23.05
+  },
+  {
+   "file": "C:/Users/tmd39/Desktop/factory_shorts/xmascake/vid/scene-12.mp4",
+   "end": 25.98
+  },
+  {
+   "file": "C:/Users/tmd39/Desktop/factory_shorts/xmascake/vid/scene-13.mp4",
+   "end": 27.66
+  },
+  {
+   "file": "C:/Users/tmd39/Desktop/factory_shorts/xmascake/vid/scene-14.mp4",
+   "end": 29.31
+  },
+  {
+   "file": "C:/Users/tmd39/Desktop/factory_shorts/xmascake/vid/scene-15.mp4",
+   "end": 30.88
+  },
+  {
+   "file": "C:/Users/tmd39/Desktop/factory_shorts/xmascake/vid/scene-16.mp4",
+   "end": 32.73
+  },
+  {
+   "file": "C:/Users/tmd39/Desktop/factory_shorts/xmascake/vid/scene-17.mp4",
+   "end": 35.25
+  },
+  {
+   "file": "C:/Users/tmd39/Desktop/factory_shorts/xmascake/vid/scene-18.mp4",
+   "end": 36.93
+  },
+  {
+   "file": "C:/Users/tmd39/Desktop/factory_shorts/xmascake/vid/scene-19.mp4",
+   "end": 38.43
+  },
+  {
+   "file": "C:/Users/tmd39/Desktop/factory_shorts/xmascake/vid/scene-20.mp4",
+   "end": 40.18
+  },
+  {
+   "file": "C:/Users/tmd39/Desktop/factory_shorts/xmascake/vid/scene-21.mp4",
+   "end": 41.14
+  },
+  {
+   "file": "C:/Users/tmd39/Desktop/factory_shorts/xmascake/vid/scene-22.mp4",
+   "end": 43.3
+  }
+ ]
+}
