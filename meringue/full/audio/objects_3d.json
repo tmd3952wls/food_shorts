@@ -1,0 +1,23 @@
+[
+ {
+  "screen": 15,
+  "word": "문제는",
+  "kind": "warning",
+  "color": "r",
+  "why": "첫 '문제는'"
+ },
+ {
+  "screen": 21,
+  "word": "문제는",
+  "kind": "warning",
+  "color": "r",
+  "why": "둘째 '문제는'"
+ },
+ {
+  "screen": 47,
+  "word": "문제는",
+  "kind": "warning",
+  "color": "r",
+  "why": "셋째 '문제는'"
+ }
+]

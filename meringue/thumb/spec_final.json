@@ -1,0 +1,25 @@
+[
+ {
+  "img": "C:/Users/tmd39/Desktop/factory_shorts/meringue/thumb/cand-2.jpeg",
+  "out": "meringue/thumb/thumb_노른자에잠긴막내.jpg",
+  "top": 80,
+  "shade": 0,
+  "lines": [
+   [
+    "머랭롤",
+    150,
+    "#FFFFFF"
+   ],
+   [
+    "만드는 법",
+    178,
+    "#FFE14D"
+   ]
+  ],
+  "box": [
+   0,
+   45,
+   255
+  ]
+ }
+]
