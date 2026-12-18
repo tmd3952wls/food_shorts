@@ -3,7 +3,7 @@
 import os, sys, shutil
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FLOW = "C:/Users/tmd39/flow-mcp-out"
-DIRS = ["bmat", "saewoo", "shinramyun", "homerunball", "santa", "lunch", "yearend", "out", "style_samples", "worker_samples"]
+DIRS = ["bmat", "saewoo", "shinramyun", "homerunball", "santa", "lunch", "yearend", "hoppang", "out", "style_samples", "worker_samples"]
 KEEP = {  # 편별 완성본(업로드용)
     "bmat/full/투게더만드는법_본편_v3.mp4",
     "saewoo/full/새우깡만드는법_본편_v3_typo.mp4", "saewoo/full/새우깡만드는법_본편_v3_typo_4K.mp4",
@@ -12,12 +12,13 @@ KEEP = {  # 편별 완성본(업로드용)
     "santa/full/산타만나는법_본편_v1.mp4",
     "lunch/full/점심메뉴정하는법_본편_v2_썸네일.mp4", "lunch/full/점심메뉴정하는법_본편_v2_썸네일_4K.mp4",
     "yearend/full/송년회장기자랑안하는법_본편_v2_썸네일.mp4", "yearend/full/송년회장기자랑안하는법_본편_v2_썸네일_4K.mp4",
+    "hoppang/full/호빵만드는법_본편_v2_썸네일.mp4", "hoppang/thumb/thumb_1_김뿜는손님.jpg", "hoppang/thumb/thumb_1_김뿜는손님_4K.jpg",
 }
 SKIP_DIRS = {"bmat/tools", "bmat/voice/.fish_profile"}          # 공용 도구·fish 로그인 프로필
 TEXT = {".md", ".json", ".py", ".txt", ".ass", ".js", ".tsv", ".csv", ".srt"}
 TEMP_DIR_NAMES = ("_build", "_chk", "style_frames_typo", "preview", "refs_dl", "hf_test", "blender",
                   "edge_bak", "run", "samples", "t2dir", "take", "frames", "raw", "raw3d")
-FLOW_PREFIX = ("TG_", "SW_", "SR_", "HR_", "CH_", "CH2_", "CH3_", "SANTA_", "LUNCH_", "YE_")
+FLOW_PREFIX = ("TG_", "SW_", "SR_", "HR_", "CH_", "CH2_", "CH3_", "SANTA_", "LUNCH_", "YE_", "HP_")
 
 def rel(p): return os.path.relpath(p, ROOT).replace("\\", "/")
 def main(do):
