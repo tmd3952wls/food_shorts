@@ -58,12 +58,13 @@ S = [
   f"holding {ROLL} out with both hands, the roll cake drooping sadly, a shocked face. " + FAT),
  ("18", "18 에그타르트 사진", STREET + f"{G} shoves her phone in front of {M}'s face; the phone screen shows a photo of {TART}; {M}'s googly eyes spin and "
   "shake wildly in panic, sweat drops flying. " + FAT),
- ("19", "19 에그타르트 굽기", FACTORY + f"The factory floor still flooded knee-deep with {YOLK}; {F} scoops yolk out of the yolk sea with a ladle into tart shells, "
-  f"long rows of freshly baked {TART} on trays, {D} and {M} cheering with arms up. " + FAT),
- ("20", "20 흰자 쓰나미", FACTORY + f"The back door of the factory creaks open and a gigantic towering tsunami wave of {WHITE} rushes in; in the foreground "
-  f"{F}, {D} and {M} stand frozen holding trays of {TART}, their faces stiff and pale with dread. " + FAT),
+ ("19", "19 에그타르트 들고 질주", STREET + f"{M} completely covered in dripping {YOLK} sprints at full speed down the snowy street toward the camera, holding a big "
+  f"steaming baking tray full of freshly baked {TART} out in front of him with both hands, yolk drops flying behind him, a hopeful determined face. He wears white work trousers and black shoes. " + FAT),
+ ("20", "20 머랭롤 다시 유행", STREET + f"In front of the cafe, {G} holds up her phone; the phone screen shows a photo of {ROLL}; behind her a very long "
+  "queue of many different chubby clay customers (all with different hair, coats and colors) lines up again at the cafe, several of them holding meringue roll cakes; "
+  f"in the foreground {M}, covered in yolk, stands frozen holding a tray of {TART} that tilts down, his jaw dropped wide open in shock. " + FAT),
 ]
-REDO = {"04", "05", "06", "08", "09", "20"}
+REDO = {"04", "05", "06", "08", "09", "19"}
 out = [{"key": k, "note": n, "prompt": PRE + body + (ONLY if k in REDO else "") + POST} for k, n, body in S]
 json.dump(out, open(os.path.join(HERE, "prompts.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 jobs = [{"kind": "image", "prompt": o["prompt"], "out": f"{ROOT}/storyboard_v1/scene-{o['key']}.jpeg".replace("\\", "/")} for o in out]

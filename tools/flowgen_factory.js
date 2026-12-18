@@ -98,7 +98,7 @@ async function runAnimate(p, j, k) {
   const cost = await configure(p, j);
   if (!(cost >= 0) || cost > (j.max_credits || 12)) throw new Error('cost ' + cost + ' above cap');
   await esc(p, 1);
-  await attachFrame(p, 'Start', j.start, `fg-v${k}-start`);
+  await attachFrame(p, 'Start', j.start, `fg-v${k}-${Date.now().toString(36)}-start`);  // 이름에 시각값: 같은 번호로 예전에 올린 그림이 대신 선택되는 문제(12-18 머랭롤 19·20)
   await typePrompt(p, j.prompt);
   const before = await videoSrcs(p);
   const errs0 = await p.evaluate(() => (document.body.innerText.match(/Something went wrong|unusual activity/g) || []).length);
@@ -178,7 +178,7 @@ async function runImage(p, j, k) {
   if (!/Nano Banana/.test(txt)) throw new Error('image model not Nano Banana');
   if (cost !== 0) throw new Error('FATAL image cost ' + cost + ' (expected 0)');
   await esc(p, 1);
-  if (j.ref) await attachRef(p, j.ref, `fg-i${k}-ref`);
+  if (j.ref) await attachRef(p, j.ref, `fg-i${k}-${Date.now().toString(36)}-ref`);
   await typePrompt(p, j.prompt);
   const before = await mediaIds(p);
   const errs0 = await p.evaluate(() => (document.body.innerText.match(/Something went wrong/g) || []).length);

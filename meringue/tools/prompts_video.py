@@ -47,10 +47,11 @@ A = {  # 컷: (동작, 카메라, 소리)
       "slow push-in toward his face", "a sharp hmph, a sad deflating whistle"),
  18: (f"{G} shoves the phone closer; {M}'s googly eyes spin and shake wildly, sweat drops flying off.",
       "quick push-in toward his eyes", "a phone tap blip, a crazy boing-boing wobble"),
- 19: (f"{F} ladles yolk into tart shells while {D} and {M} cheer and jump with arms up, splashing in the yolk.",
-      "slow pull-back", "cheering yay, sloshing yolk, oven ding"),
- 20: ("The giant egg white wave rushes in from the back door toward the three frozen workers, who do not move at all.",
-      "slow push-in, then hold", "a creaky door, a rising whooshing wave"),
+ 19: (f"{M} sprints toward the camera down the snowy street holding the steaming tray of egg tarts out in front, yolk drops flying off him, a hopeful grin.",
+      "fast pull-back in front of him", "pounding footsteps on snow, heavy panting, a tray rattle"),
+ 20: (f"{G} cheerfully waves the phone with the meringue roll photo; the long queue of customers behind her shuffles forward holding roll cakes; "
+      f"{M} stays frozen with his jaw dropped and the egg tart tray slowly tilts down in his hands.",
+      "slow push-in toward his shocked face, then hold", "a cheerful phone blip, crowd murmur, a sad deflating whistle"),
 }
 prompts = {str(k): PRE + f"Action: {a} Camera: {c}. Sound: {s}." + POST for k, (a, c, s) in A.items()}
 json.dump(prompts, open(os.path.join(HERE, "prompts_video.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)

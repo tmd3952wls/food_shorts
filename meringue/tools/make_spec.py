@@ -2,7 +2,7 @@
 import json, os
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); FULL = os.path.join(ROOT, "full")
 plan = json.load(open(os.path.join(FULL, "cut_plan.json"), encoding="utf-8"))
-SFX = {13: 0.35, 20: 0.6}   # 13 붕괴음 -7dB·20 펀치라인 위 파도 — 해설 가림 방지
+SFX = {13: 0.35, 20: 0.5}   # 13 붕괴음 -7dB·20 펀치라인 위 군중·효과음 -11dB — 해설 가림 방지
 cuts, missing = [], []
 for c in plan:
     f = os.path.join(ROOT, "vid", f"scene-{c['cut']:02d}.mp4").replace("\\", "/")
