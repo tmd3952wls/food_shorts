@@ -1,0 +1,123 @@
+[
+ {
+  "t": 1.23,
+  "type": "badge",
+  "main": "₩9,500",
+  "tag": "카페 판매가 (1조각)",
+  "tone": "red",
+  "dur": 1.6
+ },
+ {
+  "t": 12.45,
+  "type": "badge",
+  "main": "₩6,900",
+  "tag": "특란 30구 1판",
+  "tone": "white",
+  "dur": 1.2
+ },
+ {
+  "t": 19.39,
+  "type": "add",
+  "delta": 288,
+  "total": 288,
+  "tag": "계란 1.25알 (노른자 포함)",
+  "tone": "yellow",
+  "dur": 1.1
+ },
+ {
+  "t": 21.49,
+  "type": "add",
+  "delta": 123,
+  "total": 411,
+  "tag": "백설탕 51g",
+  "tone": "yellow",
+  "dur": 1.0
+ },
+ {
+  "t": 23.97,
+  "type": "add",
+  "delta": 11,
+  "total": 422,
+  "tag": "옥수수전분 3g",
+  "tone": "yellow",
+  "dur": 1.0
+ },
+ {
+  "t": 25.26,
+  "type": "add",
+  "delta": 10,
+  "total": 432,
+  "tag": "레몬즙 1.25g",
+  "tone": "yellow",
+  "dur": 1.0
+ },
+ {
+  "t": 29.49,
+  "type": "badge",
+  "main": "₩432",
+  "tag": "머랭 시트 합계",
+  "tone": "sky",
+  "dur": 1.5
+ },
+ {
+  "t": 34.95,
+  "type": "add",
+  "delta": 600,
+  "total": 1032,
+  "tag": "동물성 생크림 60g",
+  "tone": "yellow",
+  "dur": 1.1
+ },
+ {
+  "t": 37.34,
+  "type": "add",
+  "delta": 285,
+  "total": 1317,
+  "tag": "마스카포네 치즈 15g",
+  "tone": "yellow",
+  "dur": 1.1
+ },
+ {
+  "t": 41.29,
+  "type": "add",
+  "delta": 800,
+  "total": 2117,
+  "tag": "겨울 생딸기 50g",
+  "tone": "red",
+  "dur": 1.1
+ },
+ {
+  "t": 43.3,
+  "type": "add",
+  "delta": 55,
+  "total": 2172,
+  "tag": "오븐 30분 전기세",
+  "tone": "yellow",
+  "dur": 1.0
+ },
+ {
+  "t": 49.94,
+  "type": "final",
+  "main": "₩2,172",
+  "tag": "순수 재료 원가",
+  "tone": "red",
+  "dur": 1.1
+ },
+ {
+  "t": 51.5,
+  "type": "add",
+  "delta": 250,
+  "total": 2422,
+  "tag": "포장 박스 · 유산지 포함",
+  "tone": "sky",
+  "dur": 1.2
+ },
+ {
+  "t": 54.33,
+  "type": "final",
+  "main": "22.9%",
+  "tag": "재료 원가율 (판매가 ₩9,500)",
+  "tone": "red",
+  "dur": 1.8
+ }
+]
