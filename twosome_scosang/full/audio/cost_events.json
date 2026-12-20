@@ -1,0 +1,149 @@
+[
+ {
+  "t": 0.76,
+  "type": "badge",
+  "main": "₩39,000",
+  "tag": "투썸 스초생 1호 판매가",
+  "tone": "red",
+  "dur": 1.8
+ },
+ {
+  "t": 9.04,
+  "type": "badge",
+  "main": "726g",
+  "tag": "투썸 1호 홀케이크 중량",
+  "tone": "white",
+  "dur": 1.3
+ },
+ {
+  "t": 15.89,
+  "type": "add",
+  "delta": 460,
+  "total": 460,
+  "tag": "특란 2알",
+  "tone": "yellow",
+  "dur": 1.1
+ },
+ {
+  "t": 17.55,
+  "type": "add",
+  "delta": 154,
+  "total": 614,
+  "tag": "박력분 70g",
+  "tone": "yellow",
+  "dur": 1.0
+ },
+ {
+  "t": 19.19,
+  "type": "add",
+  "delta": 192,
+  "total": 806,
+  "tag": "백설탕 80g",
+  "tone": "yellow",
+  "dur": 1.0
+ },
+ {
+  "t": 21.54,
+  "type": "add",
+  "delta": 630,
+  "total": 1436,
+  "tag": "발로나 코코아파우더 15g",
+  "tone": "yellow",
+  "dur": 1.1
+ },
+ {
+  "t": 22.93,
+  "type": "add",
+  "delta": 590,
+  "total": 2026,
+  "tag": "버터 25g + 우유 30g",
+  "tone": "yellow",
+  "dur": 1.1
+ },
+ {
+  "t": 26.08,
+  "type": "badge",
+  "main": "₩2,026",
+  "tag": "초코 시트 합계",
+  "tone": "sky",
+  "dur": 0.9
+ },
+ {
+  "t": 31.88,
+  "type": "add",
+  "delta": 2500,
+  "total": 4526,
+  "tag": "동물성 생크림 250g",
+  "tone": "yellow",
+  "dur": 1.2
+ },
+ {
+  "t": 34.61,
+  "type": "add",
+  "delta": 2340,
+  "total": 6866,
+  "tag": "벨기에 다크 커버춰 90g",
+  "tone": "yellow",
+  "dur": 1.2
+ },
+ {
+  "t": 43.08,
+  "type": "add",
+  "delta": 2200,
+  "total": 9066,
+  "tag": "발로나 크런치볼 40g (1kg ₩55,000)",
+  "tone": "red",
+  "dur": 1.3
+ },
+ {
+  "t": 46.9,
+  "type": "add",
+  "delta": 3520,
+  "total": 12586,
+  "tag": "12월 겨울 생딸기 220g",
+  "tone": "red",
+  "dur": 0.85
+ },
+ {
+  "t": 51.33,
+  "type": "add",
+  "delta": 220,
+  "total": 12806,
+  "tag": "오븐 30분 전기세",
+  "tone": "yellow",
+  "dur": 1.1
+ },
+ {
+  "t": 56.19,
+  "type": "final",
+  "main": "₩12,806",
+  "tag": "순수 재료 원가",
+  "tone": "red",
+  "dur": 1.5
+ },
+ {
+  "t": 58.86,
+  "type": "add",
+  "delta": 1200,
+  "total": 14006,
+  "tag": "케이크 상자 · 금색 판 · 초 · 칼",
+  "tone": "sky",
+  "dur": 1.4
+ },
+ {
+  "t": 61.62,
+  "type": "final",
+  "main": "32.8%",
+  "tag": "순수 재료 원가율 (판매가 ₩39,000)",
+  "tone": "red",
+  "dur": 1.6
+ },
+ {
+  "t": 64.1,
+  "type": "final",
+  "main": "35.9%",
+  "tag": "포장 포함 원가율",
+  "tone": "sky",
+  "dur": 1.5
+ }
+]

@@ -1,0 +1,16 @@
+[
+ {
+  "screen": 25,
+  "word": "문제는",
+  "kind": "warning",
+  "color": "r",
+  "appear": "word"
+ },
+ {
+  "screen": 45,
+  "word": "문제는",
+  "kind": "warning",
+  "color": "r",
+  "appear": "word"
+ }
+]

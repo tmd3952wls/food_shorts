@@ -1,0 +1,75 @@
+[
+ {
+  "img": "twosome_scosang/thumb/cand-1.jpeg",
+  "out": "twosome_scosang/thumb/thumb_1_공장장충격.jpg",
+  "focus_y": 0.55,
+  "lines": [
+   [
+    "39,000원 스초생",
+    120,
+    "#FFFFFF"
+   ],
+   [
+    "진짜 원가는?",
+    174,
+    "#FFE14D"
+   ]
+  ],
+  "top": 75,
+  "shade": 0,
+  "box": [
+   0,
+   45,
+   255
+  ]
+ },
+ {
+  "img": "twosome_scosang/thumb/cand-2.jpeg",
+  "out": "twosome_scosang/thumb/thumb_2_막내경악.jpg",
+  "focus_y": 0.55,
+  "lines": [
+   [
+    "39,000원 스초생",
+    120,
+    "#FFFFFF"
+   ],
+   [
+    "진짜 원가는?",
+    174,
+    "#FFE14D"
+   ]
+  ],
+  "top": 75,
+  "shade": 0,
+  "box": [
+   0,
+   45,
+   255
+  ]
+ },
+ {
+  "img": "twosome_scosang/thumb/cand-1.jpeg",
+  "out": "twosome_scosang/thumb/thumb_1_공장장충격_4K.jpg",
+  "focus_y": 0.55,
+  "scale": 2,
+  "lines": [
+   [
+    "39,000원 스초생",
+    120,
+    "#FFFFFF"
+   ],
+   [
+    "진짜 원가는?",
+    174,
+    "#FFE14D"
+   ]
+  ],
+  "top": 75,
+  "shade": 0,
+  "box": [
+   0,
+   45,
+   255
+  ]
+ }
+]
