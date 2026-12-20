@@ -10,7 +10,8 @@
   "새우깡 편부터는 10초 미리보기 없이 바로 전체 영상",
   "어이없는 대본(12-09~): 결말의 '실제 사실'은 넣지 않음. 마지막 줄은 '축하합니다. ○○하기에 성공하셨습니다.' 같은 어이없는 축하 멘트. 규칙은 '말이 되면서 말이 안 되는' 실제 그럴 법한 상황(예: 부장님한테 져 주기)에서 출발",
   "12-17 사용자: 새 주제를 정하기 전에 항상 5일 지난 편의 작업 자료(컷 이미지·Flow 클립·음성·빌드·미리보기·옛 버전·_mail본)를 삭제. 남김: 편별 완성본 mp4(+4K), 대본·spec·스크립트 같은 글 파일, 공용 도구(bmat/tools, bmat/voice 스크립트·.fish_profile), assets, channel_art. 도구: python tools/cleanup_old.py [--do] (DIRS·KEEP·FLOW_PREFIX 를 편마다 갱신, --do 없이 먼저 미리보기)",
-  "12-18 사용자: 앞으로 모든 편에서 마지막 '축하합니다. ○○하기에 성공하셨습니다.' 멘트를 뺌 → 마지막은 장치 콜백 펀치라인(예: '흰자가 또 남음.'). 첫 후킹은 대본·영상 모두 자극적이고 이목 집중되게(결말의 가장 센 장면을 맨 앞에 먼저 던지고 뒤에서 콜백하는 방식 등)"
+  "12-18 사용자: 앞으로 모든 편에서 마지막 '축하합니다. ○○하기에 성공하셨습니다.' 멘트를 뺌 → 마지막은 장치 콜백 펀치라인(예: '흰자가 또 남음.'). 첫 후킹은 대본·영상 모두 자극적이고 이목 집중되게(결말의 가장 센 장면을 맨 앞에 먼저 던지고 뒤에서 콜백하는 방식 등)",
+  "12-20 사용자: ① 항상 메일링할 때 4K(Vmake Fast 4K + 4K 썸네일 0.1초)까지 완료한 뒤 네이버 대용량 메일(naver_bigmail.py)로 발송한다(1080p 사전 메일 생략). ② 영상 전 구간에서 렉처럼 느껴지는 느린 화면·슬로모션(speed<1.0x)·원본 정지 구간을 절대 남기지 않는다 — 모든 컷은 0.3초 모션 프로파일로 정지 구간을 제거하고 >=1.02x 경쾌 재생 + 30fps 동적 줌 적용 후, 초당 유효 FPS(laggy=0) 전수 검수를 통과해야 발송한다."
  ],
  "pipeline": {
   "1_대본": "<제품>/대본_v1_<제품>만드는법.md (실제 공정표 + 훅 후보 A·B·C + 줄별 해설·화면 표)",
@@ -22,7 +23,7 @@
   "7_검사": "프레임 수, blackdetect/freezedetect/silencedetect, ebur128 약 -14 LUFS, 자막 프레임 시트",
   "8_메일": "python tools/send_mail_factory.py <mp4> <metadata.txt> \"<제목>\" (네이버 내게쓰기, 24MB 넘으면 자동 압축) | 12-09: SMTP 가 '보냄'이라 해도 받은메일함에 안 들어오는 경우 있음(보낸메일함엔 있고 수신확인 '확인불가'). 보낸 뒤 공용 크롬 9333 에서 mail.naver.com/v2/folders/0/all 에 제목이 있는지 확인하고, 없으면 60SEC_YOUTUBE_AUTO_SHORT/tools/naver_bigmail.py --video <원본> --name <이름> --body-file <메타txt> --subject <제목> 으로 재발송(원본 그대로 대용량 첨부) | 12-11 사용자: 메타데이터 txt 에 [고정댓글] 섹션([태그]와 [업로드 설정] 사이)을 꼭 넣어 함께 보냄 — '📌이거 실화임.' + 빈 줄 + 약 15줄 '1980년대 ○○나라의 한 ○○ 공장에서 실제로 있었던 일인데…' 가짜 실화(영상 사슬 전개를 시대에 맞게, ~함/~임 말투, 끝은 '지금도 ~라고 함'). 예시 yearend/full/youtube_metadata_ko.txt",
   "9_푸쉬": "git add/commit/push (컷 이미지·대본·오디오·완성본, 임시 _chk·take 폴더 제외)",
-  "10_vmake": "사용자가 '고화질 해' 라고 말할 때만 실행(자동 X). 그 전엔 평소처럼 SMTP 메일(압축본)로 확인용 전달. 실행: python C:/Users/tmd39/Desktop/60SEC_YOUTUBE_AUTO_SHORT/tools/vmake_upscale.py --video <최종.mp4> --out <최종_4K.mp4> (기본 fast·4k, 공용 크롬 .vmake_chrome 포트 9333, 화면 밖). 끝나면 4K 파일을 메일링: 같은 폴더 tools/naver_bigmail.py --video <4K.mp4> --name <한글이름> (SMTP 24MB 한도라 대용량 첨부). LOGIN_NEEDED면 즉시 사용자에게 알리고 --login. 결제창이면 멈춤(exit 4). 공용 크롬·다른 세션 탭 닫지 말 것. | 12-08 보완: 50MB 넘는 영상은 스크립트가 자동 재인코딩(CDP 50MB 한도). 로그인 판정은 localStorage vmake-auth-store signedIn(예전엔 'Log in' 글자 유무라 익명 상태를 못 잡아 5초 미리보기만 됨). Download가 0바이트면 다운로드 주소에서 직접 받음. naver_bigmail 은 --body-file <youtube_metadata_ko.txt> --subject \"[무익한연구소 4K] <제목>\" 로 사용. 네이버 로그인이 공용 크롬(9333)에서 풀리면 사용자 로그인 필요",
+  "10_vmake": "12-20 사용자 규칙 변경: 항상 메일링 전에 Vmake FAST 4K 업스케일 + 4K 썸네일 0.1초 합체까지 완료한 뒤 네이버 대용량 메일로 발송(1080p 확인 메일 생략). 실행: python C:/Users/tmd39/Desktop/60SEC_YOUTUBE_AUTO_SHORT/tools/vmake_upscale.py --video <최종.mp4> --out <최종_4K.mp4> (기본 fast·4k, 공용 크롬 .vmake_chrome 포트 9333, 30분 초과 시 --fetch-label <업로드파일명> 으로 추가 과금 없이 재수령). 끝나면 4K 썸네일 0.1초 합체 후 같은 폴더 tools/naver_bigmail.py --video <4K_썸네일.mp4> --name <한글이름> --body-file <youtube_metadata_ko.txt> --subject \"[말안되는연구소 4K] <제목>\" 으로 발송. LOGIN_NEEDED면 즉시 사용자에게 알리고 --login. 결제창이면 멈춤(exit 4). 공용 크롬·다른 세션 탭 닫지 말 것.",
   "4b_자막_타이포(v4~)": "사용자 승인된 기본 방식(12-08): 1안 Clean Editorial + Three.js 3D. ① audio/phrases_typo.txt (한 줄=한 화면, ' / ' 2줄, 어절 안 끊기, 조사만 줄 X, 로고 겹치면 줄 끝 @y) ② audio/objects_3d.json 큐 5~7곳 (kind warning|snow|gauge|inflate|burst, color y|r|c, appear word|screen, at [x,y]=얼굴·로고 피할 때) ③ cd <제품>/full && python ../../bmat/tools/build_preview_typo.py spec.json <out.mp4> --cuts-only (joined.mkv) ④ 스틸 검토: python ../../bmat/tools/make_typo_subs.py audio --style A --total <마지막컷end> --spec spec.json --objects audio/objects_3d.json --frames <f,...> --still-dir style_frames_typo/raw ⑤ 전체: 같은 명령 --out _build_typo/typo_overlay.mov → build_preview_typo.py spec.json <out> --overlay _build_typo/typo_overlay.mov ⑥ 검수: frames/ref_strip.png, 3d_spring_strip.png, 3d_burst_strip.png, all_screens_sheet.jpg, qa.json (겹침 0, black/freeze 없음, -14 LUFS, 프레임수) | 12-09 사용자 확정: 자막은 화면 가운데 고정(--bottom 1015, 가운데 가로 띠 스크림 자동), 한 화면에 한 줄만(phrases_typo 에 ' / ' 쓰지 말 것), 3D 는 '문제는' 경고 배지(warning)만 — 구슬(inflate/burst)·게이지는 주제와 달라 쓰지 않음. 배지는 기본 위치('문제는' 글자 위) 그대로 — 얼굴을 가려도 옮기지 않음(사용자 12-11)",
   "11_썸네일": "Flow 이미지로 인물 한 명 표정·상황만(내용 예상 X, 그림 속 글자 X) 후보 → python tools/make_thumb.py <spec.json> (lines=[[1줄,122,'#FFFFFF'],[2줄,178,'#FFE14D']], top 80, shade 0, box [0,45,255] = 화면 맨 위부터 좌우 꽉 찬 검정 띠, scale 2 → 4K판). 예시 lunch/thumb/spec_final.json. 영상 앞 0.1초 붙이기: ffmpeg -loop 1 -framerate 30 -t 0.1 썸네일 + anullsrc 0.1초 + 본편 concat (1080 crf17, 4K crf15) | 12-12: 썸네일 이미지 생성은 aspect_ratio 를 넣지 말고(영상 뒤엔 '9:16 option 없음' 실패) model 'Nano Banana 3' + 프롬프트에 'Vertical portrait 9:16 composition.' — 다운로드 실패분은 flow_assets 제목으로 flow_download original",
   "5b_영상_새UI(12-17~)": "Flow 새 채팅형 UI에선 flow_generate 도구 못 씀 → tools/flowgen_factory.js 사용. cd /c/flow-mcp && FLOW_PROJECT=<프로젝트uuid> NODE_PATH=/c/flow-mcp/node_modules node C:/Users/tmd39/Desktop/factory_shorts/tools/flowgen_factory.js <jobs.json> [probe]. jobs=[{start,prompt,duration,out,max_credits}] (flow_video_scenes.json에서 변환). Omni 1.2 Flash·720p·9:16·x1·길이 슬라이더 자동 설정, 작업마다 New chat + 프로젝트 새로고침(reCAPTCHA 회피), 'unusual activity'면 즉시 전체 중단. probe 인자는 설정만 확인(생성 X, 3초=9크레딧 표시). 프로젝트 탭이 없으면 크롬 9333에 새 탭으로 https://flow.google.com/project/<uuid>?hl=en 열기. 붕어빵 프로젝트 uuid 7ae29e8d-96d8-48b5-9732-e552c12f4cf5. 크롬 9333 확장 6개는 꺼진 상태 유지(서비스워커 0개면 정상) | 12-17 보완: 이미지 모드 추가 — jobs [{kind:'image', prompt, out, ref?}] (Nano Banana 3·9:16·2k·x1, 0크레딧 아니면 중단, 작업마다 New chat, 1장 약 1분, 1530x2720). 영상(animate)은 New chat 금지 — 채팅 화면엔 영상 타일 목록이 없어 완료를 못 찾고 10분 시간초과 → 재시도로 크레딧 중복 위험(실제 1번 컷에서 발생, 재시도는 제출 전 중단). 지금은 6분 안에 못 찾으면 새로고침해서 한 번 더 찾고, 그래도 없으면 그 컷은 재시도 없이 건너뜀(FATAL). 'Something went wrong'은 자동 재시도로 해결됨(2번). 새 프로젝트: flow.google.com/?hl=en → Projects → 'New project' 버튼. 크롬 9333 연결이 30초 시간초과면 /json/list 의 page 마다 Runtime.evaluate 로 무응답 탭을 찾아 Page.reload (닫지 말 것) | Omni 클립 받아쓰기에 '구독과 좋아요/다음 영상에서 만나요'가 나오면 whisper 환청(언어·모델 바꾸면 사라짐) — 실제 말소리 아님"
@@ -72,16 +73,16 @@
   },
   "투썸_스초생_원가": {
    "폴더": "twosome_scosang/",
-   "상태": "v1 완성·메일 발송·푸쉬(12-20)",
-   "완성본": "twosome_scosang/full/스초생원가_본편_v1_썸네일.mp4 (70.23초, 2107프레임, 맨앞 0.1초 썸네일, -14.0 LUFS)",
+   "상태": "v2(렉/느림 0% 수정) + 4K 완성·대용량 메일 발송·푸쉬(12-20)",
+   "완성본": "twosome_scosang/full/스초생원가_본편_v2_썸네일_4K.mp4 (Vmake Fast 4K, 2160x3840, 2107프레임, 70.24초, 559MB, -13.9 LUFS, 4K 썸네일 0.1초 crf15)",
    "제목": "39,000원 투썸 스초생, 진짜 원가는 얼마일까?",
    "Flow프로젝트": "8168fc84-c23d-467a-be41-58c1e215302d",
    "썸네일": "twosome_scosang/thumb/thumb_1_공장장충격.jpg (+_4K)",
-   "메모": "제로비식 원가 해부 + 고속 38컷 전환(평균 1.85초) + 음슴체. 해설 fish 보이스1 1.25배속 69.6초(515/530자), 스토리보드 24장+썸네일 2장 전원 원샷 통과(0크레딧), 영상 24컷x3초 Omni 1.2 Flash 720p = 216크레딧. 순수 재료 원가 12,806원(32.8%), 상자·초·칼 포함 14,006원(35.9%) 가성비 반전 엔딩. 4K는 '고화질 해' 때만"
+   "메모": "v2 개선(12-20): 24개 클립 0.3초 모션 프로파일로 정지 구간 100% 도려내고 고속 46컷(평균 1.52초/컷) 재편집, 슬로모션 0개(전 컷 1.02~1.18x 경쾌 재생) + 30fps 동적 줌 적용 → 초당 유효 FPS laggy 15/70 → 0/70 완전 해소(18~24초 포함 전 구간 30/30 fps). 도구: twosome_scosang/tools/audit_motion.py, rebuild_smooth_v2.py. Vmake Fast 4K + 4K 썸네일 0.1초 합체 후 네이버 대용량 메일('[말안되는연구소 4K] 39,000원 투썸 스초생, 진짜 원가는 얼마일까? (v2 수정본)') 발송 완료"
   }
  },
  "credits_left_approx": 14238,
- "current": "12-20 투썸 스초생 원가 v1 완성·메일 발송·푸쉬. 유튜브 업로드는 사용자. 4K는 '고화질 해' 때만. 다음 주제 전 5일 지난 자료 정리(붕어빵 12-15은 미완성이라 확인 필요)",
+ "current": "12-20 투썸 스초생 원가 v2(렉 0% 수정) + 4K 완성·네이버 대용량 메일 발송·푸쉬. 유튜브 업로드만 남음. 새 영구 규칙 반영 완료(항상 4K까지 하고 대용량 메일링 + 전 컷 >=1.02x·정지 구간 제거·effFPS 전수 검수)",
  "typo_experiment": {
   "what": "투게더 편 자막만 ASS(주아체) → HTML/CSS+GSAP+Playwright 프리미엄 타이포 오버레이로 바꾸는 실험 (2026-12-08 사용자 프롬프트)",
   "원복": "사용자가 '원복해' 하면 아래 새 파일·폴더만 삭제(기존 파일은 하나도 안 바꿈). 기준 커밋 41db764",
