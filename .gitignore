@@ -88,3 +88,8 @@ yearend/_chk/
 yearend/full/_*.jpg
 yearend/full/style_frames_typo/
 yearend/full/*_mail.mp4
+
+# 공용 중간물 & 양쯔깐루 중간 본편
+**/vmake_debug/
+**/_chk/
+yangzhiganlu/full/양쯔깐루원가_본편_v1.mp4

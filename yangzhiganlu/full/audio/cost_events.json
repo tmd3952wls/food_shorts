@@ -1,0 +1,131 @@
+[
+ {
+  "t": 1.2,
+  "type": "badge",
+  "main": "₩6,900",
+  "tag": "양쯔깐루 라지 1잔 판매가",
+  "tone": "red",
+  "dur": 1.7
+ },
+ {
+  "t": 10.1,
+  "type": "badge",
+  "main": "520g",
+  "tag": "라지 1잔 총 중량 (500ml)",
+  "tone": "white",
+  "dur": 1.3
+ },
+ {
+  "t": 17.58,
+  "type": "add",
+  "delta": 120,
+  "total": 120,
+  "tag": "건조 사고펄 25g (삶은 후 75g)",
+  "tone": "yellow",
+  "dur": 1.0
+ },
+ {
+  "t": 19.16,
+  "type": "add",
+  "delta": 120,
+  "total": 240,
+  "tag": "코코넛 젤리 (나타드코코) 30g",
+  "tone": "yellow",
+  "dur": 1.0
+ },
+ {
+  "t": 21.12,
+  "type": "add",
+  "delta": 350,
+  "total": 590,
+  "tag": "업소용 코코넛 밀크 70ml",
+  "tone": "yellow",
+  "dur": 1.1
+ },
+ {
+  "t": 22.77,
+  "type": "add",
+  "delta": 210,
+  "total": 800,
+  "tag": "우유 40ml + 연유 15g",
+  "tone": "yellow",
+  "dur": 1.1
+ },
+ {
+  "t": 25.59,
+  "type": "badge",
+  "main": "₩800",
+  "tag": "코코넛 · 사고펄 베이스 합계",
+  "tone": "sky",
+  "dur": 0.59
+ },
+ {
+  "t": 30.66,
+  "type": "add",
+  "delta": 750,
+  "total": 1550,
+  "tag": "100% 진한 망고 퓨레 50g",
+  "tone": "yellow",
+  "dur": 1.2
+ },
+ {
+  "t": 33.93,
+  "type": "add",
+  "delta": 700,
+  "total": 2250,
+  "tag": "생망고 순과육 50g (수율 65%)",
+  "tone": "yellow",
+  "dur": 1.2
+ },
+ {
+  "t": 42.21,
+  "type": "add",
+  "delta": 330,
+  "total": 2580,
+  "tag": "생 레드자몽 순알갱이 30g (수율 35%)",
+  "tone": "red",
+  "dur": 0.71
+ },
+ {
+  "t": 50.33,
+  "type": "add",
+  "delta": 50,
+  "total": 2630,
+  "tag": "펄 30분 삶는 가스비 + 블렌더 전기세",
+  "tone": "yellow",
+  "dur": 1.1
+ },
+ {
+  "t": 55.21,
+  "type": "final",
+  "main": "₩2,630",
+  "tag": "순수 재료 원가",
+  "tone": "red",
+  "dur": 1.4
+ },
+ {
+  "t": 58.27,
+  "type": "add",
+  "delta": 220,
+  "total": 2850,
+  "tag": "투명 라지 컵 · 돔 뚜껑 · 왕빨대",
+  "tone": "sky",
+  "dur": 1.3
+ },
+ {
+  "t": 61.52,
+  "type": "final",
+  "main": "38.1%",
+  "tag": "순수 재료 원가율 (판매가 ₩6,900)",
+  "tone": "red",
+  "dur": 0.9
+ },
+ {
+  "t": 63.92,
+  "type": "final",
+  "main": "41.3%",
+  "tag": "포장 포함 원가율",
+  "tone": "sky",
+  "dur": 1.5
+ }
+]
