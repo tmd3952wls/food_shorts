@@ -93,3 +93,8 @@ yearend/full/*_mail.mp4
 **/vmake_debug/
 **/_chk/
 yangzhiganlu/full/양쯔깐루원가_본편_v1.mp4
+
+# 만궁실 스타일 Blender 60fps 샘플 중간 렌더물
+blender_sample/renders/
+blender_sample/voice/
+blender_sample/full/*_4K.mp4
