@@ -99,14 +99,14 @@
   },
   "블렌더_외나무다리_300대": {
    "폴더": "log_bridge/",
-   "상태": "Blender 5.3 Cycles OptiX 실사 60fps 무컷 드론 + Fish Audio S3 Pro 1.0배속 욕설 감정 태그 + Vmake Fast 4K(2160x3840 60fps, 645.08MB) 완성(01-01)",
+   "상태": "Blender 5.3 Cycles OptiX 실사 60fps 무컷 드론 + Fish Audio S3 Pro 1.0배속 욕설 감정 태그 + Vmake Fast 4K(2160x3840 60fps, 645.08MB) 완성·네이버 대용량 메일 발송·받은메일함 확인·푸쉬 완료(01-01)",
    "완성본": "log_bridge/full/외나무다리300대_본편_v1_60fps.mp4 (1080x1920, 60.0fps, 3793프레임, 63.22초, 265.56MB, -15.6 LUFS) + GitHub 보관본 외나무다리300대_본편_v1_60fps_repo.mp4 + 4K 외나무다리300대_본편_v1_4K.mp4 (Vmake Fast 4K, 2160x3840, 60.0fps, 645.08MB)",
    "제목": "외나무다리에서 마주친 두 차가 끝까지 안 비키면 생기는 일",
    "메모": "SensBlox 실사 3D 물리 시뮬레이션 스타일(Blender 5.3 CYCLES + RTX 4060 OPTIX + OPTIX AI Denoiser + AgX + Fog Glow + 물리 DOF): 스튜디오 하이폴리 차량 300대(Ferrari 458 35.8만 폴리 + Supercar 21.3만 폴리, 전 차량 5% 불투과 리무진 다크 틴팅 쿠페 캐노피로 내부 시트 노출 0.00%, 군중 298대 공유 2-BLAS + Object Info 8색상 메탈릭 클리어코트), Poly Haven 포토그래메트리 대협곡·통나무·암반 여울·2K PBR. 음성: Fish Audio 3번 정보 전달 남성 · 세진 모델 S3 Pro 1.0배속 + 욕설 6곳 [angry] <forceful> 감정 태그(음량·텍스트 정규화 켬, 태그 호환 끔), BGM 0%, 데드팬 정적 3곳 모두 -140 dBFS, 화면 자막 초성 마스킹(ㅈㄴ/ㅅㅂ/ㅁㅊ ㅅㄲ/ㄱㅅㄲ) + 상단 #FFD43B 노란 숫자 HUD 10종, 0.00s~63.22s 무컷 FPV 시네마 드론 & 심리스 무한 루프. 재사용 도구: log_bridge/tools/prep_full_s3pro_1x_audio.py, build_full_sfx_and_overlay.py, build_full_cycles_300cars.py, render_full_cycles_parallel.py, compose_and_qa_full.py, deliver_4k_and_mail.py"
   }
  },
  "credits_left_approx": 13653,
- "current": "01-01 Blender 5.3 Cycles OptiX 실사 60fps 본편(외나무다리에서 마주친 두 차가 끝까지 안 비키면 생기는 일, Fish Audio S3 Pro 1.0배속 + 욕설 감정 태그, 63.22초 3793프레임, 300대 적층 & 450톤 다리 붕괴 무컷 드론) + Vmake Fast 4K(2160x3840 60fps, 645.08MB) 완성",
+ "current": "01-01 Blender 5.3 Cycles OptiX 실사 60fps 본편(외나무다리에서 마주친 두 차가 끝까지 안 비키면 생기는 일, Fish Audio S3 Pro 1.0배속 + 욕설 감정 태그, 63.22초 3793프레임, 300대 적층 & 450톤 다리 붕괴 무컷 드론) + Vmake Fast 4K(2160x3840 60fps, 645.08MB) 네이버 대용량 메일 발송·받은메일함 도착 확인 완료",
  "typo_experiment": {
   "what": "투게더 편 자막만 ASS(주아체) → HTML/CSS+GSAP+Playwright 프리미엄 타이포 오버레이로 바꾸는 실험 (2026-12-08 사용자 프롬프트)",
   "원복": "사용자가 '원복해' 하면 아래 새 파일·폴더만 삭제(기존 파일은 하나도 안 바꿈). 기준 커밋 41db764",
