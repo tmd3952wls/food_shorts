@@ -116,3 +116,10 @@ log_bridge/audio/*.png
 log_bridge/full/_*.mp4
 log_bridge/full/외나무다리300대_본편_v1_60fps.mp4
 log_bridge/full/*_4K.mp4
+
+# 국도 좁은 골목길 8대 배경 전환 편 중간 렌더물·PBR 에셋
+narrow_alley/assets_pbr/
+narrow_alley/renders/
+narrow_alley/audio/*.mp3
+narrow_alley/audio/*.png
+narrow_alley/full/*_4K.mp4

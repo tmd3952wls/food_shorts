@@ -1,0 +1,41 @@
+[
+  {
+    "line": 3,
+    "word": "시발새끼야",
+    "syl": "시",
+    "w_start": 11.468,
+    "w_end": 12.336,
+    "c0_start": 11.468,
+    "c0_end": 11.63,
+    "bleep_start": 11.696,
+    "bleep_end": 11.891,
+    "bleep_ms": 195.0,
+    "unbleeped_tail_s": 0.445
+  },
+  {
+    "line": 10,
+    "word": "시발새끼야",
+    "syl": "시",
+    "w_start": 43.666,
+    "w_end": 44.656,
+    "c0_start": 43.666,
+    "c0_end": 43.87,
+    "bleep_start": 43.631,
+    "bleep_end": 43.761,
+    "bleep_ms": 130.0,
+    "unbleeped_tail_s": 0.895
+  },
+  {
+    "line": 13,
+    "word": "개새끼야",
+    "syl": "개",
+    "w_start": 58.054,
+    "w_end": 58.854,
+    "c0_start": 58.054,
+    "c0_end": 58.196,
+    "bleep_start": 58.019,
+    "bleep_end": 58.17,
+    "bleep_ms": 151.0,
+    "unbleeped_tail_s": 0.684
+  }
+]
