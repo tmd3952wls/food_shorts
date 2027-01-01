@@ -1,0 +1,15 @@
+[
+  {
+    "line": 10,
+    "word": "개새끼야",
+    "syl": "개",
+    "w_start": 77.32,
+    "w_end": 78.14,
+    "c0_start": 77.32,
+    "c0_end": 77.525,
+    "bleep_start": 77.285,
+    "bleep_end": 77.48,
+    "bleep_ms": 195.0,
+    "unbleeped_tail_s": 0.66
+  }
+]
