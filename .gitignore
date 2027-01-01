@@ -127,6 +127,9 @@ narrow_alley/full/*_4K.mp4
 # 여친 3D 레이저 스캐너 안경 8대 배경 전환 편 중간 렌더물·HQ 에셋
 gf_scanner/assets_hq/
 gf_scanner/renders/
+gf_scanner/renders_v2/
 gf_scanner/audio/*.mp3
 gf_scanner/audio/*.png
+gf_scanner/audio_v2/*.mp3
+gf_scanner/audio_v2/*.png
 gf_scanner/full/*_4K.mp4
