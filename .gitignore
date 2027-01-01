@@ -98,3 +98,21 @@ yangzhiganlu/full/양쯔깐루원가_본편_v1.mp4
 blender_sample/renders/
 blender_sample/voice/
 blender_sample/full/*_4K.mp4
+
+# 외나무다리 300대 Cycles OptiX 본편 대용량 에셋·중간 렌더물·레퍼런스 영상
+refs/**/*.mp4
+refs/**/*.webm
+refs/**/*.mkv
+refs/**/*.info.json
+log_bridge/assets_hq/
+log_bridge/renders/
+log_bridge/preview10/
+log_bridge/preview15/
+log_bridge/preview_s3pro_1x/
+log_bridge/voice/
+log_bridge/voice_samples/
+log_bridge/audio/*.mp3
+log_bridge/audio/*.png
+log_bridge/full/_*.mp4
+log_bridge/full/외나무다리300대_본편_v1_60fps.mp4
+log_bridge/full/*_4K.mp4
