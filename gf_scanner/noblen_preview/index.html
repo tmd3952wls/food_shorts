@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face {
+    font-family: "PretendardBlack";
+    font-weight: 900;
+    src: url("/assets/fonts/Pretendard-Black.woff2") format("woff2");
+  }
+  @font-face {
+    font-family: "PretendardExtra";
+    font-weight: 800;
+    src: url("/assets/fonts/Pretendard-ExtraBold.woff2") format("woff2");
+  }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #0b0c12;
+    overflow: hidden;
+  }
+  canvas {
+    display: block;
+  }
+</style>
+<script type="importmap">
+{
+  "imports": {
+    "three": "./node_modules/three/build/three.module.js",
+    "three/addons/": "./node_modules/three/examples/jsm/"
+  }
+}
+</script>
+</head>
+<body>
+<script type="module" src="./scene_hybrid.js"></script>
+</body>
+</html>

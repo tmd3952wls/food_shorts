@@ -134,6 +134,9 @@ gf_scanner/preview15_living/*.mov
 gf_scanner/preview15_living/*.html
 gf_scanner/preview15_living/frames_60fps/
 gf_scanner/preview15_living/motion_verify/
+gf_scanner/noblen_preview/node_modules/
+gf_scanner/noblen_preview/_*.mp4
+gf_scanner/noblen_preview/_*.jpg
 gf_scanner/tools/_*.py
 gf_scanner/audio/*.mp3
 gf_scanner/audio/*.png
